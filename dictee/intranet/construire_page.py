@@ -48,8 +48,8 @@ def transformer(html):
     html = enlever(html, r'<p>Un mot mal reconnu \?.*?</p>\s*<hr class="sep">')
     html = enlever(html, r'<dialog id="ficheFen".*?</dialog>\s*')
     html = enlever(html, r'<button type="button" id="fiche".*?</button>\s*')
-    html = html.replace('<p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a> · © 2026 NiderLabs</p>',
-                        '<p>Version intranet · aucune connexion vers Internet · © 2026 NiderLabs</p>')
+    html = html.replace('<p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a> · NOLVOR™ — © 2026 NOLVOR Labs. Distribué par GOKYO&nbsp;S.à&nbsp;r.l.‑S.</p>',
+                        '<p>Version intranet · aucune connexion vers Internet · NOLVOR™ — © 2026 NOLVOR Labs. Distribué par GOKYO&nbsp;S.à&nbsp;r.l.‑S.</p>')
     assert "nolvor.com" not in html.replace("nolvor-logo", ""), "lien vers Internet restant"
     assert 'href="/' not in html and 'src="/' not in html, "adresse absolue restante"
     tete = ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\' \'wasm-unsafe-eval\'; '
