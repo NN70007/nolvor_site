@@ -45,7 +45,9 @@ $icone = static fn(string $d): string => '<svg viewBox="0 0 24 24" width="20" he
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Dictée — NOLVOR</title>
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261223">
+<link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
 <style nonce="<?= h($nonce) ?>">
 @font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
@@ -380,7 +382,7 @@ td.n{text-align:right;white-space:nowrap}
 </head>
 <body>
 <header class="entete">
-  <a class="marque" href="/" title="nolvor.com"><img class="logo-jour" src="/assets/nolvor-logo.svg" width="125" height="24" alt="NOLVOR"><img class="logo-nuit" src="/assets/nolvor-logo-sombre.svg" width="125" height="24" alt="NOLVOR"><span>Dictée</span></a>
+  <a class="marque" href="/" title="nolvor.com"><img class="logo-jour" src="/assets/nolvor-logo.svg?v=20261223" width="125" height="24" alt="NOLVOR"><img class="logo-nuit" src="/assets/nolvor-logo-sombre.svg?v=20261223" width="125" height="24" alt="NOLVOR"><span>Dictée</span></a>
 <?php if ($s): ?>
   <div class="outils">
     <label class="lum" title="Assombrit tout l'écran ; le texte de la feuille reste lisible"><?= $icone('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>') ?><span class="lum-tx">Luminosité</span><input type="range" id="lum" min="0" max="100" step="1" value="100" aria-label="Luminosité de l'écran"><output id="lumTx">100 %</output></label>
@@ -681,7 +683,7 @@ td.n{text-align:right;white-space:nowrap}
 <?php endif; ?>
 </main>
 <footer class="pied">
-  <a href="/" title="nolvor.com"><img class="logo-jour" src="/assets/nolvor-logo.svg" width="94" height="18" alt="NOLVOR"><img class="logo-nuit" src="/assets/nolvor-logo-sombre.svg" width="94" height="18" alt="NOLVOR"></a>
+  <a href="/" title="nolvor.com"><img class="logo-jour" src="/assets/nolvor-logo.svg?v=20261223" width="94" height="18" alt="NOLVOR"><img class="logo-nuit" src="/assets/nolvor-logo-sombre.svg?v=20261223" width="94" height="18" alt="NOLVOR"></a>
   <div class="pied-tx"><p>NOLVOR est un logiciel de dictée. Ce n'est pas un dispositif médical. Relisez et validez le texte avant de l'utiliser.</p>
   <p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a> · © 2026 NiderLabs</p></div>
 <?php if ($s): ?>
