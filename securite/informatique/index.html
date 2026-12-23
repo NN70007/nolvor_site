@@ -39,7 +39,7 @@
   <p class="lead" data-fr>Les éléments nécessaires au service informatique pour déployer NOLVOR sur un parc Windows : composants, installation, réseau, accès utilisés sur le poste, stratégies recommandées et vérification par les moyens propres de l'organisation.</p>
   <p class="lead" data-en>The information the IT department needs to deploy NOLVOR across a Windows fleet: components, installation, network, access used on the workstation, recommended policies and verification by the organisation's own means.</p><p class="lead" data-es>Los elementos que necesita el departamento de informática para desplegar NOLVOR en un parque Windows: componentes, instalación, red, accesos utilizados en el puesto, directivas recomendadas y verificación con los medios propios de la organización.</p><p class="lead" data-de>Die Angaben, die die IT-Abteilung für die Bereitstellung von NOLVOR auf einer Windows-Flotte benötigt: Komponenten, Installation, Netzwerk, auf dem Arbeitsplatz genutzte Zugriffe, empfohlene Richtlinien und Überprüfung mit eigenen Mitteln der Organisation.</p>
 
-  <div class="docmeta"><span data-fr>Version 1.1 · 25 novembre 2026</span><span data-en>Version 1.1 · 25 November 2026</span><span data-es>Versión 1.1 · 25 de noviembre de 2026</span><span data-de>Version 1.1 · 25. November 2026</span><span class="sep"></span><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-de.pdf" data-de>Als PDF herunterladen</a></div>
+  <div class="docmeta"><span data-fr>Version 1.2 · 23 décembre 2026</span><span data-en>Version 1.2 · 23 December 2026</span><span data-es>Versión 1.2 · 23 de diciembre de 2026</span><span data-de>Version 1.2 · 23. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-de.pdf" data-de>Als PDF herunterladen</a></div>
 </div>
 
 <div class="layout">
@@ -251,7 +251,7 @@
   <p><strong>Control instantáneo.</strong> Tras iniciar NOLVOR y dictar unas frases, los siguientes comandos de PowerShell enumeran las conexiones abiertas en ese instante por el programa y sus subprocesos, incluido WebView2. El resultado esperado es vacío.</p></div><div data-de><h2>Unabhängige Überprüfung, dass keine Verbindung besteht</h2>
   <p><strong>Momentaufnahme.</strong> Nach dem Start von NOLVOR und dem Diktat einiger Sätze listen die folgenden PowerShell-Befehle die in diesem Augenblick offenen Verbindungen des Programms und seiner Unterprozesse auf, einschließlich WebView2. Das erwartete Ergebnis ist leer.</p></div>
 <pre class="card" style="overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#C9D2DD;white-space:pre"><code>$all = Get-CimInstance Win32_Process
-$ids = @(($all | Where-Object Name -like 'nidervoice*.exe').ProcessId)
+$ids = @(($all | Where-Object Name -like 'NOLVOR*.exe').ProcessId)
 do { $n = $ids.Count
      $ids += @($all | Where-Object { $ids -contains $_.ParentProcessId -and $ids -notcontains $_.ProcessId }).ProcessId
 } while ($ids.Count -gt $n)
@@ -264,7 +264,7 @@ auditpol /set /subcategory:$sub /success:enable /failure:enable
 # ... use NOLVOR normally: start, dictate, close ...
 $f = @{ LogName = 'Security'; Id = 5156, 5157; StartTime = $start }
 Get-WinEvent -FilterHashtable $f -ErrorAction SilentlyContinue |
-  Where-Object { $_.Message -match 'nidervoice|msedgewebview2' } |
+  Where-Object { $_.Message -match 'nolvor|msedgewebview2' } |
   Select-Object TimeCreated, Id, Message | Format-List
 auditpol /set /subcategory:$sub /success:disable /failure:disable</code></pre>
 <div data-fr><p>Les lignes éventuelles vers 127.0.0.1 ou ::1 correspondent à des échanges internes au poste. Le filtre inclut le moteur d'affichage WebView2, que d'autres applications peuvent également utiliser. La dernière commande est à omettre si cet audit était déjà actif dans l'organisation.</p></div><div data-en><p>Any lines to 127.0.0.1 or ::1 correspond to exchanges internal to the workstation. The filter includes the WebView2 rendering engine, which other applications may also use. The last command is to be omitted if this auditing was already active in the organisation.</p></div><div data-es><p>Las posibles líneas hacia 127.0.0.1 o ::1 corresponden a intercambios internos del puesto. El filtro incluye el motor de visualización WebView2, que otras aplicaciones también pueden utilizar. El último comando debe omitirse si esta auditoría ya estaba activa en la organización.</p></div><div data-de><p>Etwaige Zeilen zu 127.0.0.1 oder ::1 entsprechen Vorgängen innerhalb des Arbeitsplatzes. Der Filter schließt die Anzeige-Engine WebView2 ein, die auch von anderen Anwendungen genutzt werden kann. Der letzte Befehl entfällt, wenn diese Überwachung in der Organisation bereits aktiv war.</p></div>
@@ -277,7 +277,7 @@ auditpol /set /subcategory:$sub /success:disable /failure:disable</code></pre>
   <p>Im Sinne einer gestaffelten Verteidigung kann zudem jede ausgehende Verbindung des Programms in der Windows-Firewall gesperrt werden:</p>
 </div>
 <pre class="card" style="overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#C9D2DD;white-space:pre"><code>New-NetFirewallRule -DisplayName "NOLVOR - sortant bloque" -Direction Outbound `
-  -Program "C:\Program Files\NiderVoice\nidervoice.exe" -Action Block</code></pre>
+  -Program "C:\Program Files\NOLVOR\NOLVOR.exe" -Action Block</code></pre>
 <div data-fr><p>Le chemin est à adapter au dossier d'installation. Un script de mesure plus complet, qui compare également le cache DNS avant et après, est fourni sur demande.</p></div>
 <div data-en><p>The path is to be adapted to the installation folder. A more complete measurement script, which also compares the DNS cache before and after, is provided on request.</p></div><div data-es><p>La ruta debe adaptarse a la carpeta de instalación. Se facilita, previa solicitud, un script de medición más completo, que compara además la caché DNS antes y después.</p></div><div data-de><p>Der Pfad ist an den Installationsordner anzupassen. Ein umfassenderes Messskript, das auch den DNS-Cache vorher und nachher vergleicht, wird auf Anfrage bereitgestellt.</p></div>
 </section>
