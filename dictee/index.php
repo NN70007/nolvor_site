@@ -685,7 +685,7 @@ td.n{text-align:right;white-space:nowrap}
 <footer class="pied">
   <a href="/" title="nolvor.com"><img class="logo-jour" src="/assets/nolvor-logo.svg?v=20261223" width="94" height="18" alt="NOLVOR"><img class="logo-nuit" src="/assets/nolvor-logo-sombre.svg?v=20261223" width="94" height="18" alt="NOLVOR"></a>
   <div class="pied-tx"><p>NOLVOR est un logiciel de dictée. Ce n'est pas un dispositif médical. Relisez et validez le texte avant de l'utiliser.</p>
-  <p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a> · © 2026 NOLVOR</p></div>
+  <p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a> · NOLVOR™ — © 2026 NOLVOR Labs. Distribué par GOKYO&nbsp;S.à&nbsp;r.l.‑S.</p></div>
 <?php if ($s): ?>
   <div class="temoins">
   <button type="button" id="fiche" class="pastille cache" aria-haspopup="dialog"><?= $icone('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>') ?><span id="ficheTx"></span></button>
