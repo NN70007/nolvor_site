@@ -14,7 +14,7 @@ const NV_ADMIN_EMAILS = [
     'solenne@niedercorn.com',
     's.niedercorn@gmail.com',
 ];
-const NV_MAIL_FROM = 'NOLVOR <licences@nidervoice.com>';
+const NV_MAIL_FROM = 'NOLVOR <licences@nolvor.com>';
 
 /** Validité d'un jeton : le logiciel fonctionne 30 jours sans vérification. */
 const NV_TOKEN_DAYS = 30;

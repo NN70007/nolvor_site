@@ -123,7 +123,7 @@
     <div class="label">Poste de travail</div>
     <div class="flow"><span class="n">Microphone</span><span class="a">→</span><span class="n">Audio en mémoire vive</span><span class="a">→</span><span class="n">Modèle local</span><span class="a">→</span><span class="n">Texte</span><span class="a">→</span><span class="n">Application où se trouve le curseur</span></div>
   </div>
-  <div class="flow"><span class="n">Serveur NiderLabs</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Tiers</span><span class="x">✕</span></div>
+  <div class="flow"><span class="n">Serveur NOLVOR</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Tiers</span><span class="x">✕</span></div>
   <h3>Le passage par le presse-papiers</h3>
   <p>Pour insérer le texte dans n'importe quelle application, NOLVOR procède par collage. Ce point intéresse directement le DPO ; il est donc documenté avec précision :</p>
   <ul>
@@ -142,7 +142,7 @@
     <div class="label">Workstation</div>
     <div class="flow"><span class="n">Microphone</span><span class="a">→</span><span class="n">Audio in RAM</span><span class="a">→</span><span class="n">Local model</span><span class="a">→</span><span class="n">Text</span><span class="a">→</span><span class="n">Application under the cursor</span></div>
   </div>
-  <div class="flow"><span class="n">NiderLabs server</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Third parties</span><span class="x">✕</span></div>
+  <div class="flow"><span class="n">NOLVOR server</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Third parties</span><span class="x">✕</span></div>
   <h3>Going through the clipboard</h3>
   <p>To insert text into any application, NOLVOR proceeds by pasting. This point is of direct concern to the DPO and is therefore documented precisely:</p>
   <ul>
@@ -159,7 +159,7 @@
   <div class="label">Equipo</div>
   <div class="flow"><span class="n">Micrófono</span><span class="a">→</span><span class="n">Audio en RAM</span><span class="a">→</span><span class="n">Modelo local</span><span class="a">→</span><span class="n">Texto</span><span class="a">→</span><span class="n">Aplicación bajo el cursor</span></div>
 </div>
-<div class="flow"><span class="n">Servidor de NiderLabs</span><span class="x">✕</span><span class="n">Nube</span><span class="x">✕</span><span class="n">Terceros</span><span class="x">✕</span></div>
+<div class="flow"><span class="n">Servidor de NOLVOR</span><span class="x">✕</span><span class="n">Nube</span><span class="x">✕</span><span class="n">Terceros</span><span class="x">✕</span></div>
 <h3>Pasando por el portapapeles</h3>
 <p>Para insertar el texto en cualquier aplicación, NOLVOR procede mediante pegado. Este punto concierne directamente al DPO, por lo que se documenta con precisión:</p>
 <ul>
@@ -175,7 +175,7 @@
   <div class="label">Arbeitsplatz</div>
   <div class="flow"><span class="n">Mikrofon</span><span class="a">→</span><span class="n">Audio im RAM</span><span class="a">→</span><span class="n">Lokales Modell</span><span class="a">→</span><span class="n">Text</span><span class="a">→</span><span class="n">Anwendung unter dem Cursor</span></div>
 </div>
-<div class="flow"><span class="n">NiderLabs-Server</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Dritte</span><span class="x">✕</span></div>
+<div class="flow"><span class="n">NOLVOR-Server</span><span class="x">✕</span><span class="n">Cloud</span><span class="x">✕</span><span class="n">Dritte</span><span class="x">✕</span></div>
 <h3>Über die Zwischenablage</h3>
 <p>Um Text in eine beliebige Anwendung einzufügen, verwendet NOLVOR das Einfügen aus der Zwischenablage. Dieser Punkt betrifft den Datenschutzbeauftragten unmittelbar und wird daher genau dokumentiert:</p>
 <ul>
@@ -194,7 +194,7 @@
   <p>Un modèle d'IA est un fichier. Comme un logiciel, il peut être altéré, remplacé ou téléchargé depuis une source douteuse. NOLVOR traite donc les modèles comme du code : rien n'est chargé sans vérification.</p>
   <h3>Aujourd'hui <span class="status"><i></i>Opérationnel</span></h3>
   <ul>
-    <li><strong>Modèles NiderLabs</strong> : chaque fichier est accompagné d'une signature Ed25519 (format minisign). Le logiciel vérifie la signature avant de charger le modèle.</li>
+    <li><strong>Modèles NOLVOR</strong> : chaque fichier est accompagné d'une signature Ed25519 (format minisign). Le logiciel vérifie la signature avant de charger le modèle.</li>
     <li><strong>Modèles publics</strong> (Whisper, par exemple) : le logiciel ne propose qu'une liste fermée de fichiers, chacun contrôlé par son empreinte SHA-256.</li>
     <li>Dans les éditions distribuées, un modèle qui ne passe pas la vérification n'apparaît pas et ne peut pas être chargé.</li>
   </ul>
@@ -211,7 +211,7 @@
   <p>An AI model is a file. Like software, it can be altered, swapped or downloaded from a dubious source. NOLVOR therefore treats models like code: nothing is loaded without verification.</p>
   <h3>Today <span class="status"><i></i>Operational</span></h3>
   <ul>
-    <li><strong>NiderLabs models</strong>: each file comes with an Ed25519 signature (minisign format). The software checks the signature before loading the model.</li>
+    <li><strong>NOLVOR models</strong>: each file comes with an Ed25519 signature (minisign format). The software checks the signature before loading the model.</li>
     <li><strong>Public models</strong> (Whisper, for example): the software only offers a closed list of files, each checked against its SHA-256 fingerprint.</li>
     <li>In distributed editions, a model that fails verification is not listed and cannot be loaded.</li>
   </ul>
@@ -226,7 +226,7 @@
 <p>Un modelo de IA es un archivo. Al igual que el software, puede ser modificado, intercambiado o descargado de una fuente dudosa. NOLVOR trata por tanto los modelos como código: nada se carga sin verificación.</p>
 <h3>Hoy <span class="status"><i></i>Operativo</span></h3>
 <ul>
-  <li><strong>Modelos de NiderLabs</strong>: cada archivo viene con una firma Ed25519 (formato minisign). El software verifica la firma antes de cargar el modelo.</li>
+  <li><strong>Modelos de NOLVOR</strong>: cada archivo viene con una firma Ed25519 (formato minisign). El software verifica la firma antes de cargar el modelo.</li>
   <li><strong>Modelos públicos</strong> (como Whisper, por ejemplo): el software solo ofrece una lista cerrada de archivos, cada uno verificado contra su huella SHA-256.</li>
   <li>En las ediciones distribuidas, un modelo que falle la verificación no se lista y no puede cargarse.</li>
 </ul>
@@ -240,7 +240,7 @@
 <p>Ein KI-Modell ist eine Datei. Wie Software kann es verändert, ausgetauscht oder von einer zweifelhaften Quelle heruntergeladen werden. NOLVOR behandelt Modelle daher wie Code: Nichts wird ohne Überprüfung geladen.</p>
 <h3>Heute <span class="status"><i></i>Betriebsbereit</span></h3>
 <ul>
-    <li><strong>NiderLabs-Modelle</strong>: jede Datei verfügt über eine Ed25519-Signatur (minisign-Format). Die Software überprüft die Signatur vor dem Laden des Modells.</li>
+    <li><strong>NOLVOR-Modelle</strong>: jede Datei verfügt über eine Ed25519-Signatur (minisign-Format). Die Software überprüft die Signatur vor dem Laden des Modells.</li>
     <li><strong>Öffentliche Modelle</strong> (Whisper zum Beispiel): die Software bietet nur eine geschlossene Liste von Dateien an, die jeweils anhand ihrer SHA-256-Prüfsumme überprüft werden.</li>
     <li>In verteilten Editionen wird ein Modell, das die Überprüfung nicht besteht, nicht aufgelistet und kann nicht geladen werden.</li>
 </ul>
@@ -262,7 +262,7 @@
     <li>Pas de télémétrie ni de statistiques d'usage dans l'édition sans réseau.</li>
     <li>Pas d'empreinte vocale : NOLVOR n'identifie pas la personne qui parle et ne crée aucun profil biométrique.</li>
     <li>Pas d'analyse du contenu, pas de résumé, pas de suggestion, pas de décision automatisée.</li>
-    <li>Pas d'envoi de texte ou d'audio à NiderLabs, à GOKYO ni à un tiers.</li>
+    <li>Pas d'envoi de texte ou d'audio à NOLVOR, à GOKYO ni à un tiers.</li>
     <li>Pas d'enregistrement audio conservé sur le disque par défaut.</li>
   </ul>
 </div>
@@ -274,7 +274,7 @@
     <li>No telemetry or usage statistics in the offline edition.</li>
     <li>No voiceprint: NOLVOR does not identify the speaker and builds no biometric profile.</li>
     <li>No content analysis, no summaries, no suggestions, no automated decisions.</li>
-    <li>No text or audio sent to NiderLabs, to GOKYO or to any third party.</li>
+    <li>No text or audio sent to NOLVOR, to GOKYO or to any third party.</li>
     <li>No audio recording kept on disk by default.</li>
   </ul>
 </div><div data-es><h2>Qué no hace NOLVOR</h2>
@@ -284,7 +284,7 @@
   <li>No hay telemetría ni estadísticas de uso en la edición sin red.</li>
   <li>No hay huella de voz: NOLVOR no identifica al hablante y no construye ningún perfil biométrico.</li>
   <li>No hay análisis de contenido, no hay resúmenes, no hay sugerencias, no hay decisiones automatizadas.</li>
-  <li>No se envía texto ni audio a NiderLabs, a GOKYO ni a ningún tercero.</li>
+  <li>No se envía texto ni audio a NOLVOR, a GOKYO ni a ningún tercero.</li>
   <li>No se guarda grabación de audio en el disco por defecto.</li>
 </ul></div><div data-de><h2>Was NOLVOR nicht tut</h2>
   <p>Für einen DSB ist die Liste dessen, was ein Tool nicht tut, genauso wichtig wie dessen Funktionen.</p>
@@ -293,7 +293,7 @@
     <li>Keine Telemetrie oder Nutzungsstatistiken in der Offline-Edition.</li>
     <li>Keine Sprachbiometrie: NOLVOR identifiziert den Sprecher nicht und erstellt kein biometrisches Profil.</li>
     <li>Keine Inhaltsanalyse, keine Zusammenfassungen, keine Vorschläge, keine automatisierten Entscheidungen.</li>
-    <li>Kein Text oder Audio wird an NiderLabs, an GOKYO oder an Dritte gesendet.</li>
+    <li>Kein Text oder Audio wird an NOLVOR, an GOKYO oder an Dritte gesendet.</li>
     <li>Keine Audiodatei wird standardmäßig auf der Festplatte gespeichert.</li>
   </ul></div>
 </section>
@@ -417,14 +417,14 @@
 <footer class="pc">
   <div class="w">
     <div class="pc-haut">
-      <div class="pc-marque"><a href="/"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L'IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NiderLabs, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NiderLabs, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NiderLabs, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NiderLabs, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
+      <div class="pc-marque"><a href="/"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L'IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NOLVOR, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NOLVOR, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NOLVOR, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NOLVOR, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
       <nav class="pc-col"><h4><span data-fr>Produit</span><span data-en>Product</span><span data-es>Producto</span><span data-de>Produkt</span></h4><a href="/#comment"><span data-fr>Comment ça marche</span><span data-en>How it works</span><span data-es>Cómo funciona</span><span data-de>So funktioniert es</span></a><a href="/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="/secteurs/"><span data-fr>Secteurs</span><span data-en>Sectors</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/questions/"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a></nav>
       <nav class="pc-col"><h4><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></h4><a href="/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/securite/dpo/"><span data-fr>Kit DPO</span><span data-en>DPO kit</span><span data-es>Kit DPO</span><span data-de>DPO-Kit</span></a><a href="/securite/informatique/"><span data-fr>Kit informatique</span><span data-en>IT kit</span><span data-es>Kit de informática</span><span data-de>IT-Kit</span></a><a href="/securite/rssi/"><span data-fr>Kit RSSI</span><span data-en>CISO kit</span><span data-es>Kit CISO</span><span data-de>CISO-Kit</span></a><a href="/.well-known/security.txt">security.txt</a></nav>
       <nav class="pc-col"><h4><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></h4><a href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a><a href="/entreprise/"><span data-fr>Entreprise</span><span data-en>Company</span><span data-es>Empresa</span><span data-de>Unternehmen</span></a><a href="https://gokyo.lu/" rel="noopener"><span data-fr>Distribution : GOKYO</span><span data-en>Distribution: GOKYO</span><span data-es>Distribución: GOKYO</span><span data-de>Vertrieb: GOKYO</span></a></nav>
     </div>
     <div class="pc-bas">
       <p><b><span data-fr>Outil de saisie de texte par la voix</span><span data-en>Voice text-entry tool</span><span data-es>Herramienta de introducción de texto por voz</span><span data-de>Werkzeug zur Texteingabe per Sprache</span></b> · <span data-fr>Aucun cookie, aucun traceur</span><span data-en>No cookies, no trackers</span><span data-es>Sin cookies ni rastreadores</span><span data-de>Keine Cookies, keine Tracker</span></p>
-      <p class="pc-legal"><a href="/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a> · <a href="/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a> · © 2026 NiderLabs</p>
+      <p class="pc-legal"><a href="/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a> · <a href="/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a> · © 2026 NOLVOR</p>
     </div>
   </div>
 </footer>

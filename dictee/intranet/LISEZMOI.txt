@@ -8,7 +8,7 @@ Ce que fait cette version
 - La reconnaissance vocale se fait entièrement dans le navigateur de chaque utilisateur.
 - Le serveur de l'établissement ne sert que des fichiers : la page, son code et le modèle de reconnaissance,
   chiffré. Il ne reçoit ni son, ni texte, ni phrase secrète. Aucun programme ne tourne sur le serveur.
-- Aucune connexion vers Internet : ni vers NiderLabs, ni vers un autre site. La règle de sécurité de la page (CSP)
+- Aucune connexion vers Internet : ni vers NOLVOR, ni vers un autre site. La règle de sécurité de la page (CSP)
   l'interdit, et le moniteur réseau en bas de la page affiche les échanges mesurés par le navigateur.
 - Rien n'est enregistré : le texte n'existe que dans la page, jusqu'à sa fermeture.
 
@@ -38,4 +38,4 @@ Contrôle indépendant
 - Débrancher le réseau une fois le modèle chargé : la dictée continue de fonctionner.
 
 Contact sécurité : voir https://nolvor.com/.well-known/security.txt (depuis un poste qui a accès à Internet).
-© 2026 NiderLabs. Code de reconnaissance : parakeet.js (MIT, voir app/LICENSE-parakeet.js.txt) et onnxruntime-web (MIT).
+© 2026 NOLVOR. Code de reconnaissance : parakeet.js (MIT, voir app/LICENSE-parakeet.js.txt) et onnxruntime-web (MIT).

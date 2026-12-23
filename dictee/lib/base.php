@@ -8,7 +8,7 @@
 declare(strict_types=1);
 
 const NV_DICTEE_EMAILS = ['jb.niedercorn@gmail.com', 'jb@niedercorn.com'];
-const NV_MAIL_FROM = 'NOLVOR <licences@nidervoice.com>';
+const NV_MAIL_FROM = 'NOLVOR <licences@nolvor.com>';
 if (!defined('NV_APP')) {
     define('NV_APP', 'dictee');
 }

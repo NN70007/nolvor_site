@@ -254,7 +254,7 @@ footer.big .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 .cf-ou{margin:18px 0 0;font-size:14.5px;color:var(--mut)}
 .cf-ou a{color:var(--sky)}
 
-/* Pied de page commun aux sites NiderLabs (même distribution que Crosswind METAR) */
+/* Pied de page commun aux sites NOLVOR (même distribution que Crosswind METAR) */
 footer.pc{--pc-fort:var(--tx);--pc-doux:var(--mut);--pc-trait:var(--line);--pc-accent:var(--sky);border-top:1px solid var(--pc-trait);padding:0;margin-top:0}
 .pc-haut{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px;padding:58px 0 46px}
 .pc-marque p{margin:16px 0 0;font-size:15px;line-height:1.75;color:var(--pc-doux);max-width:44ch}
