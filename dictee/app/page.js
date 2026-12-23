@@ -1073,7 +1073,7 @@ $("dicoExport").addEventListener("click", () => {
   const lignes = ["écrit;voulu;origine", ...liste.map((p) => [p.ecrit, p.voulu, p.origine || "correction"].map(champCsv).join(";"))];
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob(["﻿" + lignes.join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }));
-  a.download = "nidervoice-dictionnaire-" + new Date().toISOString().slice(0, 10) + ".csv";
+  a.download = "nolvor-dictionnaire-" + new Date().toISOString().slice(0, 10) + ".csv";
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   $("rempMsg").textContent = reseau.pluriel(liste.length, "entrée") + " exportée" + (liste.length > 1 ? "s" : "") + ".";
