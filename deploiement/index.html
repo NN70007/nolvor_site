@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" data-langs="en fr es de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Deployment — NOLVOR</title>
+<meta name="description" content="NOLVOR in three forms: MSI application, portable USB version, and a web version where the model runs in the browser.">
+<meta name="theme-color" content="#0A0E15">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deployment — NOLVOR">
+<meta property="og:description" content="NOLVOR in three forms: MSI application, portable USB version, and a web version where the model runs in the browser.">
+<link rel="canonical" href="https://nolvor.com/deploiement/">
+<meta property="og:url" content="https://nolvor.com/deploiement/">
+<meta property="og:image" content="https://nolvor.com/assets/og-image.jpg?v=20261116d">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/nv.css?v=20261204c">
+</head>
+<body>
+<canvas id="dots" aria-hidden="true"></canvas>
+<header>
+  <div class="w bar">
+    <a class="logo" href="/" aria-label="NOLVOR"><img src="/assets/nolvor-logo-sombre.svg?v=20261116" width="146" height="28" alt="NOLVOR"></a>
+    <nav class="main-nav" aria-label="Navigation"><a href="/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/deploiement/" aria-current=page><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/secteurs/"><span data-fr>Secteurs</span><span data-en>Industries</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a></nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="pill light" href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="w page-head">
+  <div class="crumbs"><a href="/">NOLVOR</a> / <span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></div>
+  <h1 class="serif"><span data-fr>Trois formes. <em>Un seul principe : rien ne sort.</em></span><span data-en>Three forms. <em>One principle: nothing leaves.</em></span><span data-es>Tres formas. <em>Un principio: nada sale.</em></span><span data-de>Drei Formen. <em>Ein Prinzip: Nichts verlässt das Gerät.</em></span></h1>
+  <p class="lead" data-fr>Une application à installer sur un parc géré, une version portable pour les situations où aucune installation n'est possible, et une version web dans laquelle le modèle s'exécute dans le navigateur. Le choix dépend des postes et des contraintes de l'organisation.</p>
+  <p class="lead" data-en>An application to install across a managed fleet, a portable version for situations where no installation is possible, and a web version in which the model runs in the browser. The choice depends on the organisation's workstations and constraints.</p><p class="lead" data-es>Una aplicación para instalar en un parque gestionado, una versión portátil para las situaciones en las que no es posible ninguna instalación, y una versión web en la que el modelo se ejecuta en el navegador. La elección depende de los puestos y de las restricciones de la organización.</p><p class="lead" data-de>Eine Anwendung zur Installation auf einer verwalteten Flotte, eine portable Version für Situationen, in denen keine Installation möglich ist, und eine Webversion, bei der das Modell im Browser ausgeführt wird. Die Wahl hängt von den Arbeitsplätzen und Rahmenbedingungen der Organisation ab.</p>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#comparer"><span data-fr>Comparer</span><span data-en>Compare</span><span data-es>Comparar</span><span data-de>Vergleichen</span></a>
+    <a href="#msi">MSI</a>
+    <a href="#web">Web</a>
+    <a href="#usb">USB</a>
+    <a href="#pilote"><span data-fr>Un projet pilote</span><span data-en>A pilot project</span><span data-es>Un proyecto piloto</span><span data-de>Ein Pilotprojekt</span></a>
+  </nav>
+  <div class="prose">
+
+<section class="reveal" id="comparer">
+<div data-fr>
+  <h2>Comparer les trois formes</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th></th><th>MSI</th><th>Web</th><th>USB</th></tr>
+    <tr><td>Pour qui</td><td>Parc Windows géré</td><td>Postes sans droit d'installation, accès rapide</td><td>Usage nomade, environnements isolés</td></tr>
+    <tr><td>Où tourne le modèle</td><td>Sur le poste</td><td>Dans le navigateur, sur le poste</td><td>Sur le poste, depuis la clé</td></tr>
+    <tr><td>Écrit dans toutes les applications</td><td>Oui</td><td>Non : texte copié depuis la page</td><td>Oui</td></tr>
+    <tr><td>Fonctionne sans Internet</td><td>Oui</td><td>Après le premier chargement</td><td>Oui</td></tr>
+    <tr><td>Déploiement</td><td>Intune, Configuration Manager, GPO</td><td>Un lien, ou l'intranet de l'organisation</td><td>Copie sur une clé</td></tr>
+    <tr><td>État</td><td><span class="status"><i></i>Opérationnel</span></td><td><span class="status"><i></i>Sur invitation</span> · <span class="status dev"><i></i>Intranet : en préparation</span></td><td><span class="status"><i></i>Opérationnel</span></td></tr>
+  </table></div>
+</div>
+<div data-en>
+  <h2>Compare the three forms</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th></th><th>MSI</th><th>Web</th><th>USB</th></tr>
+    <tr><td>For whom</td><td>Managed Windows fleet</td><td>Devices without install rights, quick access</td><td>Mobile use, isolated environments</td></tr>
+    <tr><td>Where the model runs</td><td>On the device</td><td>In the browser, on the device</td><td>On the device, from the key</td></tr>
+    <tr><td>Writes into any application</td><td>Yes</td><td>No: text copied from the page</td><td>Yes</td></tr>
+    <tr><td>Works without Internet</td><td>Yes</td><td>After first load</td><td>Yes</td></tr>
+    <tr><td>Deployment</td><td>Intune, Configuration Manager, GPO</td><td>A link, or the organisation's intranet</td><td>Copy to a key</td></tr>
+    <tr><td>Status</td><td><span class="status"><i></i>Operational</span></td><td><span class="status"><i></i>By invitation</span> · <span class="status dev"><i></i>Intranet: in preparation</span></td><td><span class="status"><i></i>Operational</span></td></tr>
+  </table></div>
+</div><div data-es><h2>Comparación de las tres formas</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th></th><th>MSI</th><th>Web</th><th>USB</th></tr>
+    <tr><td>Para quién</td><td>Flota gestionada de Windows</td><td>Dispositivos sin derechos de instalación, acceso rápido</td><td>Uso móvil, entornos aislados</td></tr>
+    <tr><td>Dónde se ejecuta el modelo</td><td>En el dispositivo</td><td>En el navegador, en el dispositivo</td><td>En el equipo, desde la memoria USB</td></tr>
+    <tr><td>Escribe en cualquier aplicación</td><td>Sí</td><td>No: texto copiado de la página</td><td>Sí</td></tr>
+    <tr><td>Funciona sin Internet</td><td>Sí</td><td>Después de la primera carga</td><td>Sí</td></tr>
+    <tr><td>Despliegue</td><td>Intune, Configuration Manager, GPO</td><td>Un enlace, o la intranet de la organización</td><td>Copia en una memoria USB</td></tr>
+    <tr><td>Estado</td><td><span class="status"><i></i>Operativo</span></td><td><span class="status"><i></i>Por invitación</span> · <span class="status dev"><i></i>Intranet: en preparación</span></td><td><span class="status"><i></i>Operativo</span></td></tr>
+  </table></div></div><div data-de><h2>Die drei Formen im Vergleich</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th></th><th>MSI</th><th>Web</th><th>USB</th></tr>
+    <tr><td>Für wen</td><td>Verwaltete Windows-Geräteflotte</td><td>Geräte ohne Installationsrechte, schneller Zugriff</td><td>Mobiles Arbeiten, isolierte Umgebungen</td></tr>
+    <tr><td>Wo das Modell läuft</td><td>Auf dem Gerät</td><td>Im Browser, auf dem Gerät</td><td>Auf dem Gerät, vom USB-Stick aus</td></tr>
+    <tr><td>Schreibt in jede Anwendung</td><td>Ja</td><td>Nein: Text wird von der Seite kopiert</td><td>Ja</td></tr>
+    <tr><td>Funktioniert ohne Internet</td><td>Ja</td><td>Nach dem ersten Laden</td><td>Ja</td></tr>
+    <tr><td>Bereitstellung</td><td>Intune, Configuration Manager, GPO</td><td>Ein Link oder das Intranet der Organisation</td><td>Kopie auf einen USB-Stick</td></tr>
+    <tr><td>Status</td><td><span class="status"><i></i>Betriebsbereit</span></td><td><span class="status"><i></i>Auf Einladung</span> · <span class="status dev"><i></i>Intranet: in Vorbereitung</span></td><td><span class="status"><i></i>Betriebsbereit</span></td></tr>
+  </table></div></div>
+</section>
+
+<section class="reveal" id="msi">
+<div data-fr>
+  <h2>L'application MSI, pour les parcs gérés</h2>
+  <p>Il s'agit de la forme de référence pour une organisation. Le paquet s'installe pour tous les utilisateurs, dans un dossier qu'ils ne peuvent pas modifier, et se déploie avec les outils en place. L'<strong>édition sans réseau</strong> retire du programme toute fonction de connexion : pas de mise à jour automatique, pas de téléchargement, pas de télémétrie.</p>
+  <ul>
+    <li>Installation silencieuse, mise à niveau propre d'une version à l'autre.</li>
+    <li>Modèles livrés avec l'installation et vérifiés au chargement.</li>
+    <li>Écrit directement dans le logiciel métier, la messagerie ou le traitement de texte, au curseur.</li>
+    <li>Ancrage : la dictée peut être fixée sur un champ et continuer à s'y écrire pendant que l'utilisateur travaille ailleurs.</li>
+  </ul>
+  <p>Détails techniques : <a href="/securite/informatique/">kit informatique</a>.</p>
+</div>
+<div data-en>
+  <h2>The MSI application, for managed fleets</h2>
+  <p>This is the reference form for an organisation. The package is installed for all users, in a folder they cannot modify, and is deployed with the tools already in place. The <strong>offline edition</strong> removes every connection function from the program: no automatic update, no download, no telemetry.</p>
+  <ul>
+    <li>Silent installation, clean upgrade from one version to the next.</li>
+    <li>Models shipped with the installation and verified at load time.</li>
+    <li>Writes straight into business software, e-mail or the word processor, at the cursor.</li>
+    <li>Anchoring: dictation can be pinned to a field and keep writing there while the user works elsewhere.</li>
+  </ul>
+  <p>Technical details: <a href="/securite/informatique/">IT kit</a>.</p>
+</div><div data-es><h2>La aplicación MSI, para flotas gestionadas</h2>
+<p>Se trata de la forma de referencia para una organización. El paquete se instala para todos los usuarios, en una carpeta que no pueden modificar, y se despliega con las herramientas existentes. La <strong>edición sin red</strong> elimina del programa toda función de conexión: sin actualización automática, sin descargas, sin telemetría.</p>
+<ul>
+  <li>Instalación silenciosa, actualización limpia de una versión a la siguiente.</li>
+  <li>Modelos enviados con la instalación y verificados en el momento de la carga.</li>
+  <li>Escribe directamente en el software empresarial, el correo electrónico o el procesador de textos, en el cursor.</li>
+  <li>Anclaje: el dictado puede fijarse a un campo y seguir escribiendo allí mientras el usuario trabaja en otro lugar.</li>
+</ul>
+<p>Detalles técnicos: <a href="/securite/informatique/">kit de informática</a>.</p></div><div data-de><h2>Die MSI-Anwendung für verwaltete Geräteflotten</h2>
+<p>Dies ist die Referenzform für eine Organisation. Das Paket wird für alle Benutzer in einem Ordner installiert, den sie nicht verändern können, und mit den vorhandenen Werkzeugen bereitgestellt. Die <strong>netzwerklose Edition</strong> entfernt jede Verbindungsfunktion aus dem Programm: keine automatische Aktualisierung, kein Download, keine Telemetrie.</p>
+<ul>
+  <li>Unbeaufsichtigte Installation, sauberes Upgrade von einer Version zur nächsten.</li>
+  <li>Modelle, die mit der Installation geliefert und beim Laden überprüft werden.</li>
+  <li>Direktes Schreiben in Geschäftssoftware, E-Mail oder Textverarbeitung, am Cursor.</li>
+  <li>Verankerung: Diktat kann an einem Feld angeheftet werden und dort weiter schreiben, während der Benutzer anderswo arbeitet.</li>
+</ul>
+<p>Technische Details: <a href="/securite/informatique/">IT-Kit</a>.</p></div>
+</section>
+
+<section class="reveal" id="web">
+<div data-fr>
+  <h2>La version web, sans installation</h2>
+  <p>Contrairement à la plupart des services de dictée en ligne, la version web de NOLVOR <strong>n'envoie pas la voix à un serveur</strong>. La page télécharge le modèle une fois, puis la reconnaissance se fait dans le navigateur, sur le poste. Le texte s'affiche en direct dans la page, d'où l'utilisateur le copie.</p>
+  <ul>
+    <li>Navigateur récent (Chrome, Edge) ; pas de droits d'installation nécessaires.</li>
+    <li>La page interdit au navigateur d'envoyer des données ailleurs que vers son propre serveur, et n'envoie ni la voix ni le texte.</li>
+    <li>En bas de la page, un moniteur affiche les échanges réseau tels que le navigateur les enregistre : nombre d'échanges pendant la dictée, sites contactés, tentatives bloquées. Pour un contrôle indépendant, l'outil « Réseau » du navigateur (F12) ou une coupure d'Internet une fois le modèle chargé : la dictée continue.</li>
+    <li><strong>Sur l'intranet de l'organisation</strong> <span class="status dev"><i></i>En préparation</span> : l'organisation héberge elle-même la page et le modèle. Elle maîtrise alors le code servi à ses postes, ce qu'un service hébergé par un tiers ne permet pas.</li>
+  </ul>
+</div>
+<div data-en>
+  <h2>The web version, with no installation</h2>
+  <p>Unlike most online dictation services, the NOLVOR web version <strong>does not send the voice to a server</strong>. The page downloads the model once, then recognition runs in the browser, on the device. The text appears live in the page, from which the user copies it.</p>
+  <ul>
+    <li>Recent browser (Chrome, Edge); no installation rights needed.</li>
+    <li>The page forbids the browser from sending data anywhere other than its own server, and sends neither the voice nor the text.</li>
+    <li>At the bottom of the page, a monitor shows the network exchanges as the browser records them: exchanges during dictation, sites contacted, blocked attempts. For an independent check, use the browser's Network tool (F12) or disconnect from the Internet once the model is loaded: dictation keeps working.</li>
+    <li><strong>On the organisation's intranet</strong> <span class="status dev"><i></i>In preparation</span>: the organisation hosts the page and the model itself. It thereby controls the code served to its workstations, which a service hosted by a third party does not allow.</li>
+  </ul>
+</div><div data-es><h2>La versión web, sin instalación</h2>
+<p>A diferencia de la mayoría de los servicios de dictado en línea, la versión web de NOLVOR <strong>no envía la voz a un servidor</strong>. La página descarga el modelo una vez, luego el reconocimiento se ejecuta en el navegador, en el dispositivo. El texto aparece en vivo en la página, desde la cual el usuario lo copia.</p>
+<ul>
+    <li>Navegador reciente (Chrome, Edge); no se necesitan derechos de instalación.</li>
+    <li>La página impide que el navegador envíe datos a cualquier lugar distinto de su propio servidor, y no envía ni la voz ni el texto.</li>
+    <li>En la parte inferior de la página, un monitor muestra los intercambios de red tal como los registra el navegador: intercambios durante el dictado, sitios contactados, intentos bloqueados. Para una comprobación independiente, use la herramienta «Red» del navegador (F12) o desconéctese de Internet una vez cargado el modelo: el dictado sigue funcionando.</li>
+    <li><strong>En la intranet de la organización</strong> <span class="status dev"><i></i>En preparación</span>: la propia organización aloja la página y el modelo. Controla así el código servido a sus puestos, algo que un servicio alojado por un tercero no permite.</li>
+</ul></div><div data-de><h2>Die Webversion, ohne Installation</h2>
+<p>Im Gegensatz zu den meisten Online-Diktierdiensten <strong>sendet die NOLVOR-Webversion die Stimme nicht an einen Server</strong>. Die Seite lädt das Modell einmal herunter, dann läuft die Erkennung im Browser auf dem Gerät. Der Text erscheint live auf der Seite, von der der Nutzer ihn kopiert.</p>
+<ul>
+  <li>Aktueller Browser (Chrome, Edge); keine Installationsrechte erforderlich.</li>
+  <li>Die Seite verbietet dem Browser, Daten an einen anderen Ort als ihren eigenen Server zu senden, und sendet weder die Stimme noch den Text.</li>
+  <li>Unten auf der Seite zeigt ein Monitor den Netzwerkverkehr so an, wie der Browser ihn aufzeichnet: Verbindungen während des Diktats, kontaktierte Websites, blockierte Versuche. Zur unabhängigen Prüfung: das Netzwerk-Werkzeug des Browsers (F12) oder die Internetverbindung trennen, sobald das Modell geladen ist – das Diktat funktioniert weiter.</li>
+  <li><strong>Im Intranet der Organisation</strong> <span class="status dev"><i></i>In Vorbereitung</span>: Die Organisation hostet Seite und Modell selbst. Damit kontrolliert sie den an ihre Arbeitsplätze ausgelieferten Code, was ein von Dritten gehosteter Dienst nicht ermöglicht.</li>
+</ul></div>
+</section>
+
+<section class="reveal" id="usb">
+<div data-fr>
+  <h2>La version portable sur clé USB</h2>
+  <p>Pour les consultants, les missions, les laboratoires isolés ou les postes où rien ne peut être installé. Le programme et ses modèles tiennent sur une clé et fonctionnent sans connexion. Les modèles restent vérifiés à chaque chargement.</p>
+  <div class="note warn"><p>De nombreuses organisations bloquent les clés USB, à juste titre. Sur un parc géré, le MSI est à privilégier. En cas d'utilisation de la clé, son chiffrement est recommandé : un tel support peut être perdu.</p></div>
+</div>
+<div data-en>
+  <h2>The portable version on a USB key</h2>
+  <p>For consultants, assignments, isolated labs or devices where nothing can be installed. The program and its models fit on a key and work offline. Models are still verified at every load.</p>
+  <div class="note warn"><p>Many organisations block USB drives, and rightly so. On a managed fleet, the MSI is to be preferred. Where the drive is used, encrypting it is recommended: such a medium can be lost.</p></div>
+</div><div data-es><h2>La versión portátil en una memoria USB</h2>
+  <p>Para consultores, asignaciones, laboratorios aislados o dispositivos donde no se puede instalar nada. El programa y sus modelos caben en una memoria USB y funcionan sin conexión. Los modelos siguen verificándose en cada carga.</p>
+  <div class="note warn"><p>Numerosas organizaciones bloquean las memorias USB, con razón. En un parque gestionado, debe preferirse el MSI. Si se utiliza la memoria, se recomienda cifrarla: un soporte de este tipo puede perderse.</p></div></div><div data-de><h2>Die tragbare Version auf einem USB-Stick</h2>
+  <p>Für Berater, Aufträge, isolierte Labore oder Geräte, auf denen nichts installiert werden kann. Das Programm und seine Modelle passen auf einen Stick und funktionieren offline. Die Modelle werden dennoch bei jedem Laden überprüft.</p>
+  <div class="note warn"><p>Viele Organisationen sperren USB-Sticks, und das zu Recht. Auf einer verwalteten Flotte ist das MSI vorzuziehen. Wird der Stick verwendet, empfiehlt sich seine Verschlüsselung: Ein solcher Datenträger kann verloren gehen.</p></div></div>
+</section>
+
+<section class="reveal" id="pilote">
+<div data-fr>
+  <h2>Commencer par un projet pilote</h2>
+  <p>Un démarrage à périmètre réduit est recommandé :</p>
+  <ol>
+    <li>Le DPO et le service informatique examinent les <a href="/securite/">kits de sécurité</a>.</li>
+    <li>Le service informatique vérifie l'absence de connexion sur un poste de test.</li>
+    <li>Quelques utilisateurs dictent pendant plusieurs semaines dans leurs logiciels habituels.</li>
+    <li>L'organisation décide du déploiement au vu de leurs retours.</li>
+  </ol>
+</div>
+<div data-en>
+  <h2>Start with a pilot</h2>
+  <p>A start on a limited scope is recommended:</p>
+  <ol>
+    <li>The DPO and the IT department review the <a href="/securite/">security kits</a>.</li>
+    <li>IT verifies there are no connections on a test device.</li>
+    <li>A few users dictate for several weeks in their usual software.</li>
+    <li>The organisation decides on deployment in the light of their feedback.</li>
+  </ol>
+</div><div data-es><h2>Comience con un piloto</h2>
+  <p>Se recomienda un inicio con un perímetro reducido:</p>
+  <ol>
+    <li>El DPO y el departamento de informática examinan los <a href="/securite/">kits de seguridad</a>.</li>
+    <li>El departamento de informática verifica que no hay conexiones en un dispositivo de prueba.</li>
+    <li>Unos pocos usuarios dictan durante varias semanas en su software habitual.</li>
+    <li>La organización decide el despliegue a la vista de sus valoraciones.</li>
+  </ol></div><div data-de><h2>Beginnen Sie mit einem Pilotprojekt</h2>
+<p>Empfohlen wird ein Einstieg in begrenztem Umfang:</p>
+<ol>
+  <li>Der Datenschutzbeauftragte und die IT-Abteilung prüfen die <a href="/securite/">Sicherheitskits</a>.</li>
+  <li>Die IT prüft, ob auf einem Testgerät keine Verbindungen bestehen.</li>
+  <li>Einige Nutzer diktieren mehrere Wochen lang in ihrer üblichen Software.</li>
+  <li>Die Organisation entscheidet auf Grundlage ihrer Rückmeldungen über die Bereitstellung.</li>
+</ol></div>
+</section>
+
+  </div>
+</div>
+
+<div class="cta-band"><div class="card"><div><div class="label"><span data-fr>Étape suivante</span><span data-en>Next step</span><span data-es>Siguiente paso</span><span data-de>Nächster Schritt</span></div><h2 class="serif" style="margin-top:10px"><span data-fr>Parlons de votre déploiement.</span><span data-en>Let's talk about your deployment.</span><span data-es>Hablemos de su despliegue.</span><span data-de>Sprechen wir über Ihre Einführung.</span></h2></div><a class="pill light" href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a></div></div>
+</main>
+<footer class="pc">
+  <div class="w">
+    <div class="pc-haut">
+      <div class="pc-marque"><a href="/"><img src="/assets/nolvor-logo-sombre.svg?v=20261116" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L'IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NiderLabs, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NiderLabs, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NiderLabs, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NiderLabs, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
+      <nav class="pc-col"><h4><span data-fr>Produit</span><span data-en>Product</span><span data-es>Producto</span><span data-de>Produkt</span></h4><a href="/#comment"><span data-fr>Comment ça marche</span><span data-en>How it works</span><span data-es>Cómo funciona</span><span data-de>So funktioniert es</span></a><a href="/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="/secteurs/"><span data-fr>Secteurs</span><span data-en>Sectors</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/questions/"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a></nav>
+      <nav class="pc-col"><h4><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></h4><a href="/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/securite/dpo/"><span data-fr>Kit DPO</span><span data-en>DPO kit</span><span data-es>Kit DPO</span><span data-de>DPO-Kit</span></a><a href="/securite/informatique/"><span data-fr>Kit informatique</span><span data-en>IT kit</span><span data-es>Kit de informática</span><span data-de>IT-Kit</span></a><a href="/securite/rssi/"><span data-fr>Kit RSSI</span><span data-en>CISO kit</span><span data-es>Kit CISO</span><span data-de>CISO-Kit</span></a><a href="/.well-known/security.txt">security.txt</a></nav>
+      <nav class="pc-col"><h4><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></h4><a href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a><a href="/entreprise/"><span data-fr>Entreprise</span><span data-en>Company</span><span data-es>Empresa</span><span data-de>Unternehmen</span></a><a href="https://gokyo.lu/" rel="noopener"><span data-fr>Distribution : GOKYO</span><span data-en>Distribution: GOKYO</span><span data-es>Distribución: GOKYO</span><span data-de>Vertrieb: GOKYO</span></a></nav>
+    </div>
+    <div class="pc-bas">
+      <p><b><span data-fr>Outil de saisie de texte par la voix</span><span data-en>Voice text-entry tool</span><span data-es>Herramienta de introducción de texto por voz</span><span data-de>Werkzeug zur Texteingabe per Sprache</span></b> · <span data-fr>Aucun cookie, aucun traceur</span><span data-en>No cookies, no trackers</span><span data-es>Sin cookies ni rastreadores</span><span data-de>Keine Cookies, keine Tracker</span></p>
+      <p class="pc-legal"><a href="/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a> · <a href="/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a> · © 2026 NiderLabs</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nv.js?v=20261204c"></script>
+</body>
+</html>

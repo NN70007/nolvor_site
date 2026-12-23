@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-langs="en fr es de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Site privacy — NOLVOR</title>
+<meta name="description" content="This site uses no cookies and no trackers. Here is exactly what data it processes, and why.">
+<meta name="theme-color" content="#0A0E15">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Site privacy — NOLVOR">
+<meta property="og:description" content="This site uses no cookies and no trackers. Here is exactly what data it processes, and why.">
+<link rel="canonical" href="https://nolvor.com/confidentialite/">
+<meta property="og:url" content="https://nolvor.com/confidentialite/">
+<meta property="og:image" content="https://nolvor.com/assets/og-image.jpg?v=20261116d">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/nv.css?v=20261204c">
+</head>
+<body>
+<canvas id="dots" aria-hidden="true"></canvas>
+<header>
+  <div class="w bar">
+    <a class="logo" href="/" aria-label="NOLVOR"><img src="/assets/nolvor-logo-sombre.svg?v=20261116" width="146" height="28" alt="NOLVOR"></a>
+    <nav class="main-nav" aria-label="Navigation"><a href="/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/secteurs/"><span data-fr>Secteurs</span><span data-en>Industries</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a></nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="pill light" href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="w page-head">
+  <div class="crumbs"><a href="/">NOLVOR</a> / <span data-fr>Confidentialité du site</span><span data-en>Site privacy</span><span data-es>Privacidad del sitio</span><span data-de>Datenschutz der Website</span></div>
+  <h1 class="serif"><span data-fr>Ce site ne vous suit pas. <em>Voici exactement ce qu'il traite.</em></span><span data-en>This site does not track you. <em>Here is exactly what it processes.</em></span><span data-es>Este sitio no le rastrea. <em>Aquí tiene exactamente lo que procesa.</em></span><span data-de>Diese Website verfolgt Sie nicht. <em>Hier sehen Sie genau, was sie verarbeitet.</em></span></h1>
+  <p class="lead" data-fr>Cette page concerne le site nolvor.com. Le logiciel NOLVOR, lui, ne transmet aucune donnée : voir la page <a href="/securite/">Sécurité</a>.</p>
+  <p class="lead" data-en>This page covers the nolvor.com website. The NOLVOR software itself transmits no data: see the <a href="/securite/">Security</a> page.</p><p class="lead" data-es>Esta página cubre el sitio web nolvor.com. El software NOLVOR no transmite ningún dato: consulte la página de <a href="/securite/">Seguridad</a>.</p><p class="lead" data-de>Diese Seite betrifft die Website nolvor.com. Die NOLVOR-Software selbst überträgt keine Daten: siehe die <a href="/securite/">Sicherheitsseite</a>.</p>
+  <div class="docmeta"><span data-fr>Version 1.3 · 4 décembre 2026</span><span data-en>Version 1.3 · 4 December 2026</span><span data-es>Versión 1.3 · 4 de diciembre de 2026</span><span data-de>Version 1.3 · 4. Dezember 2026</span></div>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#resume"><span data-fr>En bref</span><span data-en>In short</span><span data-es>En resumen</span><span data-de>Kurz gesagt</span></a>
+    <a href="#donnees"><span data-fr>Données traitées</span><span data-en>Data processed</span><span data-es>Datos procesados</span><span data-de>Verarbeitete Daten</span></a>
+    <a href="#prive"><span data-fr>Espaces privés</span><span data-en>Private areas</span><span data-es>Áreas privadas</span><span data-de>Private Bereiche</span></a>
+    <a href="#droits"><span data-fr>Droits des personnes</span><span data-en>Rights of individuals</span><span data-es>Derechos de las personas</span><span data-de>Rechte der Betroffenen</span></a>
+  </nav>
+  <div class="prose">
+
+<section class="reveal" id="resume">
+<div data-fr>
+  <h2>En bref</h2>
+  <ul>
+    <li><strong>Aucun cookie</strong> sur les pages publiques.</li>
+    <li><strong>Aucun outil de mesure d'audience</strong>, aucun traceur, aucune publicité.</li>
+    <li><strong>Aucune ressource tierce</strong> : polices, scripts et images sont servis par ce site. La politique de sécurité des pages interdit au navigateur de charger quoi que ce soit ailleurs. Seul l'envoi du formulaire de contact s'adresse à un service extérieur, décrit ci-dessous.</li>
+    <li>Le choix de langue est mémorisé <strong>dans le navigateur de l'utilisateur</strong> uniquement ; il n'est jamais transmis.</li>
+  </ul>
+</div>
+<div data-en>
+  <h2>In short</h2>
+  <ul>
+    <li><strong>No cookies</strong> on public pages.</li>
+    <li><strong>No audience-measurement tools</strong>, no trackers, no advertising.</li>
+    <li><strong>No third-party resources</strong>: fonts, scripts and images are served by this site. The pages' security policy forbids the browser from loading anything from elsewhere. Only the submission of the contact form is addressed to an external service, described below.</li>
+    <li>The language choice is stored <strong>in the user's browser</strong> only; it is never transmitted.</li>
+  </ul>
+</div><div data-es><h2>En resumen</h2>
+  <ul>
+    <li><strong>Ninguna cookie</strong> en las páginas públicas.</li>
+    <li><strong>Ninguna herramienta de medición de audiencia</strong>, ni rastreadores, ni publicidad.</li>
+    <li><strong>Ningún recurso de terceros</strong>: las fuentes, los scripts y las imágenes los sirve este sitio. La política de seguridad de las páginas prohíbe al navegador cargar nada de otro lugar. Solo el envío del formulario de contacto se dirige a un servicio externo, descrito más abajo.</li>
+    <li>La elección de idioma se memoriza únicamente <strong>en el navegador del usuario</strong>; nunca se transmite.</li>
+  </ul></div><div data-de><h2>Kurz gesagt</h2>
+  <ul>
+    <li><strong>Keine Cookies</strong> auf öffentlichen Seiten.</li>
+    <li><strong>Keine Tools zur Besuchermessung</strong>, keine Tracker, keine Werbung.</li>
+    <li><strong>Keine Drittressourcen</strong>: Schriften, Skripte und Bilder werden von dieser Website ausgeliefert. Die Sicherheitsrichtlinie der Seiten untersagt dem Browser, etwas von anderswo zu laden. Lediglich das Absenden des Kontaktformulars richtet sich an einen externen Dienst, der unten beschrieben wird.</li>
+    <li>Die Sprachwahl wird ausschließlich <strong>im Browser des Nutzers</strong> gespeichert; sie wird niemals übermittelt.</li>
+  </ul></div>
+</section>
+
+<section class="reveal" id="donnees">
+<div data-fr>
+  <h2>Données traitées</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Donnée</th><th>Pourquoi</th><th>Durée</th></tr>
+    <tr><td>Journaux techniques du serveur (adresse IP, date, page demandée, navigateur)</td><td>Fonctionnement et sécurité de l'hébergement</td><td>Selon la politique de l'hébergeur</td></tr>
+    <tr><td>Messages adressés à <span class="mel" data-u="contact" data-d="nolvor.com" data-voir>contact [at] nolvor.com</span> ou envoyés par le formulaire de contact (nom, adresse e-mail, organisation, fonction, objet, message)</td><td>Réponse à la demande et suivi de celle-ci</td><td>Le temps de la relation, puis archivage limité</td></tr>
+    <tr><td>Langue choisie (stockage local du navigateur)</td><td>Affichage du site dans la langue de l'utilisateur</td><td>Jusqu'à l'effacement des données du navigateur par l'utilisateur</td></tr>
+  </table></div>
+  <p>Responsable du traitement : GOKYO S.à r.l.-S, Luxembourg. Hébergeur : Hostinger International Ltd. Les messages du formulaire de contact sont reçus par un service Google (feuille de calcul privée et messagerie), utilisé comme prestataire technique ; ils ne sont ni cédés ni utilisés à d'autres fins.</p>
+</div>
+<div data-en>
+  <h2>Data processed</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Data</th><th>Why</th><th>Retention</th></tr>
+    <tr><td>Server technical logs (IP address, date, page requested, browser)</td><td>Operation and security of the hosting</td><td>According to the host's policy</td></tr>
+    <tr><td>Messages addressed to <span class="mel" data-u="contact" data-d="nolvor.com" data-voir>contact [at] nolvor.com</span> or sent through the contact form (name, e-mail address, organisation, role, subject, message)</td><td>Responding to the request and following it up</td><td>For the duration of the relationship, then limited archiving</td></tr>
+    <tr><td>Chosen language (browser local storage)</td><td>Displaying the site in the user's language</td><td>Until the user clears the browser data</td></tr>
+  </table></div>
+  <p>Data controller: GOKYO S.à r.l.-S, Luxembourg. Hosting provider: Hostinger International Ltd. Messages from the contact form are received by a Google service (private spreadsheet and e-mail), used as a technical provider; they are neither transferred nor used for any other purpose.</p>
+</div><div data-es><h2>Datos procesados</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Datos</th><th>Motivo</th><th>Conservación</th></tr>
+    <tr><td>Registros técnicos del servidor (dirección IP, fecha, página solicitada, navegador)</td><td>Operación y seguridad del alojamiento</td><td>Según la política del proveedor de alojamiento</td></tr>
+    <tr><td>Mensajes dirigidos a <span class="mel" data-u="contact" data-d="nolvor.com" data-voir>contact [at] nolvor.com</span> o enviados mediante el formulario de contacto (nombre, correo electrónico, organización, cargo, asunto, mensaje)</td><td>Respuesta a la solicitud y seguimiento de esta</td><td>Durante la duración de la relación, luego archivo limitado</td></tr>
+    <tr><td>Idioma elegido (almacenamiento local del navegador)</td><td>Visualización del sitio en el idioma del usuario</td><td>Hasta que el usuario borre los datos del navegador</td></tr>
+  </table></div>
+  <p>Responsable del tratamiento: GOKYO S.à r.l.-S, Luxemburgo. Proveedor de alojamiento: Hostinger International Ltd. Los mensajes del formulario de contacto los recibe un servicio de Google (hoja de cálculo privada y correo), utilizado como proveedor técnico; no se ceden ni se utilizan con otros fines.</p></div><div data-de><h2>Verarbeitete Daten</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Daten</th><th>Zweck</th><th>Aufbewahrung</th></tr>
+    <tr><td>Servertechnische Protokolle (IP-Adresse, Datum, angeforderte Seite, Browser)</td><td>Betrieb und Sicherheit des Hostings</td><td>Gemäß der Richtlinie des Hosters</td></tr>
+    <tr><td>An <span class="mel" data-u="contact" data-d="nolvor.com" data-voir>contact [at] nolvor.com</span> gerichtete oder über das Kontaktformular gesendete Nachrichten (Name, E-Mail-Adresse, Organisation, Funktion, Betreff, Nachricht)</td><td>Beantwortung und Nachverfolgung der Anfrage</td><td>Während der Dauer der Beziehung, anschließend begrenzte Archivierung</td></tr>
+    <tr><td>Gewählte Sprache (Browser-Lokal-Speicher)</td><td>Anzeige der Website in der Sprache des Nutzers</td><td>Bis der Nutzer die Browserdaten löscht</td></tr>
+  </table></div>
+  <p>Verantwortlicher: GOKYO S.à r.l.-S, Luxemburg. Hosting-Anbieter: Hostinger International Ltd. Nachrichten aus dem Kontaktformular werden von einem Google-Dienst (private Tabelle und E-Mail) empfangen, der als technischer Dienstleister eingesetzt wird; sie werden weder weitergegeben noch zu anderen Zwecken verwendet.</p></div>
+</section>
+
+<section class="reveal" id="prive">
+<div data-fr>
+  <h2>Espaces privés</h2>
+  <p>Le site comporte des espaces réservés aux personnes autorisées (dictée en ligne, administration). Leur accès repose sur un code à usage unique envoyé par courriel et sur un <strong>cookie de session strictement nécessaire</strong>, déposé seulement après connexion. Dans la dictée en ligne, la voix est traitée dans le navigateur et n'est pas envoyée au serveur. Seule exception, sur demande expresse de l'utilisateur : une liste de mots corrigés, qu'il choisit un à un, part chiffrée pour améliorer le modèle ; le serveur ne peut pas la lire. Les blocs de texte (comptes rendus types) et les réglages personnels (corrections automatiques, ordre des blocs, boutons du micro de dictée) sont chiffrés dans le navigateur avant d'être enregistrés sur le serveur, afin d'être retrouvés sur chaque poste ; le serveur ne peut pas les lire. Le serveur conserve aussi l'adresse e-mail de connexion et un journal des connexions, pour la sécurité de l'accès. Ces données sont effacées automatiquement 12 mois après la dernière utilisation (le journal, 12 mois après chaque connexion) ; l'utilisateur peut aussi supprimer à tout moment ses blocs et réglages depuis les Réglages de la dictée.</p>
+</div>
+<div data-en>
+  <h2>Private areas</h2>
+  <p>The site includes areas reserved for authorised people (online dictation, administration). Access relies on a one-time code sent by e-mail and on a <strong>strictly necessary session cookie</strong>, set only after signing in. In online dictation, the voice is processed in the browser and is not sent to the server. The only exception, at the user's express request: a list of corrected words, chosen one by one, is sent encrypted to improve the model; the server cannot read it. Text blocks (template reports) and personal settings (automatic corrections, block order, dictation microphone buttons) are encrypted in the browser before being stored on the server, so that they are available on every workstation; the server cannot read them. The server also keeps the sign-in e-mail address and a sign-in log, for access security. These data are deleted automatically 12 months after last use (the log, 12 months after each sign-in); users can also delete their blocks and settings at any time from the dictation Settings.</p>
+</div><div data-es><h2>Áreas privadas</h2>
+  <p>El sitio incluye áreas reservadas para personas autorizadas (dictado en línea, administración). El acceso se basa en un código de un solo uso enviado por correo electrónico y en una <strong>cookie de sesión estrictamente necesaria</strong>, que solo se establece después de iniciar sesión. En el dictado en línea, la voz se procesa en el navegador y no se envía al servidor. Única excepción, a petición expresa del usuario: una lista de palabras corregidas, elegidas una a una, se envía cifrada para mejorar el modelo; el servidor no puede leerla. Los bloques de texto (informes tipo) y los ajustes personales (correcciones automáticas, orden de los bloques, botones del micrófono de dictado) se cifran en el navegador antes de guardarse en el servidor, para estar disponibles en cada puesto; el servidor no puede leerlos. El servidor conserva también la dirección de correo de acceso y un registro de conexiones, para la seguridad del acceso. Estos datos se borran automáticamente 12 meses después del último uso (el registro, 12 meses después de cada conexión); el usuario también puede borrar en cualquier momento sus bloques y ajustes desde los Ajustes del dictado.</p></div><div data-de><h2>Private Bereiche</h2>
+  <p>Die Website enthält Bereiche, die für autorisierte Personen reserviert sind (Online-Diktat, Verwaltung). Der Zugriff erfolgt über einen einmaligen Code, der per E-Mail gesendet wird, und über ein <strong>strikt notwendiges Sitzungs-Cookie</strong>, das erst nach dem Einloggen gesetzt wird. Beim Online-Diktat wird die Stimme im Browser verarbeitet und nicht an den Server gesendet. Einzige Ausnahme, auf ausdrücklichen Wunsch des Nutzers: eine Liste korrigierter Wörter, einzeln ausgewählt, wird verschlüsselt gesendet, um das Modell zu verbessern; der Server kann sie nicht lesen. Textbausteine (Musterbefunde) und persönliche Einstellungen (automatische Korrekturen, Reihenfolge der Bausteine, Tasten des Diktiermikrofons) werden im Browser verschlüsselt, bevor sie auf dem Server gespeichert werden, damit sie an jedem Arbeitsplatz verfügbar sind; der Server kann sie nicht lesen. Der Server speichert außerdem die Anmelde-E-Mail-Adresse und ein Anmeldeprotokoll für die Sicherheit des Zugangs. Diese Daten werden 12 Monate nach der letzten Nutzung automatisch gelöscht (das Protokoll 12 Monate nach jeder Anmeldung); Nutzer können ihre Bausteine und Einstellungen außerdem jederzeit in den Einstellungen des Diktats löschen.</p></div>
+</section>
+
+<section class="reveal" id="droits">
+<div data-fr>
+  <h2>Droits des personnes</h2>
+  <p>Toute personne concernée peut demander l'accès à ses données, leur rectification ou leur effacement, et s'opposer à leur traitement, en écrivant à <a class="mel" data-u="contact" data-d="nolvor.com" data-voir href="/contact/">contact [at] nolvor.com</a>. Elle peut également saisir l'autorité de contrôle : au Luxembourg, la Commission nationale pour la protection des données (CNPD).</p>
+  <p>Seule la version française de cette page fait foi.</p>
+</div>
+<div data-en>
+  <h2>Rights of individuals</h2>
+  <p>Any data subject may request access to their data, its rectification or its erasure, and may object to its processing, by writing to <a class="mel" data-u="contact" data-d="nolvor.com" data-voir href="/contact/">contact [at] nolvor.com</a>. They may also lodge a complaint with the supervisory authority: in Luxembourg, the Commission nationale pour la protection des données (CNPD).</p>
+  <p>Only the French version of this page is authoritative.</p>
+</div><div data-es><h2>Derechos de las personas</h2>
+  <p>Todo interesado puede solicitar el acceso a sus datos, su rectificación o su supresión, y oponerse a su tratamiento, escribiendo a <a class="mel" data-u="contact" data-d="nolvor.com" data-voir href="/contact/">contact [at] nolvor.com</a>. Puede asimismo acudir a la autoridad de control: en Luxemburgo, la Commission nationale pour la protection des données (CNPD).</p>
+  <p>Solo la versión francesa de esta página tiene carácter oficial.</p></div><div data-de><h2>Rechte der Betroffenen</h2>
+<p>Jede betroffene Person kann Auskunft über ihre Daten, deren Berichtigung oder Löschung verlangen und der Verarbeitung widersprechen, indem sie an <a class="mel" data-u="contact" data-d="nolvor.com" data-voir href="/contact/">contact [at] nolvor.com</a> schreibt. Sie kann sich zudem an die Aufsichtsbehörde wenden: in Luxemburg an die Commission nationale pour la protection des données (CNPD).</p>
+<p>Nur die französische Version dieser Seite ist verbindlich.</p></div>
+</section>
+
+  </div>
+</div>
+
+<div class="cta-band"><div class="card"><div><div class="label"><span data-fr>Étape suivante</span><span data-en>Next step</span><span data-es>Siguiente paso</span><span data-de>Nächster Schritt</span></div><h2 class="serif" style="margin-top:10px"><span data-fr>Parlons de votre déploiement.</span><span data-en>Let's talk about your deployment.</span><span data-es>Hablemos de su despliegue.</span><span data-de>Sprechen wir über Ihre Einführung.</span></h2></div><a class="pill light" href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a></div></div>
+</main>
+<footer class="pc">
+  <div class="w">
+    <div class="pc-haut">
+      <div class="pc-marque"><a href="/"><img src="/assets/nolvor-logo-sombre.svg?v=20261116" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L'IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NiderLabs, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NiderLabs, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NiderLabs, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NiderLabs, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
+      <nav class="pc-col"><h4><span data-fr>Produit</span><span data-en>Product</span><span data-es>Producto</span><span data-de>Produkt</span></h4><a href="/#comment"><span data-fr>Comment ça marche</span><span data-en>How it works</span><span data-es>Cómo funciona</span><span data-de>So funktioniert es</span></a><a href="/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="/secteurs/"><span data-fr>Secteurs</span><span data-en>Sectors</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/questions/"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a></nav>
+      <nav class="pc-col"><h4><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></h4><a href="/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/securite/dpo/"><span data-fr>Kit DPO</span><span data-en>DPO kit</span><span data-es>Kit DPO</span><span data-de>DPO-Kit</span></a><a href="/securite/informatique/"><span data-fr>Kit informatique</span><span data-en>IT kit</span><span data-es>Kit de informática</span><span data-de>IT-Kit</span></a><a href="/securite/rssi/"><span data-fr>Kit RSSI</span><span data-en>CISO kit</span><span data-es>Kit CISO</span><span data-de>CISO-Kit</span></a><a href="/.well-known/security.txt">security.txt</a></nav>
+      <nav class="pc-col"><h4><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></h4><a href="/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a><a href="/entreprise/"><span data-fr>Entreprise</span><span data-en>Company</span><span data-es>Empresa</span><span data-de>Unternehmen</span></a><a href="https://gokyo.lu/" rel="noopener"><span data-fr>Distribution : GOKYO</span><span data-en>Distribution: GOKYO</span><span data-es>Distribución: GOKYO</span><span data-de>Vertrieb: GOKYO</span></a></nav>
+    </div>
+    <div class="pc-bas">
+      <p><b><span data-fr>Outil de saisie de texte par la voix</span><span data-en>Voice text-entry tool</span><span data-es>Herramienta de introducción de texto por voz</span><span data-de>Werkzeug zur Texteingabe per Sprache</span></b> · <span data-fr>Aucun cookie, aucun traceur</span><span data-en>No cookies, no trackers</span><span data-es>Sin cookies ni rastreadores</span><span data-de>Keine Cookies, keine Tracker</span></p>
+      <p class="pc-legal"><a href="/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a> · <a href="/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a> · © 2026 NiderLabs</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nv.js?v=20261204c"></script>
+</body>
+</html>
