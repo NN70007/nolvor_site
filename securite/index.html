@@ -72,7 +72,7 @@
 
 <section class="reveal" id="principes">
 <div data-fr>
-  <h2>Cinq principes, appliqués dans le code</h2>
+  <h2>Cinq règles, appliquées dans le code</h2>
   <p>Une promesse de confidentialité ne vaut que si elle est inscrite dans le logiciel. Voici les cinq règles de NOLVOR et la façon dont chacune est tenue.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Principe</th><th>Comment il est tenu</th></tr>
@@ -84,7 +84,7 @@
   </table></div>
 </div>
 <div data-en>
-  <h2>Five principles, enforced in code</h2>
+  <h2>Five rules, enforced in code</h2>
   <p>A privacy promise is only worth something if it is written into the software. Here are NOLVOR's five rules and how each one is kept.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Principle</th><th>How it is enforced</th></tr>
@@ -94,7 +94,7 @@
     <tr><td>Only verified models are loaded</td><td>Each model is checked before loading, by signature or by fingerprint. A file altered by a single byte is refused.</td></tr>
     <tr><td>Content is not interpreted</td><td>NOLVOR writes what is dictated. It does not summarise, classify, suggest or decide anything.</td></tr>
   </table></div>
-</div><div data-es><h2>Cinco principios, aplicados en el código</h2>
+</div><div data-es><h2>Cinco reglas, aplicadas en el código</h2>
 <p>Una promesa de privacidad solo vale algo si está escrita en el software. Aquí están las cinco reglas de NOLVOR y cómo se mantiene cada una.</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Principio</th><th>Cómo se aplica</th></tr>
@@ -103,7 +103,7 @@
   <tr><td>Nada se guarda por defecto</td><td>El audio se procesa en memoria. El historial de dictado está desactivado y bloqueado en la edición sin red. El registro técnico local nunca contiene el texto dictado: solo las duraciones, el nombre del modelo y el recuento de caracteres.</td></tr>
   <tr><td>Solo se cargan modelos verificados</td><td>Cada modelo se comprueba antes de cargarse, por firma o por huella. Un archivo alterado por un solo byte es rechazado.</td></tr>
   <tr><td>El contenido no se interpreta</td><td>NOLVOR escribe lo que se dicta. No resume, clasifica, sugiere ni decide nada.</td></tr>
-</table></div></div><div data-de><h2>Fünf Prinzipien, die im Code durchgesetzt werden</h2>
+</table></div></div><div data-de><h2>Fünf Regeln, die im Code durchgesetzt werden</h2>
 <p>Ein Datenschutzversprechen ist nur etwas wert, wenn es in die Software geschrieben wird. Hier sind die fünf Regeln von NOLVOR und wie jede einzelne davon eingehalten wird.</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Prinzip</th><th>Wie es durchgesetzt wird</th></tr>
@@ -196,7 +196,7 @@
   <ul>
     <li><strong>Modèles NOLVOR</strong> : chaque fichier est accompagné d'une signature Ed25519 (format minisign). Le logiciel vérifie la signature avant de charger le modèle.</li>
     <li><strong>Modèles publics</strong> (Whisper, par exemple) : le logiciel ne propose qu'une liste fermée de fichiers, chacun contrôlé par son empreinte SHA-256.</li>
-    <li>Dans les éditions distribuées, un modèle qui ne passe pas la vérification n'apparaît pas et ne peut pas être chargé.</li>
+    <li>Dans toutes les éditions, un modèle qui ne passe pas la vérification n'apparaît pas et ne peut pas être chargé.</li>
   </ul>
   <h3>Prochainement <span class="status dev"><i></i>En développement</span></h3>
   <ul>
@@ -213,7 +213,7 @@
   <ul>
     <li><strong>NOLVOR models</strong>: each file comes with an Ed25519 signature (minisign format). The software checks the signature before loading the model.</li>
     <li><strong>Public models</strong> (Whisper, for example): the software only offers a closed list of files, each checked against its SHA-256 fingerprint.</li>
-    <li>In distributed editions, a model that fails verification is not listed and cannot be loaded.</li>
+    <li>In every edition, a model that fails verification is not listed and cannot be loaded.</li>
   </ul>
   <h3>Coming next <span class="status dev"><i></i>In development</span></h3>
   <ul>
@@ -228,7 +228,7 @@
 <ul>
   <li><strong>Modelos de NOLVOR</strong>: cada archivo viene con una firma Ed25519 (formato minisign). El software verifica la firma antes de cargar el modelo.</li>
   <li><strong>Modelos públicos</strong> (como Whisper, por ejemplo): el software solo ofrece una lista cerrada de archivos, cada uno verificado contra su huella SHA-256.</li>
-  <li>En las ediciones distribuidas, un modelo que falle la verificación no se lista y no puede cargarse.</li>
+  <li>En todas las ediciones, un modelo que falle la verificación no se lista y no puede cargarse.</li>
 </ul>
 <h3>Próximamente <span class="status dev"><i></i>En desarrollo</span></h3>
 <ul>
@@ -242,7 +242,7 @@
 <ul>
     <li><strong>NOLVOR-Modelle</strong>: jede Datei verfügt über eine Ed25519-Signatur (minisign-Format). Die Software überprüft die Signatur vor dem Laden des Modells.</li>
     <li><strong>Öffentliche Modelle</strong> (Whisper zum Beispiel): die Software bietet nur eine geschlossene Liste von Dateien an, die jeweils anhand ihrer SHA-256-Prüfsumme überprüft werden.</li>
-    <li>In verteilten Editionen wird ein Modell, das die Überprüfung nicht besteht, nicht aufgelistet und kann nicht geladen werden.</li>
+    <li>In allen Editionen wird ein Modell, das die Überprüfung nicht besteht, nicht aufgelistet und kann nicht geladen werden.</li>
 </ul>
 <h3>Künftige Entwicklungen <span class="status dev"><i></i>In Entwicklung</span></h3>
 <ul>
@@ -259,10 +259,10 @@
   <p>Pour un DPO, la liste de ce qu'un outil ne fait pas compte autant que ses fonctions.</p>
   <ul>
     <li>Pas de compte utilisateur, pas d'identifiant, pas d'inscription.</li>
-    <li>Pas de télémétrie ni de statistiques d'usage dans l'édition sans réseau.</li>
+    <li>Pas de télémétrie ni de statistiques d'usage, dans aucune édition.</li>
     <li>Pas d'empreinte vocale : NOLVOR n'identifie pas la personne qui parle et ne crée aucun profil biométrique.</li>
     <li>Pas d'analyse du contenu, pas de résumé, pas de suggestion, pas de décision automatisée.</li>
-    <li>Pas d'envoi de texte ou d'audio à NOLVOR, à GOKYO ni à un tiers.</li>
+    <li>Pas d'envoi de texte ou d'audio à l'auteur du logiciel, à GOKYO ni à un tiers.</li>
     <li>Pas d'enregistrement audio conservé sur le disque par défaut.</li>
   </ul>
 </div>
@@ -271,29 +271,29 @@
   <p>For a DPO, the list of what a tool does not do matters as much as its features.</p>
   <ul>
     <li>No user account, no login, no sign-up.</li>
-    <li>No telemetry or usage statistics in the offline edition.</li>
+    <li>No telemetry or usage statistics, in any edition.</li>
     <li>No voiceprint: NOLVOR does not identify the speaker and builds no biometric profile.</li>
     <li>No content analysis, no summaries, no suggestions, no automated decisions.</li>
-    <li>No text or audio sent to NOLVOR, to GOKYO or to any third party.</li>
+    <li>No text or audio sent to the software's author, to GOKYO or to any third party.</li>
     <li>No audio recording kept on disk by default.</li>
   </ul>
 </div><div data-es><h2>Qué no hace NOLVOR</h2>
 <p>Para un DPD, la lista de lo que una herramienta no hace importa tanto como sus características.</p>
 <ul>
   <li>No hay cuenta de usuario, no hay inicio de sesión, no hay registro.</li>
-  <li>No hay telemetría ni estadísticas de uso en la edición sin red.</li>
+  <li>No hay telemetría ni estadísticas de uso, en ninguna edición.</li>
   <li>No hay huella de voz: NOLVOR no identifica al hablante y no construye ningún perfil biométrico.</li>
   <li>No hay análisis de contenido, no hay resúmenes, no hay sugerencias, no hay decisiones automatizadas.</li>
-  <li>No se envía texto ni audio a NOLVOR, a GOKYO ni a ningún tercero.</li>
+  <li>No se envía texto ni audio al autor del software, a GOKYO ni a ningún tercero.</li>
   <li>No se guarda grabación de audio en el disco por defecto.</li>
 </ul></div><div data-de><h2>Was NOLVOR nicht tut</h2>
   <p>Für einen DSB ist die Liste dessen, was ein Tool nicht tut, genauso wichtig wie dessen Funktionen.</p>
   <ul>
     <li>Kein Benutzerkonto, kein Login, keine Registrierung.</li>
-    <li>Keine Telemetrie oder Nutzungsstatistiken in der Offline-Edition.</li>
+    <li>Keine Telemetrie oder Nutzungsstatistiken, in keiner Edition.</li>
     <li>Keine Sprachbiometrie: NOLVOR identifiziert den Sprecher nicht und erstellt kein biometrisches Profil.</li>
     <li>Keine Inhaltsanalyse, keine Zusammenfassungen, keine Vorschläge, keine automatisierten Entscheidungen.</li>
-    <li>Kein Text oder Audio wird an NOLVOR, an GOKYO oder an Dritte gesendet.</li>
+    <li>Kein Text oder Audio wird an den Autor der Software, an GOKYO oder an Dritte gesendet.</li>
     <li>Keine Audiodatei wird standardmäßig auf der Festplatte gespeichert.</li>
   </ul></div>
 </section>
