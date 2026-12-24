@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en" data-langs="en fr es de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IT kit — NOLVOR</title>
+<meta name="description" content="MSI installation, network matrix, self-verification, recommended policies and fingerprints: what an IT department needs to know about NOLVOR.">
+<meta name="theme-color" content="#0B1220">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IT kit — NOLVOR">
+<meta property="og:description" content="MSI installation, network matrix, self-verification, recommended policies and fingerprints: what an IT department needs to know about NOLVOR.">
+<meta property="og:image" content="https://nolvor.com/assets/og-image.jpg?v=20261223">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261223">
+<link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
+<link rel="stylesheet" href="/assets/nv.css?v=20261204c">
+<link rel="stylesheet" href="/bis/bis.css?v=20261224e">
+<link rel="stylesheet" href="/bis/pages.css?v=20261224e">
+</head>
+<body>
+<canvas id="dots" aria-hidden="true"></canvas>
+<header>
+  <div class="w bar">
+    <a class="logo" href="/bis/" aria-label="NOLVOR"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="146" height="28" alt="NOLVOR"></a>
+    <nav class="main-nav" aria-label="Navigation"><a href="/bis/securite/" aria-current=page><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/bis/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/bis/secteurs/"><span data-fr>Secteurs</span><span data-en>Industries</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/bis/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="https://labs.nolvor.com/bis/">Labs</a></nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="pill light" href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="w page-head">
+  <div class="crumbs"><a href="/bis/">NOLVOR</a> / <a href="/bis/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a> / <span data-fr>Informatique</span><span data-en>IT</span><span data-es>Informática</span><span data-de>IT</span></div>
+  <h1 class="serif"><span data-fr>Kit informatique. <em>Installer, contrôler, vérifier.</em></span><span data-en>IT kit. <em>Install, control, verify.</em></span><span data-es>Kit informático. <em>Instalar, controlar, verificar.</em></span><span data-de>IT-Kit. <em>Installieren, kontrollieren, überprüfen.</em></span></h1>
+  <p class="lead" data-fr>Les éléments nécessaires au service informatique pour déployer NOLVOR sur un parc Windows : composants, installation, réseau, accès utilisés sur le poste, stratégies recommandées et vérification par les moyens propres de l’organisation.</p>
+  <p class="lead" data-en>The information the IT department needs to deploy NOLVOR across a Windows fleet: components, installation, network, access used on the workstation, recommended policies and verification by the organisation’s own means.</p><p class="lead" data-es>Los elementos que necesita el departamento de informática para desplegar NOLVOR en un parque Windows: componentes, instalación, red, accesos utilizados en el puesto, directivas recomendadas y verificación con los medios propios de la organización.</p><p class="lead" data-de>Die Angaben, die die IT-Abteilung für die Bereitstellung von NOLVOR auf einer Windows-Flotte benötigt: Komponenten, Installation, Netzwerk, auf dem Arbeitsplatz genutzte Zugriffe, empfohlene Richtlinien und Überprüfung mit eigenen Mitteln der Organisation.</p>
+
+  <div class="docmeta"><span data-fr>Version 1.4 · 24 décembre 2026</span><span data-en>Version 1.4 · 24 December 2026</span><span data-es>Versión 1.4 · 24 de diciembre de 2026</span><span data-de>Version 1.4 · 24. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-de.pdf" data-de>Als PDF herunterladen</a></div>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#composants"><span data-fr>Composants</span><span data-en>Components</span><span data-es>Componentes</span><span data-de>Komponenten</span></a>
+    <a href="#installation"><span data-fr>Installation</span><span data-en>Installation</span><span data-es>Instalación</span><span data-de>Installation</span></a>
+    <a href="#reseau"><span data-fr>Matrice réseau</span><span data-en>Network matrix</span><span data-es>Matriz de red</span><span data-de>Netzwerkmatrix</span></a>
+    <a href="#acces"><span data-fr>Accès sur le poste</span><span data-en>Access on the device</span><span data-es>Acceso en el dispositivo</span><span data-de>Zugriff auf dem Gerät</span></a>
+    <a href="#verifier"><span data-fr>Vérification indépendante</span><span data-en>Independent verification</span><span data-es>Verificación independiente</span><span data-de>Unabhängige Überprüfung</span></a>
+    <a href="#strategies"><span data-fr>Stratégies</span><span data-en>Policies</span><span data-es>Políticas</span><span data-de>Richtlinien</span></a>
+    <a href="#versions"><span data-fr>Versions et empreintes</span><span data-en>Versions and hashes</span><span data-es>Versiones y huellas</span><span data-de>Versionen und Prüfsummen</span></a>
+    <a href="#questions"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a>
+  </nav>
+  <div class="prose">
+
+<section class="reveal" id="composants">
+<div data-fr>
+  <h2>Composants</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Élément</th><th>Détail</th></tr>
+    <tr><td>Application</td><td>Programme Windows 64 bits écrit en Rust (cadre Tauri). Interface affichée par Microsoft Edge WebView2.</td></tr>
+    <tr><td>Moteur de reconnaissance</td><td>Bibliothèques locales (formats GGML/GGUF), exécutées sur le processeur ou la carte graphique. Pas de carte graphique obligatoire.</td></tr>
+    <tr><td>Modèles</td><td>Fichiers livrés dans le dossier <code>models</code> de l’installation, vérifiés au chargement.</td></tr>
+    <tr><td>Réglages</td><td>Quelques kilo-octets dans le profil de l’utilisateur (<code>%APPDATA%</code>), dictionnaire personnel compris : ils suivent les profils itinérants.</td></tr>
+    <tr><td>Journaux techniques</td><td>Dans <code>%LOCALAPPDATA%</code>, sans aucun texte dicté.</td></tr>
+    <tr><td>Prérequis</td><td>Windows 10 ou 11, 64 bits ; WebView2 (présent sur Windows 11) ; un micro ; quelques Go d’espace disque selon les modèles choisis.</td></tr>
+  </table></div>
+</div>
+<div data-en>
+  <h2>Components</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Item</th><th>Detail</th></tr>
+    <tr><td>Application</td><td>64-bit Windows program written in Rust (Tauri framework). Interface rendered by Microsoft Edge WebView2.</td></tr>
+    <tr><td>Recognition engine</td><td>Local libraries (GGML/GGUF formats), run on the CPU or the graphics card. No graphics card required.</td></tr>
+    <tr><td>Models</td><td>Files shipped in the installation’s <code>models</code> folder, verified at load time.</td></tr>
+    <tr><td>Settings</td><td>A few kilobytes in the user profile (<code>%APPDATA%</code>), personal dictionary included: they follow roaming profiles.</td></tr>
+    <tr><td>Technical logs</td><td>In <code>%LOCALAPPDATA%</code>, with no dictated text.</td></tr>
+    <tr><td>Requirements</td><td>Windows 10 or 11, 64-bit; WebView2 (included in Windows 11); a microphone; a few GB of disk space depending on the models chosen.</td></tr>
+  </table></div>
+</div><div data-es><h2>Componentes</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Elemento</th><th>Detalle</th></tr>
+    <tr><td>Aplicación</td><td>Programa de 64 bits para Windows escrito en Rust (framework Tauri). Interfaz renderizada por Microsoft Edge WebView2.</td></tr>
+    <tr><td>Motor de reconocimiento</td><td>Librerías locales (formatos GGML/GGUF), ejecutadas en la CPU o en la tarjeta gráfica. No se requiere tarjeta gráfica.</td></tr>
+    <tr><td>Modelos</td><td>Archivos incluidos en la carpeta <code>models</code> de la instalación, verificados en el momento de la carga.</td></tr>
+    <tr><td>Configuración</td><td>Unos pocos kilobytes en el perfil del usuario (<code>%APPDATA%</code>), incluido el diccionario personal: siguen los perfiles móviles.</td></tr>
+    <tr><td>Registros técnicos</td><td>En <code>%LOCALAPPDATA%</code>, sin texto dictado.</td></tr>
+    <tr><td>Requisitos</td><td>Windows 10 o 11, 64 bits; WebView2 (incluido en Windows 11); un micrófono; unos pocos GB de espacio en disco según los modelos elegidos.</td></tr>
+  </table></div></div><div data-de><h2>Komponenten</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Element</th><th>Details</th></tr>
+    <tr><td>Anwendung</td><td>64-Bit Windows-Programm, geschrieben in Rust (Tauri-Framework). Oberfläche wird von Microsoft Edge WebView2 gerendert.</td></tr>
+    <tr><td>Erkennungs-Engine</td><td>Lokale Bibliotheken (GGML/GGUF-Formate), die auf der CPU oder der Grafikkarte ausgeführt werden. Keine Grafikkarte erforderlich.</td></tr>
+    <tr><td>Modelle</td><td>Dateien, die im <code>models</code>-Ordner der Installation enthalten sind und beim Laden überprüft werden.</td></tr>
+    <tr><td>Einstellungen</td><td>Einige Kilobyte im Benutzerprofil (<code>%APPDATA%</code>), einschließlich des persönlichen Wörterbuchs: Sie folgen servergespeicherten Profilen.</td></tr>
+    <tr><td>Technische Protokolle</td><td>In <code>%LOCALAPPDATA%</code>, ohne Diktattexte.</td></tr>
+    <tr><td>Anforderungen</td><td>Windows 10 oder 11, 64-Bit; WebView2 (in Windows 11 enthalten); ein Mikrofon; einige GB Festplattenspeicher, abhängig von den gewählten Modellen.</td></tr>
+  </table></div></div>
+</section>
+
+<section class="reveal" id="installation">
+<div data-fr>
+  <h2>Installation</h2>
+  <p>Le paquet MSI installe NOLVOR pour tous les utilisateurs, dans <code>Program Files</code>. Les utilisateurs n’ont pas besoin de droits d’administrateur pour s’en servir.</p>
+  <ul>
+    <li>Installation silencieuse : <code>msiexec /i NOLVOR-MSI-&lt;version&gt;.msi /qn</code></li>
+    <li>Désinstallation : <code>msiexec /x NOLVOR-MSI-&lt;version&gt;.msi /qn</code> ou « Applications installées ».</li>
+    <li>Le code de mise à niveau du MSI est stable d’une version à l’autre : une nouvelle version remplace proprement l’ancienne.</li>
+    <li>Un MSI standard se déploie avec les outils en place : Intune, Configuration Manager, stratégie de groupe.</li>
+  </ul>
+  <div class="note warn"><p><strong>Signature du code</strong> <span class="status dev"><i></i>En cours</span><br>La signature Authenticode du programme est en cours d’obtention. D’ici là, Windows affiche « Éditeur inconnu ». Pour autoriser le logiciel avec précision (AppLocker, WDAC, antivirus), utilisez les empreintes SHA-256 fournies avec chaque version.</p></div>
+</div>
+<div data-en>
+  <h2>Installation</h2>
+  <p>The MSI package installs NOLVOR for all users, in <code>Program Files</code>. Users do not need administrator rights to use it.</p>
+  <ul>
+    <li>Silent install: <code>msiexec /i NOLVOR-MSI-&lt;version&gt;.msi /qn</code></li>
+    <li>Uninstall: <code>msiexec /x NOLVOR-MSI-&lt;version&gt;.msi /qn</code> or "Installed apps".</li>
+    <li>The MSI upgrade code is stable across versions: a new version cleanly replaces the old one.</li>
+    <li>A standard MSI is deployed with the tools already in place: Intune, Configuration Manager, group policy.</li>
+  </ul>
+  <div class="note warn"><p><strong>Code signing</strong> <span class="status dev"><i></i>In progress</span><br>Authenticode signing of the program is being obtained. Until then, Windows shows "Unknown publisher". To allow the software precisely (AppLocker, WDAC, antivirus), use the SHA-256 fingerprints supplied with each version.</p></div>
+</div><div data-es><h2>Instalación</h2>
+<p>El paquete MSI instala NOLVOR para todos los usuarios, en <code>Program Files</code>. Los usuarios no necesitan derechos de administrador para utilizarlo.</p>
+<ul>
+    <li>Instalación silenciosa: <code>msiexec /i NOLVOR-MSI-&lt;version&gt;.msi /qn</code></li>
+    <li>Desinstalación: <code>msiexec /x NOLVOR-MSI-&lt;version&gt;.msi /qn</code> o "Aplicaciones instaladas".</li>
+    <li>El código de actualización del MSI es estable entre versiones: una nueva versión reemplaza limpiamente a la anterior.</li>
+    <li>Un MSI estándar se despliega con las herramientas existentes: Intune, Configuration Manager, directiva de grupo.</li>
+</ul>
+<div class="note warn"><p><strong>Firma de código</strong> <span class="status dev"><i></i>En progreso</span><br>Se está obteniendo la firma Authenticode del programa. Hasta entonces, Windows muestra "Editor desconocido". Para permitir el software con precisión (AppLocker, WDAC, antivirus), utilice las huellas SHA-256 suministradas con cada versión.</p></div></div><div data-de><h2>Installation</h2>
+<p>Das MSI-Paket installiert NOLVOR für alle Benutzer im Ordner <code>Program Files</code>. Administratorrechte sind für die Nutzung nicht erforderlich.</p>
+<ul>
+  <li>Unbeaufsichtigte Installation: <code>msiexec /i NOLVOR-MSI-&lt;version&gt;.msi /qn</code></li>
+  <li>Deinstallation: <code>msiexec /x NOLVOR-MSI-&lt;version&gt;.msi /qn</code> oder "Installierte Apps".</li>
+  <li>Der MSI-Upgrade-Code ist stabil über die Versionen hinweg: eine neue Version ersetzt die alte sauber.</li>
+  <li>Ein Standard-MSI wird mit den vorhandenen Werkzeugen bereitgestellt: Intune, Configuration Manager, Gruppenrichtlinie.</li>
+</ul>
+<div class="note warn"><p><strong>Code-Signierung</strong> <span class="status dev"><i></i>In Bearbeitung</span><br>Die Authenticode-Signierung des Programms wird beantragt. Bis dahin zeigt Windows "Unbekannter Herausgeber". Um die Software präzise zuzulassen (AppLocker, WDAC, Antivirenprogramm), verwenden Sie die mit jeder Version gelieferten SHA-256-Prüfsummen.</p></div></div>
+</section>
+
+<section class="reveal" id="reseau">
+<div data-fr>
+  <h2>Matrice réseau</h2>
+  <p>Pour un environnement sensible, l’<strong>édition sans réseau</strong> est recommandée. Son comportement réseau tient en un tableau :</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Fonction</th><th>Édition sans réseau</th></tr>
+    <tr><td>Reconnaissance vocale</td><td>Locale</td></tr>
+    <tr><td>Recherche de mises à jour</td><td>Absente</td></tr>
+    <tr><td>Téléchargement de modèles</td><td>Absent : modèles livrés avec l’installation</td></tr>
+    <tr><td>Services d’IA en ligne</td><td>Absents</td></tr>
+    <tr><td>Télémétrie, licence en ligne</td><td>Absentes</td></tr>
+    <tr><td>Connexions mesurées (TCP, UDP, DNS)</td><td>Aucune</td></tr>
+  </table></div>
+  <p>Dans les autres éditions, la recherche de mises à jour et le téléchargement des modèles de la liste fermée, vérifiés par empreinte, sont désactivés par défaut : ils ne fonctionnent que si l’utilisateur ou le service informatique les active.</p>
+  <p>Dans l’édition sans réseau, les fonctions de connexion ne sont pas seulement désactivées : le code qui pourrait se connecter refuse de s’exécuter. Le composant WebView2 est lancé avec ses services d’arrière-plan coupés (SmartScreen, mises à jour de composants, préchargement DNS, rapports).</p>
+</div>
+<div data-en>
+  <h2>Network matrix</h2>
+  <p>For a sensitive environment, the <strong>offline edition</strong> is recommended. Its network behaviour fits in a single table:</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Function</th><th>Offline edition</th></tr>
+    <tr><td>Speech recognition</td><td>Local</td></tr>
+    <tr><td>Update check</td><td>Absent</td></tr>
+    <tr><td>Model download</td><td>Absent: models ship with the installation</td></tr>
+    <tr><td>Online AI services</td><td>Absent</td></tr>
+    <tr><td>Telemetry, online licensing</td><td>Absent</td></tr>
+    <tr><td>Measured connections (TCP, UDP, DNS)</td><td>None</td></tr>
+  </table></div>
+  <p>In the other editions, update checks and downloads of closed-list models, verified by fingerprint, are off by default: they only work if the user or the IT department turns them on.</p>
+  <p>In the offline edition, connection features are not just disabled: the code that could connect refuses to run. The WebView2 component is started with its background services turned off (SmartScreen, component updates, DNS prefetch, reporting).</p>
+</div><div data-es><h2>Matriz de red</h2>
+<p>Para un entorno sensible, se recomienda la <strong>edición sin red</strong>. Su comportamiento de red cabe en una tabla:</p>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Función</th><th>Edición sin red</th></tr>
+  <tr><td>Reconocimiento de voz</td><td>Local</td></tr>
+  <tr><td>Comprobación de actualizaciones</td><td>Ausente</td></tr>
+  <tr><td>Descarga de modelos</td><td>Ausente: los modelos se incluyen con la instalación</td></tr>
+  <tr><td>Servicios de IA en línea</td><td>Ausentes</td></tr>
+  <tr><td>Telemetría, licencias en línea</td><td>Ausentes</td></tr>
+  <tr><td>Conexiones medidas (TCP, UDP, DNS)</td><td>Ninguna</td></tr>
+</table></div>
+<p>En las demás ediciones, la búsqueda de actualizaciones y la descarga de modelos de la lista cerrada, verificados por huella, están desactivadas por defecto: solo funcionan si el usuario o el departamento de informática las activa.</p>
+<p>En la edición sin red, las funciones de conexión no solo están desactivadas: el código que podría conectarse se niega a ejecutarse. El componente WebView2 se inicia con sus servicios de fondo desactivados (SmartScreen, actualizaciones de componentes, prefetch de DNS, informes).</p></div><div data-de><h2>Netzwerkmatrix</h2>
+<p>Für eine sensible Umgebung wird die <strong>netzwerklose Edition</strong> empfohlen. Ihr Netzwerkverhalten lässt sich in einer Tabelle darstellen:</p>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Funktion</th><th>Offline-Edition</th></tr>
+  <tr><td>Spracherkennung</td><td>Lokal</td></tr>
+  <tr><td>Aktualisierungsprüfung</td><td>Nicht vorhanden</td></tr>
+  <tr><td>Modell-Download</td><td>Nicht vorhanden: Modelle werden mit der Installation ausgeliefert</td></tr>
+  <tr><td>Online-KI-Dienste</td><td>Nicht vorhanden</td></tr>
+  <tr><td>Telemetrie, Online-Lizenzierung</td><td>Nicht vorhanden</td></tr>
+  <tr><td>Gemessene Verbindungen (TCP, UDP, DNS)</td><td>Keine</td></tr>
+</table></div>
+<p>In den anderen Editionen sind die Suche nach Aktualisierungen und das Herunterladen von Modellen aus der geschlossenen Liste, die durch Prüfsummen verifiziert werden, standardmäßig ausgeschaltet: Sie funktionieren nur, wenn der Benutzer oder die IT-Abteilung sie einschaltet.</p>
+<p>In der Offline-Edition sind Verbindungsfunktionen nicht nur deaktiviert: Der Code, der eine Verbindung herstellen könnte, weigert sich zu laufen. Die WebView2-Komponente wird mit ihren Hintergrunddiensten deaktiviert gestartet (SmartScreen, Komponentenaktualisierungen, DNS-Prefetching, Berichterstattung).</p></div>
+</section>
+
+<section class="reveal" id="acces">
+<div data-fr>
+  <h2>Accès utilisés sur le poste</h2>
+  <p>Un logiciel de dictée doit écouter un raccourci et écrire dans d’autres applications. Ces comportements peuvent alerter un antivirus comportemental ; ils sont communs à tous les logiciels de dictée. Voici la liste complète :</p>
+  <ul>
+    <li><strong>Micro</strong> : seulement pendant la dictée.</li>
+    <li><strong>Raccourci clavier global</strong> et clic du milieu de la souris : seules ces touches sont surveillées.</li>
+    <li><strong>Collage simulé</strong> (Ctrl+V) ou frappe directe dans la fenêtre active.</li>
+    <li><strong>Presse-papiers</strong> : texte marqué pour être exclu de l’historique, de la synchronisation cloud et des logiciels de surveillance, puis effacé une seconde après le collage.</li>
+    <li><strong>UI Automation</strong> de Windows : pour repérer le champ où écrire quand l’utilisateur ancre la dictée sur un champ. Rien n’est lu au-delà du champ visé, rien n’est transmis.</li>
+  </ul>
+</div>
+<div data-en>
+  <h2>Access used on the device</h2>
+  <p>Dictation software has to listen for a shortcut and write into other applications. These behaviours may alert a behavioural antivirus; they are common to all dictation software. Here is the complete list:</p>
+  <ul>
+    <li><strong>Microphone</strong>: only while dictating.</li>
+    <li><strong>Global keyboard shortcut</strong> and middle mouse button: only these keys are watched.</li>
+    <li><strong>Simulated paste</strong> (Ctrl+V) or direct typing into the active window.</li>
+    <li><strong>Clipboard</strong>: text flagged to be excluded from history, cloud sync and monitoring software, then cleared one second after pasting.</li>
+    <li>Windows <strong>UI Automation</strong>: to find the field to write into when the user anchors dictation to a field. Nothing beyond the target field is read, nothing is transmitted.</li>
+  </ul>
+</div><div data-es><h2>Acceso utilizado en el dispositivo</h2>
+<p>El software de dictado debe escuchar un atajo y escribir en otras aplicaciones. Estos comportamientos pueden alertar a un antivirus conductual; son comunes a todo software de dictado. Aquí está la lista completa:</p>
+<ul>
+  <li><strong>Micrófono</strong>: solo mientras se dicta.</li>
+  <li><strong>Atajo global de teclado</strong> y botón central del ratón: solo estas teclas son vigiladas.</li>
+  <li><strong>Pegado simulado</strong> (Ctrl+V) o escritura directa en la ventana activa.</li>
+  <li><strong>Portapapeles</strong>: texto marcado para ser excluido del historial, sincronización en la nube y software de monitorización, luego borrado un segundo después de pegar.</li>
+  <li>Automatización de la <strong>interfaz de usuario de Windows</strong>: para encontrar el campo en el que escribir cuando el usuario ancla el dictado a un campo. Nada más allá del campo objetivo se lee, nada se transmite.</li>
+</ul></div><div data-de><h2>Genutzte Zugriffe auf dem Gerät</h2>
+  <p>Diktiersoftware muss auf eine Tastenkombination hören und in andere Anwendungen schreiben. Diese Verhaltensweisen können einen Verhaltens-Antivirus alarmieren; sie sind bei jeder Diktiersoftware üblich. Hier ist die vollständige Liste:</p>
+  <ul>
+    <li><strong>Mikrofon</strong>: nur während des Diktierens.</li>
+    <li><strong>Globale Tastenkombination</strong> und mittlerer Mausknopf: nur diese Tasten werden überwacht.</li>
+    <li><strong>Simuliertes Einfügen</strong> (Strg+V) oder direktes Tippen in das aktive Fenster.</li>
+    <li><strong>Zwischenablage</strong>: Text wird als vom Verlauf, Cloud-Synchronisation und Überwachungssoftware auszuschließen markiert, dann eine Sekunde nach dem Einfügen gelöscht.</li>
+    <li>Windows <strong>UI Automation</strong>: um das Feld zu finden, in das geschrieben werden soll, wenn der Benutzer das Diktat an ein Feld verankert. Nichts über das Zielfeld hinaus wird gelesen, nichts wird übertragen.</li>
+  </ul></div>
+</section>
+
+<section class="reveal" id="verifier">
+<div data-fr>
+  <h2>Vérification indépendante de l’absence de connexion</h2>
+  <p><strong>Contrôle instantané.</strong> Après le lancement de NOLVOR et la dictée de quelques phrases, les commandes PowerShell suivantes listent les connexions ouvertes à cet instant par le programme et ses sous-processus, WebView2 compris. Le résultat attendu est vide.</p>
+</div>
+<div data-en>
+  <h2>Independent verification of the absence of connections</h2>
+  <p><strong>Snapshot check.</strong> After NOLVOR has been started and a few sentences dictated, the following PowerShell commands list the connections open at that moment by the program and its child processes, WebView2 included. The expected result is empty.</p>
+</div><div data-es><h2>Verificación independiente de la ausencia de conexión</h2>
+  <p><strong>Control instantáneo.</strong> Tras iniciar NOLVOR y dictar unas frases, los siguientes comandos de PowerShell enumeran las conexiones abiertas en ese instante por el programa y sus subprocesos, incluido WebView2. El resultado esperado es vacío.</p></div><div data-de><h2>Unabhängige Überprüfung, dass keine Verbindung besteht</h2>
+  <p><strong>Momentaufnahme.</strong> Nach dem Start von NOLVOR und dem Diktat einiger Sätze listen die folgenden PowerShell-Befehle die in diesem Augenblick offenen Verbindungen des Programms und seiner Unterprozesse auf, einschließlich WebView2. Das erwartete Ergebnis ist leer.</p></div>
+<pre class="card" style="overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#C9D2DD;white-space:pre"><code>$all = Get-CimInstance Win32_Process
+$ids = @(($all | Where-Object Name -like 'NOLVOR*.exe').ProcessId)
+do { $n = $ids.Count
+     $ids += @($all | Where-Object { $ids -contains $_.ParentProcessId -and $ids -notcontains $_.ProcessId } | ForEach-Object ProcessId)
+} while ($ids.Count -gt $n)
+Get-NetTCPConnection | Where-Object { $ids -contains $_.OwningProcess }
+Get-NetUDPEndpoint   | Where-Object { $ids -contains $_.OwningProcess }</code></pre>
+<div data-fr><p><strong>Contrôle continu.</strong> Un relevé instantané peut manquer une connexion brève. Pour couvrir toute une période d’utilisation, l’audit de la plateforme de filtrage de Windows consigne chaque connexion autorisée ou bloquée, avec le programme qui l’a ouverte. Les commandes suivantes, exécutées en tant qu’administrateur, activent cet audit, puis listent les connexions du programme sur la période. Le résultat attendu ne contient aucune adresse extérieure au poste.</p></div><div data-en><p><strong>Continuous check.</strong> A snapshot can miss a brief connection. To cover an entire period of use, Windows Filtering Platform auditing records every permitted or blocked connection, together with the program that opened it. The following commands, run as administrator, enable this auditing and then list the program’s connections over the period. The expected result contains no address outside the workstation.</p></div><div data-es><p><strong>Control continuo.</strong> Un registro instantáneo puede pasar por alto una conexión breve. Para cubrir todo un periodo de uso, la auditoría de la plataforma de filtrado de Windows registra cada conexión permitida o bloqueada, junto con el programa que la ha abierto. Los siguientes comandos, ejecutados como administrador, activan esta auditoría y después enumeran las conexiones del programa durante el periodo. El resultado esperado no contiene ninguna dirección externa al puesto.</p></div><div data-de><p><strong>Fortlaufende Kontrolle.</strong> Eine Momentaufnahme kann eine kurze Verbindung übersehen. Um einen gesamten Nutzungszeitraum abzudecken, protokolliert die Überwachung der Windows-Filterplattform jede zugelassene oder blockierte Verbindung zusammen mit dem Programm, das sie geöffnet hat. Die folgenden Befehle, als Administrator ausgeführt, aktivieren diese Überwachung und listen anschließend die Verbindungen des Programms im Zeitraum auf. Das erwartete Ergebnis enthält keine Adresse außerhalb des Arbeitsplatzes.</p></div>
+<pre class="card" style="overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#C9D2DD;white-space:pre"><code>$start = Get-Date
+$sub = '{0CCE9226-69AE-11D9-BED3-505054503030}'
+auditpol /set /subcategory:$sub /success:enable /failure:enable
+# ... use NOLVOR normally: start, dictate, close ...
+$f = @{ LogName = 'Security'; Id = 5156, 5157; StartTime = $start }
+Get-WinEvent -FilterHashtable $f -ErrorAction SilentlyContinue |
+  Where-Object { $_.Message -match 'nolvor|msedgewebview2' } |
+  Select-Object TimeCreated, Id, Message | Format-List
+auditpol /set /subcategory:$sub /success:disable /failure:disable</code></pre>
+<div data-fr><p>Les lignes éventuelles vers 127.0.0.1 ou ::1 correspondent à des échanges internes au poste. Le filtre inclut le moteur d’affichage WebView2, que d’autres applications peuvent également utiliser. La dernière commande est à omettre si cet audit était déjà actif dans l’organisation.</p></div><div data-en><p>Any lines to 127.0.0.1 or ::1 correspond to exchanges internal to the workstation. The filter includes the WebView2 rendering engine, which other applications may also use. The last command is to be omitted if this auditing was already active in the organisation.</p></div><div data-es><p>Las posibles líneas hacia 127.0.0.1 o ::1 corresponden a intercambios internos del puesto. El filtro incluye el motor de visualización WebView2, que otras aplicaciones también pueden utilizar. El último comando debe omitirse si esta auditoría ya estaba activa en la organización.</p></div><div data-de><p>Etwaige Zeilen zu 127.0.0.1 oder ::1 entsprechen Vorgängen innerhalb des Arbeitsplatzes. Der Filter schließt die Anzeige-Engine WebView2 ein, die auch von anderen Anwendungen genutzt werden kann. Der letzte Befehl entfällt, wenn diese Überwachung in der Organisation bereits aktiv war.</p></div>
+<div data-fr>
+  <p>Au titre de la défense en profondeur, toute connexion sortante du programme peut également être bloquée dans le pare-feu Windows :</p>
+</div>
+<div data-en>
+  <p>As a defence-in-depth measure, any outbound connection from the program may also be blocked in the Windows firewall:</p>
+</div><div data-es><p>Como medida de defensa en profundidad, toda conexión saliente del programa puede bloquearse también en el cortafuegos de Windows:</p></div><div data-de>
+  <p>Im Sinne einer gestaffelten Verteidigung kann zudem jede ausgehende Verbindung des Programms in der Windows-Firewall gesperrt werden:</p>
+</div>
+<pre class="card" style="overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#C9D2DD;white-space:pre"><code>New-NetFirewallRule -DisplayName "NOLVOR - sortant bloque" -Direction Outbound `
+  -Program "C:\Program Files\NOLVOR\NOLVOR.exe" -Action Block</code></pre>
+<div data-fr><p>Le chemin est à adapter au dossier d’installation. Cette règle s’applique à NOLVOR.exe ; l’affichage passe par les processus WebView2 (msedgewebview2.exe), que Windows partage avec d’autres applications. Les bloquer pour tout le poste toucherait ces applications : leur absence de connexion est assurée par les options de lancement décrites plus haut, et se vérifie par les deux contrôles ci-dessus. Un script de mesure plus complet, qui compare également le cache DNS avant et après, est fourni sur demande.</p></div>
+<div data-en><p>The path is to be adapted to the installation folder. This rule applies to NOLVOR.exe; the display runs in WebView2 processes (msedgewebview2.exe), which Windows shares with other applications. Blocking them for the whole device would affect those applications: their absence of connections is ensured by the launch options described above, and can be checked with the two checks above. A more complete measurement script, which also compares the DNS cache before and after, is provided on request.</p></div><div data-es><p>La ruta debe adaptarse a la carpeta de instalación. Esta regla se aplica a NOLVOR.exe; la interfaz se muestra mediante procesos WebView2 (msedgewebview2.exe), que Windows comparte con otras aplicaciones. Bloquearlos en todo el equipo afectaría a esas aplicaciones: la ausencia de conexiones queda garantizada por las opciones de inicio descritas más arriba y puede comprobarse con los dos controles anteriores. Se facilita, previa solicitud, un script de medición más completo, que compara además la caché DNS antes y después.</p></div><div data-de><p>Der Pfad ist an den Installationsordner anzupassen. Diese Regel gilt für NOLVOR.exe; die Anzeige läuft in WebView2-Prozessen (msedgewebview2.exe), die Windows mit anderen Anwendungen teilt. Sie für den ganzen Arbeitsplatz zu blockieren, würde diese Anwendungen beeinträchtigen: Dass sie keine Verbindungen aufbauen, stellen die oben beschriebenen Startoptionen sicher, und es lässt sich mit den beiden obigen Kontrollen überprüfen. Ein umfassenderes Messskript, das auch den DNS-Cache vorher und nachher vergleicht, wird auf Anfrage bereitgestellt.</p></div>
+</section>
+
+<section class="reveal" id="strategies">
+<div data-fr>
+  <h2>Stratégies recommandées</h2>
+  <ul>
+    <li><strong>Chiffrement du disque</strong> (BitLocker) et verrouillage de session : ils protègent les documents produits, que NOLVOR ne stocke pas lui-même.</li>
+    <li><strong>Synchronisation du presse-papiers entre appareils</strong> : NOLVOR en exclut déjà son texte ; elle peut en outre être désactivée pour l’ensemble du poste par stratégie de groupe.</li>
+    <li><strong>Accès au micro</strong> : les applications de bureau sont autorisées à utiliser le micro, les autres applications étant limitées selon la politique de l’organisation.</li>
+    <li><strong>Règles d’exécution</strong> (AppLocker, WDAC) : autorisez NOLVOR par son empreinte, puis par son certificat une fois la signature disponible.</li>
+  </ul>
+  <p><strong>Modèles de stratégie NOLVOR (ADMX)</strong> <span class="status dev"><i></i>En développement</span> : pour imposer depuis la console d’administration les modèles autorisés, les réglages et les fonctions disponibles.</p>
+</div>
+<div data-en>
+  <h2>Recommended policies</h2>
+  <ul>
+    <li><strong>Disk encryption</strong> (BitLocker) and session locking: they protect the documents produced, which NOLVOR does not store itself.</li>
+    <li><strong>Clipboard synchronisation across devices</strong>: NOLVOR already excludes its text from it; it may in addition be disabled for the whole workstation by group policy.</li>
+    <li><strong>Microphone access</strong>: desktop applications are allowed to use the microphone, with other applications restricted according to the organisation’s policy.</li>
+    <li><strong>Execution rules</strong> (AppLocker, WDAC): allow NOLVOR by fingerprint, then by certificate once signing is available.</li>
+  </ul>
+  <p><strong>NOLVOR policy templates (ADMX)</strong> <span class="status dev"><i></i>In development</span>: to enforce from the administration console the authorised models, the settings and the available functions.</p>
+</div><div data-es><h2>Políticas recomendadas</h2>
+<ul>
+  <li><strong>Cifrado de disco</strong> (BitLocker) y bloqueo de sesión: protegen los documentos producidos, que NOLVOR no almacena por sí mismo.</li>
+  <li><strong>Sincronización del portapapeles entre dispositivos</strong>: NOLVOR ya excluye su texto de ella; además, puede desactivarse para todo el puesto mediante directiva de grupo.</li>
+  <li><strong>Acceso al micrófono</strong>: se autoriza a las aplicaciones de escritorio a utilizar el micrófono, limitando las demás aplicaciones según la política de la organización.</li>
+  <li><strong>Reglas de ejecución</strong> (AppLocker, WDAC): permitir NOLVOR por huella, luego por certificado una vez disponible la firma.</li>
+</ul>
+<p><strong>Plantillas de directiva NOLVOR (ADMX)</strong> <span class="status dev"><i></i>En desarrollo</span>: para imponer desde la consola de administración los modelos autorizados, los ajustes y las funciones disponibles.</p></div><div data-de><h2>Empfohlene Richtlinien</h2>
+<ul>
+  <li><strong>Festplattenverschlüsselung</strong> (BitLocker) und Sitzungssperre: Sie schützen die erstellten Dokumente, die NOLVOR selbst nicht speichert.</li>
+  <li><strong>Geräteübergreifende Synchronisierung der Zwischenablage</strong>: NOLVOR schließt seinen Text bereits davon aus; sie kann darüber hinaus per Gruppenrichtlinie für den gesamten Arbeitsplatz deaktiviert werden.</li>
+  <li><strong>Mikrofonzugriff</strong>: Desktop-Anwendungen wird die Nutzung des Mikrofons gestattet, andere Anwendungen werden gemäß der Richtlinie der Organisation eingeschränkt.</li>
+  <li><strong>Ausführungsregeln</strong> (AppLocker, WDAC): Erlauben Sie NOLVOR zunächst per Prüfsumme, dann per Zertifikat, sobald die Signierung verfügbar ist.</li>
+</ul>
+<p><strong>NOLVOR-Richtlinienvorlagen (ADMX)</strong> <span class="status dev"><i></i>In Entwicklung</span>: um über die Verwaltungskonsole die zugelassenen Modelle, die Einstellungen und die verfügbaren Funktionen vorzugeben.</p></div>
+</section>
+
+<section class="reveal" id="versions">
+<div data-fr>
+  <h2>Versions et empreintes</h2>
+  <p>Chaque version est livrée avec :</p>
+  <ul>
+    <li>l’empreinte SHA-256 du programme d’installation ;</li>
+    <li>la liste des empreintes SHA-256 de tous les fichiers installés ;</li>
+    <li>une fiche de version pour le service informatique.</li>
+  </ul>
+  <p>L’édition sans réseau ne se met jamais à jour d’elle-même : le service informatique déploie chaque nouvelle version, après l’avoir contrôlée.</p>
+</div>
+<div data-en>
+  <h2>Versions and fingerprints</h2>
+  <p>Each version ships with:</p>
+  <ul>
+    <li>the SHA-256 fingerprint of the installer;</li>
+    <li>the list of SHA-256 fingerprints of all installed files;</li>
+    <li>a release sheet for the IT department.</li>
+  </ul>
+  <p>The offline edition never updates itself: the IT department deploys each new version, after having checked it.</p>
+</div><div data-es><h2>Versiones y huellas</h2>
+<p>Cada versión incluye:</p>
+<ul>
+  <li>la huella SHA-256 del instalador;</li>
+  <li>la lista de huellas SHA-256 de todos los archivos instalados;</li>
+  <li>una ficha de versión para el departamento de informática.</li>
+</ul>
+<p>La edición sin red nunca se actualiza por sí sola: el departamento de informática despliega cada nueva versión, tras haberla controlado.</p></div><div data-de><h2>Versionen und Prüfsummen</h2>
+<p>Jede Version enthält:</p>
+<ul>
+  <li>die SHA-256-Prüfsumme des Installers;</li>
+  <li>die Liste der SHA-256-Prüfsummen aller installierten Dateien;</li>
+  <li>ein Versionsblatt für die IT-Abteilung.</li>
+</ul>
+<p>Die netzwerklose Edition aktualisiert sich niemals selbst: Die IT-Abteilung stellt jede neue Version bereit, nachdem sie sie geprüft hat.</p></div>
+</section>
+<section class="reveal" id="questions">
+<h2><span data-fr>Questions fréquentes</span><span data-en>Frequently asked questions</span><span data-es>Preguntas frecuentes</span><span data-de>Häufige Fragen</span></h2>
+<div><details class="qa"><summary><span data-fr>Quelle configuration faut-il ?</span><span data-en>What hardware is needed?</span><span data-es>¿Qué configuración se necesita?</span><span data-de>Welche Ausstattung ist nötig?</span></summary><p data-fr>Un poste Windows. La carte graphique accélère la reconnaissance mais n’est pas obligatoire : tout fonctionne aussi sur le processeur. Un modèle occupe de 700 à 850 Mo environ sur le disque.</p><p data-en>A Windows workstation. A graphics card speeds up recognition but is not required: everything also runs on the CPU. A model takes roughly 700 to 850 MB on disk.</p><p data-es>Un equipo Windows. La tarjeta gráfica acelera el reconocimiento pero no es obligatoria: todo funciona también con el procesador. Un modelo ocupa entre 700 y 850 MB aproximadamente en disco.</p><p data-de>Ein Windows-Arbeitsplatz. Eine Grafikkarte beschleunigt die Erkennung, ist aber nicht erforderlich: Alles läuft auch auf dem Prozessor. Ein Modell belegt etwa 700 bis 850 MB auf der Festplatte.</p></details><details class="qa"><summary><span data-fr>Comment se font les mises à jour ?</span><span data-en>How are updates handled?</span><span data-es>¿Cómo se hacen las actualizaciones?</span><span data-de>Wie erfolgen Updates?</span></summary><p data-fr>La recherche de mises à jour est désactivée par défaut : le logiciel ne contacte aucun serveur. Le service informatique déploie chaque nouvelle version au moment qu’il choisit. L’édition sans réseau ne contient aucun module de mise à jour.</p><p data-en>Checking for updates is disabled by default: the software contacts no server. The IT department deploys each new version at the time of its choosing. The offline edition contains no update module at all.</p><p data-es>La búsqueda de actualizaciones está desactivada por defecto: el software no contacta con ningún servidor. El departamento de informática despliega cada nueva versión en el momento que decide. La edición sin red no contiene ningún módulo de actualización.</p><p data-de>Die Suche nach Aktualisierungen ist standardmäßig deaktiviert: Die Software kontaktiert keinen Server. Die IT-Abteilung stellt jede neue Version zu dem von ihr gewählten Zeitpunkt bereit. Die netzwerklose Edition enthält kein Aktualisierungsmodul.</p></details><details class="qa"><summary><span data-fr>Le logiciel fonctionne-t-il sans Internet ?</span><span data-en>Does the software work without Internet?</span><span data-es>¿Funciona el programa sin Internet?</span><span data-de>Funktioniert die Software ohne Internet?</span></summary><p data-fr>Oui, entièrement : la reconnaissance, le dictionnaire et l’insertion du texte se font sur le poste.</p><p data-en>Yes, entirely: recognition, the dictionary and text insertion all happen on the workstation.</p><p data-es>Sí, por completo: el reconocimiento, el diccionario y la inserción del texto se realizan en el equipo.</p><p data-de>Ja, vollständig: Erkennung, Wörterbuch und Texteinfügung finden auf dem Arbeitsplatz statt.</p></details><details class="qa"><summary><span data-fr>Et avec Citrix ?</span><span data-en>What about Citrix?</span><span data-es>¿Y con Citrix?</span><span data-de>Und mit Citrix?</span></summary><p data-fr>NOLVOR, installé sur le poste, dicte dans les applications ouvertes par Citrix. Si la session bloque le presse-papiers, le texte est saisi touche par touche.</p><p data-en>NOLVOR, installed on the workstation, dictates into applications opened through Citrix. If the session blocks the clipboard, the text is typed keystroke by keystroke.</p><p data-es>NOLVOR, instalado en el equipo, dicta en las aplicaciones abiertas mediante Citrix. Si la sesión bloquea el portapapeles, el texto se introduce tecla a tecla.</p><p data-de>NOLVOR, auf dem Arbeitsplatz installiert, diktiert in über Citrix geöffnete Anwendungen. Blockiert die Sitzung die Zwischenablage, wird der Text Taste für Taste eingegeben.</p></details><details class="qa"><summary><span data-fr>Peut-on charger un autre modèle ?</span><span data-en>Can another model be loaded?</span><span data-es>¿Se puede cargar otro modelo?</span><span data-de>Kann ein anderes Modell geladen werden?</span></summary><p data-fr>Uniquement un modèle vérifié : signé par NOLVOR, ou figurant sur la liste fermée d’empreintes des modèles publics. Tout autre fichier est refusé, de sorte que l’organisation connaît avec exactitude le modèle exécuté sur ses postes.</p><p data-en>Only a verified model: signed by NOLVOR, or included in the closed list of fingerprints of public models. Any other file is rejected, so that the organisation knows exactly which model is running on its workstations.</p><p data-es>Únicamente un modelo verificado: firmado por NOLVOR o incluido en la lista cerrada de huellas de los modelos públicos. Cualquier otro archivo es rechazado, de modo que la organización conoce con exactitud el modelo que se ejecuta en sus puestos.</p><p data-de>Ausschließlich ein geprüftes Modell: von NOLVOR signiert oder in der geschlossenen Liste der Prüfsummen öffentlicher Modelle enthalten. Jede andere Datei wird zurückgewiesen, sodass die Organisation genau weiß, welches Modell auf ihren Arbeitsplätzen läuft.</p></details></div>
+<p class="small" style="margin-top:20px"><a href="/bis/questions/"><span data-fr>Toutes les questions sur NOLVOR</span><span data-en>All questions about NOLVOR</span><span data-es>Todas las preguntas sobre NOLVOR</span><span data-de>Alle Fragen zu NOLVOR</span></a></p>
+</section>
+
+
+  </div>
+</div>
+
+<div class="cta-band"><div class="card"><div><div class="label"><span data-fr>Étape suivante</span><span data-en>Next step</span><span data-es>Siguiente paso</span><span data-de>Nächster Schritt</span></div><h2 class="serif" style="margin-top:10px"><span data-fr>Parlons de votre déploiement.</span><span data-en>Let’s talk about your deployment.</span><span data-es>Hablemos de su despliegue.</span><span data-de>Sprechen wir über Ihre Einführung.</span></h2></div><a class="pill light" href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a></div></div>
+</main>
+<footer class="pc">
+  <div class="w">
+    <div class="pc-haut">
+      <div class="pc-marque"><a href="/bis/"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L’IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NOLVOR Labs, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NOLVOR Labs, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NOLVOR Labs, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NOLVOR Labs, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
+      <nav class="pc-col"><h4><span data-fr>Produit</span><span data-en>Product</span><span data-es>Producto</span><span data-de>Produkt</span></h4><a href="/bis/#comment"><span data-fr>Comment ça marche</span><span data-en>How it works</span><span data-es>Cómo funciona</span><span data-de>So funktioniert es</span></a><a href="/bis/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/bis/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="/bis/secteurs/"><span data-fr>Secteurs</span><span data-en>Sectors</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/bis/questions/"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a></nav>
+      <nav class="pc-col"><h4><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></h4><a href="/bis/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/bis/securite/dpo/"><span data-fr>Kit DPO</span><span data-en>DPO kit</span><span data-es>Kit DPO</span><span data-de>DPO-Kit</span></a><a href="/bis/securite/informatique/"><span data-fr>Kit informatique</span><span data-en>IT kit</span><span data-es>Kit de informática</span><span data-de>IT-Kit</span></a><a href="/bis/securite/rssi/"><span data-fr>Kit RSSI</span><span data-en>CISO kit</span><span data-es>Kit CISO</span><span data-de>CISO-Kit</span></a><a href="/.well-known/security.txt">security.txt</a></nav>
+      <nav class="pc-col"><h4><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></h4><a href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a><a href="/bis/entreprise/"><span data-fr>Entreprise</span><span data-en>Company</span><span data-es>Empresa</span><span data-de>Unternehmen</span></a><a href="https://labs.nolvor.com/bis/">NOLVOR Labs</a><a href="https://gokyo.lu/" rel="noopener"><span data-fr>Distribution : GOKYO</span><span data-en>Distribution: GOKYO</span><span data-es>Distribución: GOKYO</span><span data-de>Vertrieb: GOKYO</span></a></nav>
+    </div>
+    <div class="pc-bas">
+      <p><b><span data-fr>Outil de saisie de texte par la voix</span><span data-en>Voice text-entry tool</span><span data-es>Herramienta de introducción de texto por voz</span><span data-de>Werkzeug zur Texteingabe per Sprache</span></b><span class="sep" aria-hidden="true"></span><span data-fr>Aucun cookie, aucun traceur</span><span data-en>No cookies, no trackers</span><span data-es>Sin cookies ni rastreadores</span><span data-de>Keine Cookies, keine Tracker</span></p>
+      <p class="pc-legal"><a href="/bis/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a><span class="sep" aria-hidden="true"></span><a href="/bis/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a><span class="sep" aria-hidden="true"></span>NOLVOR™ — © 2026 NOLVOR Labs. <span data-fr>Distribué par</span><span data-en>Distributed by</span><span data-es>Distribuido por</span><span data-de>Vertrieb durch</span> GOKYO&nbsp;S.à&nbsp;r.l.‑S.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nv.js?v=20261204c"></script>
+</body>
+</html>

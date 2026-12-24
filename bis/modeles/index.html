@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" data-langs="en fr es de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Models — NOLVOR</title>
+<meta name="description" content="Speech-recognition models supported by NOLVOR, integrity checks, and approval by your organisation.">
+<meta name="theme-color" content="#0B1220">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Models — NOLVOR">
+<meta property="og:description" content="Speech-recognition models supported by NOLVOR, integrity checks, and approval by your organisation.">
+<meta property="og:image" content="https://nolvor.com/assets/og-image.jpg?v=20261223">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261223">
+<link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
+<link rel="stylesheet" href="/assets/nv.css?v=20261204c">
+<link rel="stylesheet" href="/bis/bis.css?v=20261224e">
+<link rel="stylesheet" href="/bis/pages.css?v=20261224e">
+</head>
+<body>
+<canvas id="dots" aria-hidden="true"></canvas>
+<header>
+  <div class="w bar">
+    <a class="logo" href="/bis/" aria-label="NOLVOR"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="146" height="28" alt="NOLVOR"></a>
+    <nav class="main-nav" aria-label="Navigation"><a href="/bis/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/bis/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/bis/secteurs/"><span data-fr>Secteurs</span><span data-en>Industries</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/bis/modeles/" aria-current=page><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="https://labs.nolvor.com/bis/">Labs</a></nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="pill light" href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="w page-head">
+<div class="head-grid"><div>
+  <div class="crumbs"><a href="/bis/">NOLVOR</a> / <span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></div>
+  <h1 class="serif"><span data-fr>Des modèles ouverts, <em>sous votre contrôle.</em></span><span data-en>Open models, <em>under your control.</em></span><span data-es>Modelos abiertos, <em>bajo su control.</em></span><span data-de>Offene Modelle, <em>unter Ihrer Kontrolle.</em></span></h1>
+  <p class="lead" data-fr>NOLVOR exécute des modèles de reconnaissance vocale reconnus, sur les postes de l’organisation. Il ne se limite pas à leur exécution : il vérifie qu’il s’agit bien des fichiers attendus et, à terme, de ceux que l’organisation a validés.</p>
+  <p class="lead" data-en>NOLVOR runs recognised speech recognition models on the organisation’s workstations. It does not merely execute them: it verifies that they are indeed the expected files and, in due course, those the organisation has validated.</p><p class="lead" data-es>NOLVOR ejecuta modelos de reconocimiento de voz reconocidos, en los puestos de la organización. No se limita a ejecutarlos: verifica que se trata efectivamente de los archivos esperados y, en el futuro, de los que la organización haya validado.</p><p class="lead" data-de>NOLVOR führt anerkannte Spracherkennungsmodelle auf den Arbeitsplätzen der Organisation aus. Es beschränkt sich nicht auf deren Ausführung: Es prüft, dass es sich tatsächlich um die erwarteten Dateien handelt und künftig um jene, die die Organisation freigegeben hat.</p>
+</div>
+<div class="head-visual reveal" aria-hidden="true"><svg viewBox="0 0 420 250">
+<g font-family="Inter,sans-serif">
+<rect x="14" y="40" width="112" height="70" rx="14" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.18)"/>
+<rect x="154" y="40" width="112" height="70" rx="14" fill="rgba(255,255,255,.04)" stroke="rgba(140,192,242,.5)" stroke-dasharray="5 5"/>
+<rect x="294" y="40" width="112" height="70" rx="14" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.18)"/>
+</g>
+<text x="70" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-fr>NOLVOR</text><text x="70" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-en>NOLVOR</text><text x="70" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-es>NOLVOR</text><text x="70" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-de>NOLVOR</text><text x="70" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-fr>signe</text><text x="70" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-en>signs</text><text x="70" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-es>firma</text><text x="70" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-de>signiert</text>
+<text x="210" y="70" font-family="Inter,sans-serif" font-size="10.5" fill="#F2F5F9" text-anchor="middle" data-fr>Votre organisation</text><text x="210" y="70" font-family="Inter,sans-serif" font-size="10.5" fill="#F2F5F9" text-anchor="middle" data-en>Your organisation</text><text x="210" y="70" font-family="Inter,sans-serif" font-size="10.5" fill="#F2F5F9" text-anchor="middle" data-es>Su organización</text><text x="210" y="70" font-family="Inter,sans-serif" font-size="10.5" fill="#F2F5F9" text-anchor="middle" data-de>Ihre Organisation</text><text x="210" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-fr>contre-signe</text><text x="210" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-en>counter-signs</text><text x="210" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-es>contrafirma</text><text x="210" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-de>gegenzeichnet</text>
+<text x="350" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-fr>Postes</text><text x="350" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-en>Workstations</text><text x="350" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-es>Estaciones de trabajo</text><text x="350" y="70" font-family="Inter,sans-serif" font-size="13" fill="#F2F5F9" text-anchor="middle" data-de>Arbeitsplätze</text><text x="350" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-fr>vérifient</text><text x="350" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-en>verify</text><text x="350" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-es>verifican</text><text x="350" y="90" font-size="11" fill="#9AA6B6" text-anchor="middle" font-family="Inter,sans-serif" data-de>prüfen</text>
+<line class="flowline" x1="128" y1="75" x2="152" y2="75" stroke="#8CC0F2" stroke-width="2"/><line class="flowline" x1="268" y1="75" x2="292" y2="75" stroke="#8CC0F2" stroke-width="2"/>
+<g font-family="Mono,monospace" font-size="10" fill="#6B7787"><text x="70" y="136" text-anchor="middle">Ed25519</text><text x="210" y="136" text-anchor="middle">ORG KEY</text><text x="350" y="136" text-anchor="middle">✓ / ✕</text></g>
+<rect x="14" y="160" width="392" height="62" rx="12" fill="rgba(10,14,21,.6)" stroke="rgba(255,255,255,.1)"/>
+<text x="30" y="186" font-family="Mono,monospace" font-size="10.5" fill="#9AA6B6" data-fr>whisper-large-v3-turbo.gguf · SHA-256</text><text x="30" y="186" font-family="Mono,monospace" font-size="10.5" fill="#9AA6B6" data-en>whisper-large-v3-turbo.gguf · SHA-256</text><text x="30" y="186" font-family="Mono,monospace" font-size="10.5" fill="#9AA6B6" data-es>whisper-large-v3-turbo.gguf · SHA-256</text><text x="30" y="186" font-family="Mono,monospace" font-size="10.5" fill="#9AA6B6" data-de>whisper-large-v3-turbo.gguf · SHA-256</text>
+<text x="30" y="206" font-family="Mono,monospace" font-size="10.5" fill="#5CC08E" class="pulse" data-fr>✓ empreinte identique au catalogue</text><text x="30" y="206" font-family="Mono,monospace" font-size="10.5" fill="#5CC08E" class="pulse" data-en>✓ fingerprint matches the catalogue</text><text x="30" y="206" font-family="Mono,monospace" font-size="10.5" fill="#5CC08E" class="pulse" data-es>✓ la huella coincide con el catálogo</text><text x="30" y="206" font-family="Mono,monospace" font-size="10.5" fill="#5CC08E" class="pulse" data-de>✓ Prüfsumme stimmt mit dem Katalog überein</text>
+<rect x="154" y="16" width="112" height="16" rx="8" fill="rgba(229,181,103,.12)"/><text x="210" y="28" font-family="Mono,monospace" font-size="8.5" letter-spacing="1" fill="#E5B567" text-anchor="middle" data-fr>EN DÉVELOPPEMENT</text><text x="210" y="28" font-family="Mono,monospace" font-size="8.5" letter-spacing="1" fill="#E5B567" text-anchor="middle" data-en>IN DEVELOPMENT</text><text x="210" y="28" font-family="Mono,monospace" font-size="8.5" letter-spacing="1" fill="#E5B567" text-anchor="middle" data-es>EN DESARROLLO</text><text x="210" y="28" font-family="Mono,monospace" font-size="8.5" letter-spacing="1" fill="#E5B567" text-anchor="middle" data-de>IN ENTWICKLUNG</text>
+</svg></div>
+</div>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#catalogue"><span data-fr>Catalogue</span><span data-en>Catalogue</span><span data-es>Catálogo</span><span data-de>Katalog</span></a>
+    <a href="#limites"><span data-fr>Bon à savoir</span><span data-en>Good to know</span><span data-es>Conviene saber</span><span data-de>Wissenswertes</span></a>
+    <a href="#validation"><span data-fr>Validation par l’entreprise</span><span data-en>Validation by the organisation</span><span data-es>Validación por parte de la organización</span><span data-de>Freigabe durch die Organisation</span></a>
+  </nav>
+  <div class="prose">
+
+<section class="reveal" id="catalogue">
+<div data-fr>
+  <h2>Catalogue</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Modèle</th><th>Origine et licence</th><th>Langues</th><th>Contrôle</th></tr>
+    <tr><td>Whisper (plusieurs tailles)</td><td>OpenAI, licence MIT</td><td>Près de 100 langues, qualité variable selon la langue</td><td>Empreinte SHA-256, liste fermée</td></tr>
+    <tr><td>Vox Caladrii FR <span class="status"><i></i>Option</span></td><td>NOLVOR, issu de Parakeet (NVIDIA, licence CC BY 4.0)</td><td>Français, vocabulaire de la radiologie</td><td>Signature Ed25519 NOLVOR</td></tr>
+    <tr><td>Vox Caladrii DE, EN</td><td>NOLVOR</td><td>Allemand, anglais</td><td><span class="status dev"><i></i>En développement</span></td></tr>
+  </table></div>
+  <p>NOLVOR est compatible avec les modèles Whisper ; il n’est ni édité ni approuvé par OpenAI. Whisper est une marque d’OpenAI.</p>
+</div>
+<div data-en>
+  <h2>Catalogue</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Model</th><th>Origin and licence</th><th>Languages</th><th>Check</th></tr>
+    <tr><td>Whisper (several sizes)</td><td>OpenAI, MIT licence</td><td>Nearly 100 languages, quality varies by language</td><td>SHA-256 fingerprint, closed list</td></tr>
+    <tr><td>Vox Caladrii FR <span class="status"><i></i>Option</span></td><td>NOLVOR, derived from Parakeet (NVIDIA, CC BY 4.0 licence)</td><td>French, radiology vocabulary</td><td>NOLVOR Ed25519 signature</td></tr>
+    <tr><td>Vox Caladrii DE, EN</td><td>NOLVOR</td><td>German, English</td><td><span class="status dev"><i></i>In development</span></td></tr>
+  </table></div>
+  <p>NOLVOR is compatible with Whisper models; it is neither published nor endorsed by OpenAI. Whisper is a trademark of OpenAI.</p>
+</div><div data-es><h2>Catálogo</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Modelo</th><th>Origen y licencia</th><th>Idiomas</th><th>Verificación</th></tr>
+    <tr><td>Whisper (varios tamaños)</td><td>OpenAI, licencia MIT</td><td>Casi 100 idiomas, la calidad varía según el idioma</td><td>Huella SHA-256, lista cerrada</td></tr>
+    <tr><td>Vox Caladrii FR <span class="status"><i></i>Opción</span></td><td>NOLVOR, derivado de Parakeet (NVIDIA, licencia CC BY 4.0)</td><td>Francés, vocabulario de radiología</td><td>Firma Ed25519 de NOLVOR</td></tr>
+    <tr><td>Vox Caladrii DE, EN</td><td>NOLVOR</td><td>Alemán, inglés</td><td><span class="status dev"><i></i>En desarrollo</span></td></tr>
+  </table></div>
+  <p>NOLVOR es compatible con los modelos Whisper; no está publicado ni avalado por OpenAI. Whisper es una marca registrada de OpenAI.</p></div><div data-de><h2>Katalog</h2>
+  <div class="tbl-wrap"><table class="tbl">
+    <tr><th>Modell</th><th>Herkunft und Lizenz</th><th>Sprachen</th><th>Prüfung</th></tr>
+    <tr><td>Whisper (verschiedene Größen)</td><td>OpenAI, MIT-Lizenz</td><td>Nahezu 100 Sprachen, Qualität variiert je nach Sprache</td><td>SHA-256-Prüfsumme, geschlossene Liste</td></tr>
+    <tr><td>Vox Caladrii FR <span class="status"><i></i>Option</span></td><td>NOLVOR, abgeleitet von Parakeet (NVIDIA, CC BY 4.0-Lizenz)</td><td>Französisch, radiologischer Wortschatz</td><td>NOLVOR Ed25519-Signatur</td></tr>
+    <tr><td>Vox Caladrii DE, EN</td><td>NOLVOR</td><td>Deutsch, Englisch</td><td><span class="status dev"><i></i>In Entwicklung</span></td></tr>
+  </table></div>
+  <p>NOLVOR ist kompatibel mit Whisper-Modellen; es wird weder von OpenAI herausgegeben noch unterstützt. Whisper ist eine Marke von OpenAI.</p></div>
+</section>
+
+<section class="reveal" id="limites">
+<div data-fr>
+  <h2>Bon à savoir</h2>
+  <ul>
+    <li><strong>Les silences.</strong> Les modèles de type Whisper peuvent produire du texte inventé à partir d’un silence ou d’un bruit. NOLVOR détecte la parole et ne transmet au modèle que les passages parlés, ce qui réduit fortement ce risque sans le supprimer.</li>
+    <li><strong>La ponctuation.</strong> En français, NOLVOR transcrit la ponctuation dictée : « point », « virgule », « à la ligne ».</li>
+    <li><strong>La relecture.</strong> Aucun modèle n’est parfait. Le texte doit toujours être relu avant usage.</li>
+    <li><strong>Le matériel.</strong> Une carte graphique accélère les grands modèles mais n’est pas indispensable.</li>
+  </ul>
+</div>
+<div data-en>
+  <h2>Good to know</h2>
+  <ul>
+    <li><strong>Silence.</strong> Whisper-type models can produce made-up text from silence or noise. NOLVOR detects speech and only passes spoken segments to the model, which greatly reduces this risk without removing it.</li>
+    <li><strong>Punctuation.</strong> In French, NOLVOR transcribes dictated punctuation: “point”, “virgule”, “à la ligne”.</li>
+    <li><strong>Review.</strong> No model is perfect. The text must always be reviewed before use.</li>
+    <li><strong>Hardware.</strong> A graphics card speeds up large models but is not required.</li>
+  </ul>
+</div><div data-es><h2>Conviene saber</h2>
+  <ul>
+    <li><strong>Silencio.</strong> Los modelos tipo Whisper pueden generar texto inventado a partir del silencio o el ruido. NOLVOR detecta la voz y solo pasa los segmentos hablados al modelo, lo que reduce notablemente este riesgo sin eliminarlo.</li>
+    <li><strong>La puntuación.</strong> En francés, NOLVOR transcribe la puntuación dictada: «point», «virgule», «à la ligne».</li>
+    <li><strong>Revisión.</strong> Ningún modelo es perfecto. El texto debe revisarse siempre antes de su uso.</li>
+    <li><strong>Hardware.</strong> Una tarjeta gráfica acelera los modelos grandes, pero no es obligatoria.</li>
+  </ul></div><div data-de><h2>Gut zu wissen</h2>
+<ul>
+  <li><strong>Stille.</strong> Whisper-ähnliche Modelle können aus Stille oder Rauschen erfundene Texte erzeugen. NOLVOR erkennt Sprache und leitet nur gesprochene Abschnitte an das Modell weiter, was dieses Risiko deutlich verringert, ohne es vollständig zu beseitigen.</li>
+  <li><strong>Die Interpunktion.</strong> Im Französischen transkribiert NOLVOR die diktierte Interpunktion: „point“, „virgule“, „à la ligne“.</li>
+  <li><strong>Überprüfung.</strong> Kein Modell ist perfekt. Der Text muss immer vor der Verwendung überprüft werden.</li>
+  <li><strong>Hardware.</strong> Eine Grafikkarte beschleunigt große Modelle, ist aber nicht erforderlich.</li>
+</ul></div>
+</section>
+
+<section class="reveal" id="validation">
+<div data-fr>
+  <h2>Validation par l’organisation</h2>
+  <p>Dans une grande organisation, la question ne porte pas seulement sur l’authenticité d’un modèle, mais aussi sur sa validation interne. Le parcours en cours de construction est le suivant.</p>
+  <ol>
+    <li><strong>NOLVOR signe</strong> chaque modèle distribué : le fichier est celui d’origine, non modifié. <span class="status"><i></i>Opérationnel</span></li>
+    <li><strong>Le service informatique examine</strong> la fiche du modèle (origine, licence, empreinte, langues, résultats de test) et le teste. <span class="status dev"><i></i>En développement</span></li>
+    <li><strong>Il le contre-signe</strong> avec la clé de l’organisation, qui ne quitte jamais ses locaux. <span class="status dev"><i></i>En développement</span></li>
+    <li><strong>Les postes n’acceptent</strong> que les modèles contre-signés, distribués par les moyens propres de l’organisation. <span class="status dev"><i></i>En développement</span></li>
+    <li><strong>Chaque validation est tracée</strong> et exportable pour l’inventaire IA de l’organisation et ses auditeurs. <span class="status dev"><i></i>En développement</span></li>
+  </ol>
+  <p>Les organisations souhaitant participer à la conception de ce parcours peuvent <a class="mel" data-u="contact" data-d="nolvor.com" href="/bis/contact/">prendre contact</a>.</p>
+</div>
+<div data-en>
+  <h2>Validation by the organisation</h2>
+  <p>In a large organisation, the question concerns not only the authenticity of a model but also its internal validation. The process currently being built is as follows.</p>
+  <ol>
+    <li><strong>NOLVOR signs</strong> every distributed model: the file is the original, unmodified. <span class="status"><i></i>Operational</span></li>
+    <li><strong>The IT department reviews</strong> the model sheet (origin, licence, fingerprint, languages, test results) and tests it. <span class="status dev"><i></i>In development</span></li>
+    <li><strong>It counter-signs it</strong> with the organisation’s key, which never leaves its premises. <span class="status dev"><i></i>In development</span></li>
+    <li><strong>Workstations accept</strong> only counter-signed models, distributed by the organisation’s own means. <span class="status dev"><i></i>In development</span></li>
+    <li><strong>Each validation is logged</strong> and exportable for the organisation’s AI inventory and its auditors. <span class="status dev"><i></i>In development</span></li>
+  </ol>
+  <p>Organisations wishing to take part in designing this process are invited to <a class="mel" data-u="contact" data-d="nolvor.com" href="/bis/contact/">get in touch</a>.</p>
+</div><div data-es><h2>Validación por parte de la organización</h2>
+  <p>En una gran organización, la cuestión no se refiere únicamente a la autenticidad de un modelo, sino también a su validación interna. El recorrido en construcción es el siguiente.</p>
+  <ol>
+    <li><strong>NOLVOR firma</strong> cada modelo distribuido: el archivo es el original, sin modificaciones. <span class="status"><i></i>Operativo</span></li>
+    <li><strong>El departamento de informática examina</strong> la ficha del modelo (origen, licencia, huella, idiomas, resultados de prueba) y lo prueba. <span class="status dev"><i></i>En desarrollo</span></li>
+    <li><strong>Lo contrafirma</strong> con la clave de la organización, que nunca abandona sus instalaciones. <span class="status dev"><i></i>En desarrollo</span></li>
+    <li><strong>Los puestos solo aceptan</strong> los modelos contrafirmados, distribuidos con los medios propios de la organización. <span class="status dev"><i></i>En desarrollo</span></li>
+    <li><strong>Cada validación queda registrada</strong> y es exportable para el inventario de IA de la organización y sus auditores. <span class="status dev"><i></i>En desarrollo</span></li>
+  </ol>
+  <p>Las organizaciones que deseen participar en el diseño de este recorrido pueden <a class="mel" data-u="contact" data-d="nolvor.com" href="/bis/contact/">ponerse en contacto</a>.</p></div><div data-de><h2>Freigabe durch die Organisation</h2>
+<p>In einer großen Organisation betrifft die Frage nicht nur die Echtheit eines Modells, sondern auch seine interne Freigabe. Der derzeit entstehende Ablauf ist der folgende.</p>
+<ol>
+  <li><strong>NOLVOR signiert</strong> jedes verteilte Modell: Die Datei ist die ursprüngliche, unveränderte. <span class="status"><i></i>Betriebsbereit</span></li>
+  <li><strong>Die IT-Abteilung prüft</strong> das Modellblatt (Herkunft, Lizenz, Prüfsumme, Sprachen, Testergebnisse) und testet das Modell. <span class="status dev"><i></i>In Entwicklung</span></li>
+  <li><strong>Sie gegensigniert es</strong> mit dem Schlüssel der Organisation, der deren Räumlichkeiten niemals verlässt. <span class="status dev"><i></i>In Entwicklung</span></li>
+  <li><strong>Die Arbeitsplätze akzeptieren</strong> ausschließlich gegensignierte Modelle, die mit eigenen Mitteln der Organisation verteilt werden. <span class="status dev"><i></i>In Entwicklung</span></li>
+  <li><strong>Jede Freigabe wird protokolliert</strong> und ist für das KI-Inventar der Organisation und ihre Prüfer exportierbar. <span class="status dev"><i></i>In Entwicklung</span></li>
+</ol>
+<p>Organisationen, die an der Gestaltung dieses Ablaufs mitwirken möchten, können <a class="mel" data-u="contact" data-d="nolvor.com" href="/bis/contact/">Kontakt aufnehmen</a>.</p></div>
+</section>
+
+  </div>
+</div>
+
+<div class="cta-band"><div class="card"><div><div class="label"><span data-fr>Étape suivante</span><span data-en>Next step</span><span data-es>Siguiente paso</span><span data-de>Nächster Schritt</span></div><h2 class="serif" style="margin-top:10px"><span data-fr>Parlons de votre déploiement.</span><span data-en>Let’s talk about your deployment.</span><span data-es>Hablemos de su despliegue.</span><span data-de>Sprechen wir über Ihre Einführung.</span></h2></div><a class="pill light" href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a></div></div>
+</main>
+<footer class="pc">
+  <div class="w">
+    <div class="pc-haut">
+      <div class="pc-marque"><a href="/bis/"><img src="/assets/nolvor-logo-sombre.svg?v=20261223" width="136" height="26" alt="NOLVOR"></a><p><span data-fr>L’IA vocale, sous votre contrôle</span><span data-en>Voice AI, under your control</span><span data-es>La IA de voz, bajo su control</span><span data-de>Sprach-KI unter Ihrer Kontrolle</span><br><span data-fr>Conçu par NOLVOR Labs, distribué exclusivement par GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-en>Designed by NOLVOR Labs, distributed exclusively by GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxembourg</span><span data-es>Diseñado por NOLVOR Labs, distribuido en exclusiva por GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburgo</span><span data-de>Entwickelt von NOLVOR Labs, exklusiv vertrieben von GOKYO&nbsp;S.à&nbsp;r.l.‑S, Luxemburg</span></p></div>
+      <nav class="pc-col"><h4><span data-fr>Produit</span><span data-en>Product</span><span data-es>Producto</span><span data-de>Produkt</span></h4><a href="/bis/#comment"><span data-fr>Comment ça marche</span><span data-en>How it works</span><span data-es>Cómo funciona</span><span data-de>So funktioniert es</span></a><a href="/bis/deploiement/"><span data-fr>Déploiement</span><span data-en>Deployment</span><span data-es>Despliegue</span><span data-de>Bereitstellung</span></a><a href="/bis/modeles/"><span data-fr>Modèles</span><span data-en>Models</span><span data-es>Modelos</span><span data-de>Modelle</span></a><a href="/bis/secteurs/"><span data-fr>Secteurs</span><span data-en>Sectors</span><span data-es>Sectores</span><span data-de>Branchen</span></a><a href="/bis/questions/"><span data-fr>Questions</span><span data-en>Questions</span><span data-es>Preguntas</span><span data-de>Fragen</span></a></nav>
+      <nav class="pc-col"><h4><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></h4><a href="/bis/securite/"><span data-fr>Sécurité</span><span data-en>Security</span><span data-es>Seguridad</span><span data-de>Sicherheit</span></a><a href="/bis/securite/dpo/"><span data-fr>Kit DPO</span><span data-en>DPO kit</span><span data-es>Kit DPO</span><span data-de>DPO-Kit</span></a><a href="/bis/securite/informatique/"><span data-fr>Kit informatique</span><span data-en>IT kit</span><span data-es>Kit de informática</span><span data-de>IT-Kit</span></a><a href="/bis/securite/rssi/"><span data-fr>Kit RSSI</span><span data-en>CISO kit</span><span data-es>Kit CISO</span><span data-de>CISO-Kit</span></a><a href="/.well-known/security.txt">security.txt</a></nav>
+      <nav class="pc-col"><h4><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></h4><a href="/bis/contact/"><span data-fr>Contact</span><span data-en>Contact</span><span data-es>Contacto</span><span data-de>Kontakt</span></a><a href="/bis/entreprise/"><span data-fr>Entreprise</span><span data-en>Company</span><span data-es>Empresa</span><span data-de>Unternehmen</span></a><a href="https://labs.nolvor.com/bis/">NOLVOR Labs</a><a href="https://gokyo.lu/" rel="noopener"><span data-fr>Distribution : GOKYO</span><span data-en>Distribution: GOKYO</span><span data-es>Distribución: GOKYO</span><span data-de>Vertrieb: GOKYO</span></a></nav>
+    </div>
+    <div class="pc-bas">
+      <p><b><span data-fr>Outil de saisie de texte par la voix</span><span data-en>Voice text-entry tool</span><span data-es>Herramienta de introducción de texto por voz</span><span data-de>Werkzeug zur Texteingabe per Sprache</span></b><span class="sep" aria-hidden="true"></span><span data-fr>Aucun cookie, aucun traceur</span><span data-en>No cookies, no trackers</span><span data-es>Sin cookies ni rastreadores</span><span data-de>Keine Cookies, keine Tracker</span></p>
+      <p class="pc-legal"><a href="/bis/mentions-legales/"><span data-fr>Mentions légales</span><span data-en>Legal notice</span><span data-es>Aviso legal</span><span data-de>Impressum</span></a><span class="sep" aria-hidden="true"></span><a href="/bis/confidentialite/"><span data-fr>Confidentialité</span><span data-en>Privacy</span><span data-es>Privacidad</span><span data-de>Datenschutz</span></a><span class="sep" aria-hidden="true"></span>NOLVOR™ — © 2026 NOLVOR Labs. <span data-fr>Distribué par</span><span data-en>Distributed by</span><span data-es>Distribuido por</span><span data-de>Vertrieb durch</span> GOKYO&nbsp;S.à&nbsp;r.l.‑S.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nv.js?v=20261204c"></script>
+</body>
+</html>
