@@ -44,8 +44,7 @@ function nv_data_dir(): string
     if ($env) {
         $dir = rtrim($env, '/');
     } else {
-        // nolvor.com partage les données de nidervoice.com (même compte Hostinger) :
-        // …/domains/nolvor.com/public_html -> …/domains/nidervoice.com/nidervoice_licences
+        // Données rangées hors du site, dans le dossier d'origine du compte Hostinger (nom historique, à ne pas changer).
         // Jamais de base séparée : si ce dossier est inaccessible, on s'arrête.
         $public = dirname(__DIR__, 2); // …/public_html
         $dir = dirname($public, 2) . '/nidervoice.com/nidervoice_licences';

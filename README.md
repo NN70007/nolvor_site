@@ -1,8 +1,8 @@
 # nolvor.com
 
-Copie de nidervoice.com au nom NOLVOR (23/12/2026). Les deux sites fonctionnent en parallèle et partagent la même administration :
+Site de NOLVOR.
 
-- **Espace d'administration** (`/espace/`) : même script Apps Script et même feuille Google que nidervoice.com (`espace/config.js`). Le code du serveur reste uniquement dans `NN70007/nidervoice_site` ; ce dépôt ne le contient pas et ne le publie jamais.
-- **Licences et dictée** (`/licence/`, `/dictee/`) : mêmes données que nidervoice.com, lues dans `…/domains/nidervoice.com/nidervoice_licences` et `nidervoice_dictee` (même compte Hostinger). Si ces dossiers sont inaccessibles, les pages s'arrêtent : aucune base séparée n'est créée.
-- **Ne pas renommer** : `nidervoice-cle`, `nidervoice-blocs`, `nidervoice-blocs-v1` (clés de chiffrement des données existantes), `nidervoice.exe`, les adresses `@nidervoice.com`.
+- **Espace d'administration** (`/espace/`) : script Apps Script et feuille Google privée (`espace/config.js`). Le code du serveur n'est pas dans ce dépôt.
+- **Licences et dictée** (`/licence/`, `/dictee/`) : les données sont rangées hors du site, dans le dossier de données d'origine du compte Hostinger (chemins dans `licence/lib/config.php` et `dictee/lib/base.php`). Si ce dossier est inaccessible, les pages s'arrêtent : aucune base séparée n'est créée.
+- **Ne pas renommer** les libellés de chiffrement dans `dictee/app/moteur.js` et `dictee/app/blocs.js` : ils servent à relire les données déjà chiffrées.
 - Kits PDF : `python3 espace/dev/kits-pdf.py`.

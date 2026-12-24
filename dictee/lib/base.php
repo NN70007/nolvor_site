@@ -33,7 +33,7 @@ function nv_dev(): bool
 function nv_data_dir(): string
 {
     $env = getenv('NV_DICTEE_DATA');
-    // nolvor.com partage les données de nidervoice.com (même compte Hostinger), sans jamais créer de base séparée.
+    // Données rangées hors du site, dans le dossier d'origine du compte Hostinger (nom historique) ; jamais de base séparée.
     $dir = $env ? rtrim($env, '/') : dirname(__DIR__, 4) . '/nidervoice.com/nidervoice_dictee';
     if (!is_dir($dir) && !($env && @mkdir($dir, 0700, true))) {
         throw new RuntimeException('Dossier des données inaccessible');
