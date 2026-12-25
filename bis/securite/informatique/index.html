@@ -17,8 +17,8 @@
 <link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
 <link rel="stylesheet" href="/assets/nv.css?v=20261204c">
-<link rel="stylesheet" href="/bis/bis.css?v=20261225a">
-<link rel="stylesheet" href="/bis/pages.css?v=20261225a">
+<link rel="stylesheet" href="/bis/bis.css?v=20261225c">
+<link rel="stylesheet" href="/bis/pages.css?v=20261225c">
 </head>
 <body>
 <canvas id="dots" aria-hidden="true"></canvas>
@@ -40,7 +40,7 @@
   <p class="lead" data-fr>Les éléments nécessaires au service informatique pour déployer NOLVOR sur un parc Windows : composants, installation, réseau, accès utilisés sur le poste, stratégies recommandées et vérification par les moyens propres de l’organisation.</p>
   <p class="lead" data-en>The information the IT department needs to deploy NOLVOR across a Windows fleet: components, installation, network, access used on the workstation, recommended policies and verification by the organisation’s own means.</p><p class="lead" data-es>Los elementos que necesita el departamento de informática para desplegar NOLVOR en un parque Windows: componentes, instalación, red, accesos utilizados en el puesto, directivas recomendadas y verificación con los medios propios de la organización.</p><p class="lead" data-de>Die Angaben, die die IT-Abteilung für die Bereitstellung von NOLVOR auf einer Windows-Flotte benötigt: Komponenten, Installation, Netzwerk, auf dem Arbeitsplatz genutzte Zugriffe, empfohlene Richtlinien und Überprüfung mit eigenen Mitteln der Organisation.</p>
 
-  <div class="docmeta"><span data-fr>Version 1.4 · 24 décembre 2026</span><span data-en>Version 1.4 · 24 December 2026</span><span data-es>Versión 1.4 · 24 de diciembre de 2026</span><span data-de>Version 1.4 · 24. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-informatique-de.pdf" data-de>Als PDF herunterladen</a></div>
+  <div class="docmeta"><span data-fr>Version 1.4 · 24 décembre 2026</span><span data-en>Version 1.4 · 24 December 2026</span><span data-es>Versión 1.4 · 24 de diciembre de 2026</span><span data-de>Version 1.4 · 24. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-informatique-de.pdf" data-de>Als PDF herunterladen</a></div>
 </div>
 
 <div class="layout">
@@ -61,43 +61,43 @@
   <h2>Composants</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Élément</th><th>Détail</th></tr>
-    <tr><td>Application</td><td>Programme Windows 64 bits écrit en Rust (cadre Tauri). Interface affichée par Microsoft Edge WebView2.</td></tr>
-    <tr><td>Moteur de reconnaissance</td><td>Bibliothèques locales (formats GGML/GGUF), exécutées sur le processeur ou la carte graphique. Pas de carte graphique obligatoire.</td></tr>
-    <tr><td>Modèles</td><td>Fichiers livrés dans le dossier <code>models</code> de l’installation, vérifiés au chargement.</td></tr>
-    <tr><td>Réglages</td><td>Quelques kilo-octets dans le profil de l’utilisateur (<code>%APPDATA%</code>), dictionnaire personnel compris : ils suivent les profils itinérants.</td></tr>
-    <tr><td>Journaux techniques</td><td>Dans <code>%LOCALAPPDATA%</code>, sans aucun texte dicté.</td></tr>
-    <tr><td>Prérequis</td><td>Windows 10 ou 11, 64 bits ; WebView2 (présent sur Windows 11) ; un micro ; quelques Go d’espace disque selon les modèles choisis.</td></tr>
+    <tr><td data-th="Élément">Application</td><td data-th="Détail">Programme Windows 64 bits écrit en Rust (cadre Tauri). Interface affichée par Microsoft Edge WebView2.</td></tr>
+    <tr><td data-th="Élément">Moteur de reconnaissance</td><td data-th="Détail">Bibliothèques locales (formats GGML/GGUF), exécutées sur le processeur ou la carte graphique. Pas de carte graphique obligatoire.</td></tr>
+    <tr><td data-th="Élément">Modèles</td><td data-th="Détail">Fichiers livrés dans le dossier <code>models</code> de l’installation, vérifiés au chargement.</td></tr>
+    <tr><td data-th="Élément">Réglages</td><td data-th="Détail">Quelques kilo-octets dans le profil de l’utilisateur (<code>%APPDATA%</code>), dictionnaire personnel compris : ils suivent les profils itinérants.</td></tr>
+    <tr><td data-th="Élément">Journaux techniques</td><td data-th="Détail">Dans <code>%LOCALAPPDATA%</code>, sans aucun texte dicté.</td></tr>
+    <tr><td data-th="Élément">Prérequis</td><td data-th="Détail">Windows 10 ou 11, 64 bits ; WebView2 (présent sur Windows 11) ; un micro ; quelques Go d’espace disque selon les modèles choisis.</td></tr>
   </table></div>
 </div>
 <div data-en>
   <h2>Components</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Item</th><th>Detail</th></tr>
-    <tr><td>Application</td><td>64-bit Windows program written in Rust (Tauri framework). Interface rendered by Microsoft Edge WebView2.</td></tr>
-    <tr><td>Recognition engine</td><td>Local libraries (GGML/GGUF formats), run on the CPU or the graphics card. No graphics card required.</td></tr>
-    <tr><td>Models</td><td>Files shipped in the installation’s <code>models</code> folder, verified at load time.</td></tr>
-    <tr><td>Settings</td><td>A few kilobytes in the user profile (<code>%APPDATA%</code>), personal dictionary included: they follow roaming profiles.</td></tr>
-    <tr><td>Technical logs</td><td>In <code>%LOCALAPPDATA%</code>, with no dictated text.</td></tr>
-    <tr><td>Requirements</td><td>Windows 10 or 11, 64-bit; WebView2 (included in Windows 11); a microphone; a few GB of disk space depending on the models chosen.</td></tr>
+    <tr><td data-th="Item">Application</td><td data-th="Detail">64-bit Windows program written in Rust (Tauri framework). Interface rendered by Microsoft Edge WebView2.</td></tr>
+    <tr><td data-th="Item">Recognition engine</td><td data-th="Detail">Local libraries (GGML/GGUF formats), run on the CPU or the graphics card. No graphics card required.</td></tr>
+    <tr><td data-th="Item">Models</td><td data-th="Detail">Files shipped in the installation’s <code>models</code> folder, verified at load time.</td></tr>
+    <tr><td data-th="Item">Settings</td><td data-th="Detail">A few kilobytes in the user profile (<code>%APPDATA%</code>), personal dictionary included: they follow roaming profiles.</td></tr>
+    <tr><td data-th="Item">Technical logs</td><td data-th="Detail">In <code>%LOCALAPPDATA%</code>, with no dictated text.</td></tr>
+    <tr><td data-th="Item">Requirements</td><td data-th="Detail">Windows 10 or 11, 64-bit; WebView2 (included in Windows 11); a microphone; a few GB of disk space depending on the models chosen.</td></tr>
   </table></div>
 </div><div data-es><h2>Componentes</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Elemento</th><th>Detalle</th></tr>
-    <tr><td>Aplicación</td><td>Programa de 64 bits para Windows escrito en Rust (framework Tauri). Interfaz renderizada por Microsoft Edge WebView2.</td></tr>
-    <tr><td>Motor de reconocimiento</td><td>Librerías locales (formatos GGML/GGUF), ejecutadas en la CPU o en la tarjeta gráfica. No se requiere tarjeta gráfica.</td></tr>
-    <tr><td>Modelos</td><td>Archivos incluidos en la carpeta <code>models</code> de la instalación, verificados en el momento de la carga.</td></tr>
-    <tr><td>Configuración</td><td>Unos pocos kilobytes en el perfil del usuario (<code>%APPDATA%</code>), incluido el diccionario personal: siguen los perfiles móviles.</td></tr>
-    <tr><td>Registros técnicos</td><td>En <code>%LOCALAPPDATA%</code>, sin texto dictado.</td></tr>
-    <tr><td>Requisitos</td><td>Windows 10 o 11, 64 bits; WebView2 (incluido en Windows 11); un micrófono; unos pocos GB de espacio en disco según los modelos elegidos.</td></tr>
+    <tr><td data-th="Elemento">Aplicación</td><td data-th="Detalle">Programa de 64 bits para Windows escrito en Rust (framework Tauri). Interfaz renderizada por Microsoft Edge WebView2.</td></tr>
+    <tr><td data-th="Elemento">Motor de reconocimiento</td><td data-th="Detalle">Librerías locales (formatos GGML/GGUF), ejecutadas en la CPU o en la tarjeta gráfica. No se requiere tarjeta gráfica.</td></tr>
+    <tr><td data-th="Elemento">Modelos</td><td data-th="Detalle">Archivos incluidos en la carpeta <code>models</code> de la instalación, verificados en el momento de la carga.</td></tr>
+    <tr><td data-th="Elemento">Configuración</td><td data-th="Detalle">Unos pocos kilobytes en el perfil del usuario (<code>%APPDATA%</code>), incluido el diccionario personal: siguen los perfiles móviles.</td></tr>
+    <tr><td data-th="Elemento">Registros técnicos</td><td data-th="Detalle">En <code>%LOCALAPPDATA%</code>, sin texto dictado.</td></tr>
+    <tr><td data-th="Elemento">Requisitos</td><td data-th="Detalle">Windows 10 o 11, 64 bits; WebView2 (incluido en Windows 11); un micrófono; unos pocos GB de espacio en disco según los modelos elegidos.</td></tr>
   </table></div></div><div data-de><h2>Komponenten</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Element</th><th>Details</th></tr>
-    <tr><td>Anwendung</td><td>64-Bit Windows-Programm, geschrieben in Rust (Tauri-Framework). Oberfläche wird von Microsoft Edge WebView2 gerendert.</td></tr>
-    <tr><td>Erkennungs-Engine</td><td>Lokale Bibliotheken (GGML/GGUF-Formate), die auf der CPU oder der Grafikkarte ausgeführt werden. Keine Grafikkarte erforderlich.</td></tr>
-    <tr><td>Modelle</td><td>Dateien, die im <code>models</code>-Ordner der Installation enthalten sind und beim Laden überprüft werden.</td></tr>
-    <tr><td>Einstellungen</td><td>Einige Kilobyte im Benutzerprofil (<code>%APPDATA%</code>), einschließlich des persönlichen Wörterbuchs: Sie folgen servergespeicherten Profilen.</td></tr>
-    <tr><td>Technische Protokolle</td><td>In <code>%LOCALAPPDATA%</code>, ohne Diktattexte.</td></tr>
-    <tr><td>Anforderungen</td><td>Windows 10 oder 11, 64-Bit; WebView2 (in Windows 11 enthalten); ein Mikrofon; einige GB Festplattenspeicher, abhängig von den gewählten Modellen.</td></tr>
+    <tr><td data-th="Element">Anwendung</td><td data-th="Details">64-Bit Windows-Programm, geschrieben in Rust (Tauri-Framework). Oberfläche wird von Microsoft Edge WebView2 gerendert.</td></tr>
+    <tr><td data-th="Element">Erkennungs-Engine</td><td data-th="Details">Lokale Bibliotheken (GGML/GGUF-Formate), die auf der CPU oder der Grafikkarte ausgeführt werden. Keine Grafikkarte erforderlich.</td></tr>
+    <tr><td data-th="Element">Modelle</td><td data-th="Details">Dateien, die im <code>models</code>-Ordner der Installation enthalten sind und beim Laden überprüft werden.</td></tr>
+    <tr><td data-th="Element">Einstellungen</td><td data-th="Details">Einige Kilobyte im Benutzerprofil (<code>%APPDATA%</code>), einschließlich des persönlichen Wörterbuchs: Sie folgen servergespeicherten Profilen.</td></tr>
+    <tr><td data-th="Element">Technische Protokolle</td><td data-th="Details">In <code>%LOCALAPPDATA%</code>, ohne Diktattexte.</td></tr>
+    <tr><td data-th="Element">Anforderungen</td><td data-th="Details">Windows 10 oder 11, 64-Bit; WebView2 (in Windows 11 enthalten); ein Mikrofon; einige GB Festplattenspeicher, abhängig von den gewählten Modellen.</td></tr>
   </table></div></div>
 </section>
 
@@ -148,12 +148,12 @@
   <p>Pour un environnement sensible, l’<strong>édition sans réseau</strong> est recommandée. Son comportement réseau tient en un tableau :</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Fonction</th><th>Édition sans réseau</th></tr>
-    <tr><td>Reconnaissance vocale</td><td>Locale</td></tr>
-    <tr><td>Recherche de mises à jour</td><td>Absente</td></tr>
-    <tr><td>Téléchargement de modèles</td><td>Absent : modèles livrés avec l’installation</td></tr>
-    <tr><td>Services d’IA en ligne</td><td>Absents</td></tr>
-    <tr><td>Télémétrie, licence en ligne</td><td>Absentes</td></tr>
-    <tr><td>Connexions mesurées (TCP, UDP, DNS)</td><td>Aucune</td></tr>
+    <tr><td data-th="Fonction">Reconnaissance vocale</td><td data-th="Édition sans réseau">Locale</td></tr>
+    <tr><td data-th="Fonction">Recherche de mises à jour</td><td data-th="Édition sans réseau">Absente</td></tr>
+    <tr><td data-th="Fonction">Téléchargement de modèles</td><td data-th="Édition sans réseau">Absent : modèles livrés avec l’installation</td></tr>
+    <tr><td data-th="Fonction">Services d’IA en ligne</td><td data-th="Édition sans réseau">Absents</td></tr>
+    <tr><td data-th="Fonction">Télémétrie, licence en ligne</td><td data-th="Édition sans réseau">Absentes</td></tr>
+    <tr><td data-th="Fonction">Connexions mesurées (TCP, UDP, DNS)</td><td data-th="Édition sans réseau">Aucune</td></tr>
   </table></div>
   <p>Dans les autres éditions, la recherche de mises à jour et le téléchargement des modèles de la liste fermée, vérifiés par empreinte, sont désactivés par défaut : ils ne fonctionnent que si l’utilisateur ou le service informatique les active.</p>
   <p>Dans l’édition sans réseau, les fonctions de connexion ne sont pas seulement désactivées : le code qui pourrait se connecter refuse de s’exécuter. Le composant WebView2 est lancé avec ses services d’arrière-plan coupés (SmartScreen, mises à jour de composants, préchargement DNS, rapports).</p>
@@ -163,12 +163,12 @@
   <p>For a sensitive environment, the <strong>offline edition</strong> is recommended. Its network behaviour fits in a single table:</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Function</th><th>Offline edition</th></tr>
-    <tr><td>Speech recognition</td><td>Local</td></tr>
-    <tr><td>Update check</td><td>Absent</td></tr>
-    <tr><td>Model download</td><td>Absent: models ship with the installation</td></tr>
-    <tr><td>Online AI services</td><td>Absent</td></tr>
-    <tr><td>Telemetry, online licensing</td><td>Absent</td></tr>
-    <tr><td>Measured connections (TCP, UDP, DNS)</td><td>None</td></tr>
+    <tr><td data-th="Function">Speech recognition</td><td data-th="Offline edition">Local</td></tr>
+    <tr><td data-th="Function">Update check</td><td data-th="Offline edition">Absent</td></tr>
+    <tr><td data-th="Function">Model download</td><td data-th="Offline edition">Absent: models ship with the installation</td></tr>
+    <tr><td data-th="Function">Online AI services</td><td data-th="Offline edition">Absent</td></tr>
+    <tr><td data-th="Function">Telemetry, online licensing</td><td data-th="Offline edition">Absent</td></tr>
+    <tr><td data-th="Function">Measured connections (TCP, UDP, DNS)</td><td data-th="Offline edition">None</td></tr>
   </table></div>
   <p>In the other editions, update checks and downloads of closed-list models, verified by fingerprint, are off by default: they only work if the user or the IT department turns them on.</p>
   <p>In the offline edition, connection features are not just disabled: the code that could connect refuses to run. The WebView2 component is started with its background services turned off (SmartScreen, component updates, DNS prefetch, reporting).</p>
@@ -176,24 +176,24 @@
 <p>Para un entorno sensible, se recomienda la <strong>edición sin red</strong>. Su comportamiento de red cabe en una tabla:</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Función</th><th>Edición sin red</th></tr>
-  <tr><td>Reconocimiento de voz</td><td>Local</td></tr>
-  <tr><td>Comprobación de actualizaciones</td><td>Ausente</td></tr>
-  <tr><td>Descarga de modelos</td><td>Ausente: los modelos se incluyen con la instalación</td></tr>
-  <tr><td>Servicios de IA en línea</td><td>Ausentes</td></tr>
-  <tr><td>Telemetría, licencias en línea</td><td>Ausentes</td></tr>
-  <tr><td>Conexiones medidas (TCP, UDP, DNS)</td><td>Ninguna</td></tr>
+  <tr><td data-th="Función">Reconocimiento de voz</td><td data-th="Edición sin red">Local</td></tr>
+  <tr><td data-th="Función">Comprobación de actualizaciones</td><td data-th="Edición sin red">Ausente</td></tr>
+  <tr><td data-th="Función">Descarga de modelos</td><td data-th="Edición sin red">Ausente: los modelos se incluyen con la instalación</td></tr>
+  <tr><td data-th="Función">Servicios de IA en línea</td><td data-th="Edición sin red">Ausentes</td></tr>
+  <tr><td data-th="Función">Telemetría, licencias en línea</td><td data-th="Edición sin red">Ausentes</td></tr>
+  <tr><td data-th="Función">Conexiones medidas (TCP, UDP, DNS)</td><td data-th="Edición sin red">Ninguna</td></tr>
 </table></div>
 <p>En las demás ediciones, la búsqueda de actualizaciones y la descarga de modelos de la lista cerrada, verificados por huella, están desactivadas por defecto: solo funcionan si el usuario o el departamento de informática las activa.</p>
 <p>En la edición sin red, las funciones de conexión no solo están desactivadas: el código que podría conectarse se niega a ejecutarse. El componente WebView2 se inicia con sus servicios de fondo desactivados (SmartScreen, actualizaciones de componentes, prefetch de DNS, informes).</p></div><div data-de><h2>Netzwerkmatrix</h2>
 <p>Für eine sensible Umgebung wird die <strong>netzwerklose Edition</strong> empfohlen. Ihr Netzwerkverhalten lässt sich in einer Tabelle darstellen:</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Funktion</th><th>Offline-Edition</th></tr>
-  <tr><td>Spracherkennung</td><td>Lokal</td></tr>
-  <tr><td>Aktualisierungsprüfung</td><td>Nicht vorhanden</td></tr>
-  <tr><td>Modell-Download</td><td>Nicht vorhanden: Modelle werden mit der Installation ausgeliefert</td></tr>
-  <tr><td>Online-KI-Dienste</td><td>Nicht vorhanden</td></tr>
-  <tr><td>Telemetrie, Online-Lizenzierung</td><td>Nicht vorhanden</td></tr>
-  <tr><td>Gemessene Verbindungen (TCP, UDP, DNS)</td><td>Keine</td></tr>
+  <tr><td data-th="Funktion">Spracherkennung</td><td data-th="Offline-Edition">Lokal</td></tr>
+  <tr><td data-th="Funktion">Aktualisierungsprüfung</td><td data-th="Offline-Edition">Nicht vorhanden</td></tr>
+  <tr><td data-th="Funktion">Modell-Download</td><td data-th="Offline-Edition">Nicht vorhanden: Modelle werden mit der Installation ausgeliefert</td></tr>
+  <tr><td data-th="Funktion">Online-KI-Dienste</td><td data-th="Offline-Edition">Nicht vorhanden</td></tr>
+  <tr><td data-th="Funktion">Telemetrie, Online-Lizenzierung</td><td data-th="Offline-Edition">Nicht vorhanden</td></tr>
+  <tr><td data-th="Funktion">Gemessene Verbindungen (TCP, UDP, DNS)</td><td data-th="Offline-Edition">Keine</td></tr>
 </table></div>
 <p>In den anderen Editionen sind die Suche nach Aktualisierungen und das Herunterladen von Modellen aus der geschlossenen Liste, die durch Prüfsummen verifiziert werden, standardmäßig ausgeschaltet: Sie funktionieren nur, wenn der Benutzer oder die IT-Abteilung sie einschaltet.</p>
 <p>In der Offline-Edition sind Verbindungsfunktionen nicht nur deaktiviert: Der Code, der eine Verbindung herstellen könnte, weigert sich zu laufen. Die WebView2-Komponente wird mit ihren Hintergrunddiensten deaktiviert gestartet (SmartScreen, Komponentenaktualisierungen, DNS-Prefetching, Berichterstattung).</p></div>

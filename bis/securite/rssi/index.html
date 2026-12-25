@@ -17,8 +17,8 @@
 <link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
 <link rel="stylesheet" href="/assets/nv.css?v=20261204c">
-<link rel="stylesheet" href="/bis/bis.css?v=20261225a">
-<link rel="stylesheet" href="/bis/pages.css?v=20261225a">
+<link rel="stylesheet" href="/bis/bis.css?v=20261225c">
+<link rel="stylesheet" href="/bis/pages.css?v=20261225c">
 </head>
 <body>
 <canvas id="dots" aria-hidden="true"></canvas>
@@ -40,7 +40,7 @@
   <p class="lead" data-fr>Le modèle de menace de NOLVOR, sa surface d’attaque, les limites reconnues et la procédure de signalement d’une vulnérabilité.</p>
   <p class="lead" data-en>The NOLVOR threat model, its attack surface, the acknowledged limits and the procedure for reporting a vulnerability.</p><p class="lead" data-es>El modelo de amenazas de NOLVOR, su superficie de ataque, los límites reconocidos y el procedimiento de notificación de una vulnerabilidad.</p><p class="lead" data-de>Das Bedrohungsmodell von NOLVOR, seine Angriffsfläche, die anerkannten Grenzen und das Verfahren zur Meldung einer Schwachstelle.</p>
 
-  <div class="docmeta"><span data-fr>Version 1.3 · 24 décembre 2026</span><span data-en>Version 1.3 · 24 December 2026</span><span data-es>Versión 1.3 · 24 de diciembre de 2026</span><span data-de>Version 1.3 · 24. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-rssi-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-rssi-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-rssi-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/bis/securite/docs/nolvor-kit-rssi-de.pdf" data-de>Als PDF herunterladen</a></div>
+  <div class="docmeta"><span data-fr>Version 1.3 · 24 décembre 2026</span><span data-en>Version 1.3 · 24 December 2026</span><span data-es>Versión 1.3 · 24 de diciembre de 2026</span><span data-de>Version 1.3 · 24. Dezember 2026</span><span class="sep"></span><a class="pill ghost small" href="/securite/docs/nolvor-kit-rssi-fr.pdf" data-fr>Télécharger en PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-rssi-en.pdf" data-en>Download as PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-rssi-es.pdf" data-es>Descargar como PDF</a><a class="pill ghost small" href="/securite/docs/nolvor-kit-rssi-de.pdf" data-de>Als PDF herunterladen</a></div>
 </div>
 
 <div class="layout">
@@ -88,43 +88,43 @@
   <h2>Menaces et mesures</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Menace</th><th>Mesure</th></tr>
-    <tr><td>Exfiltration de la voix ou du texte par le réseau</td><td>Aucune fonction réseau dans l’édition sans réseau ; code de connexion bloqué ; WebView2 lancé sans services d’arrière-plan ; mesure vérifiable par l’organisation.</td></tr>
-    <tr><td>Modèle altéré ou remplacé</td><td>Signature Ed25519 des modèles NOLVOR ; empreinte SHA-256 des modèles publics ; refus de tout fichier non conforme.</td></tr>
-    <tr><td>Remplacement d’une bibliothèque du programme</td><td>Installation MSI dans <code>Program Files</code>, non modifiable par les utilisateurs ; empreintes de tous les fichiers fournies.</td></tr>
-    <tr><td>Lecture du texte par un outil de surveillance du presse-papiers</td><td>Marqueurs Windows d’exclusion (historique, cloud, surveillance) ; effacement après une seconde ; mode frappe directe possible.</td></tr>
-    <tr><td>Écriture dans la mauvaise fenêtre</td><td>Contrôle de la fenêtre et du champ visés avant chaque insertion lorsque la dictée est ancrée.</td></tr>
-    <tr><td>Fuite par les journaux</td><td>Le texte dicté n’est jamais écrit dans les journaux, même en version de développement.</td></tr>
+    <tr><td data-th="Menace">Exfiltration de la voix ou du texte par le réseau</td><td data-th="Mesure">Aucune fonction réseau dans l’édition sans réseau ; code de connexion bloqué ; WebView2 lancé sans services d’arrière-plan ; mesure vérifiable par l’organisation.</td></tr>
+    <tr><td data-th="Menace">Modèle altéré ou remplacé</td><td data-th="Mesure">Signature Ed25519 des modèles NOLVOR ; empreinte SHA-256 des modèles publics ; refus de tout fichier non conforme.</td></tr>
+    <tr><td data-th="Menace">Remplacement d’une bibliothèque du programme</td><td data-th="Mesure">Installation MSI dans <code>Program Files</code>, non modifiable par les utilisateurs ; empreintes de tous les fichiers fournies.</td></tr>
+    <tr><td data-th="Menace">Lecture du texte par un outil de surveillance du presse-papiers</td><td data-th="Mesure">Marqueurs Windows d’exclusion (historique, cloud, surveillance) ; effacement après une seconde ; mode frappe directe possible.</td></tr>
+    <tr><td data-th="Menace">Écriture dans la mauvaise fenêtre</td><td data-th="Mesure">Contrôle de la fenêtre et du champ visés avant chaque insertion lorsque la dictée est ancrée.</td></tr>
+    <tr><td data-th="Menace">Fuite par les journaux</td><td data-th="Mesure">Le texte dicté n’est jamais écrit dans les journaux, même en version de développement.</td></tr>
   </table></div>
 </div>
 <div data-en>
   <h2>Threats and controls</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Threat</th><th>Control</th></tr>
-    <tr><td>Exfiltration of voice or text over the network</td><td>No network function in the offline edition; connection code blocked; WebView2 launched without background services; measurement verifiable by the organisation.</td></tr>
-    <tr><td>Altered or swapped model</td><td>Ed25519 signature on NOLVOR models; SHA-256 fingerprint on public models; any non-matching file refused.</td></tr>
-    <tr><td>Replacement of a program library</td><td>MSI installation in <code>Program Files</code>, not writable by users; fingerprints of every file supplied.</td></tr>
-    <tr><td>Text read by a clipboard-monitoring tool</td><td>Windows exclusion markers (history, cloud, monitoring); cleared after one second; direct typing mode available.</td></tr>
-    <tr><td>Writing into the wrong window</td><td>Check of the target window and field before each insertion when dictation is anchored.</td></tr>
-    <tr><td>Leak through logs</td><td>Dictated text is never written to logs, not even in development builds.</td></tr>
+    <tr><td data-th="Threat">Exfiltration of voice or text over the network</td><td data-th="Control">No network function in the offline edition; connection code blocked; WebView2 launched without background services; measurement verifiable by the organisation.</td></tr>
+    <tr><td data-th="Threat">Altered or swapped model</td><td data-th="Control">Ed25519 signature on NOLVOR models; SHA-256 fingerprint on public models; any non-matching file refused.</td></tr>
+    <tr><td data-th="Threat">Replacement of a program library</td><td data-th="Control">MSI installation in <code>Program Files</code>, not writable by users; fingerprints of every file supplied.</td></tr>
+    <tr><td data-th="Threat">Text read by a clipboard-monitoring tool</td><td data-th="Control">Windows exclusion markers (history, cloud, monitoring); cleared after one second; direct typing mode available.</td></tr>
+    <tr><td data-th="Threat">Writing into the wrong window</td><td data-th="Control">Check of the target window and field before each insertion when dictation is anchored.</td></tr>
+    <tr><td data-th="Threat">Leak through logs</td><td data-th="Control">Dictated text is never written to logs, not even in development builds.</td></tr>
   </table></div>
 </div><div data-es><h2>Amenazas y controles</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Amenaza</th><th>Control</th></tr>
-    <tr><td>Exfiltración de voz o texto a través de la red</td><td>Ninguna función de red en la edición sin red; código de conexión bloqueado; WebView2 iniciado sin servicios en segundo plano; medición verificable por la organización.</td></tr>
-    <tr><td>Modelo alterado o intercambiado</td><td>Firma Ed25519 en los modelos de NOLVOR; huella SHA-256 en los modelos públicos; cualquier archivo no coincidente se rechaza.</td></tr>
-    <tr><td>Sustitución de una biblioteca de programas</td><td>Instalación MSI en <code>Program Files</code>, no escribible por los usuarios; huellas de cada archivo suministrado.</td></tr>
-    <tr><td>Texto leído por una herramienta de monitorización del portapapeles</td><td>Marcadores de exclusión de Windows (historial, nube, monitorización); borrado después de un segundo; modo de escritura directa disponible.</td></tr>
-    <tr><td>Escritura en la ventana equivocada</td><td>Comprobación de la ventana y el campo de destino antes de cada inserción cuando el dictado está anclada.</td></tr>
-    <tr><td>Fuga a través de registros</td><td>El texto dictado nunca se escribe en los registros, ni siquiera en las compilaciones de desarrollo.</td></tr>
+    <tr><td data-th="Amenaza">Exfiltración de voz o texto a través de la red</td><td data-th="Control">Ninguna función de red en la edición sin red; código de conexión bloqueado; WebView2 iniciado sin servicios en segundo plano; medición verificable por la organización.</td></tr>
+    <tr><td data-th="Amenaza">Modelo alterado o intercambiado</td><td data-th="Control">Firma Ed25519 en los modelos de NOLVOR; huella SHA-256 en los modelos públicos; cualquier archivo no coincidente se rechaza.</td></tr>
+    <tr><td data-th="Amenaza">Sustitución de una biblioteca de programas</td><td data-th="Control">Instalación MSI en <code>Program Files</code>, no escribible por los usuarios; huellas de cada archivo suministrado.</td></tr>
+    <tr><td data-th="Amenaza">Texto leído por una herramienta de monitorización del portapapeles</td><td data-th="Control">Marcadores de exclusión de Windows (historial, nube, monitorización); borrado después de un segundo; modo de escritura directa disponible.</td></tr>
+    <tr><td data-th="Amenaza">Escritura en la ventana equivocada</td><td data-th="Control">Comprobación de la ventana y el campo de destino antes de cada inserción cuando el dictado está anclada.</td></tr>
+    <tr><td data-th="Amenaza">Fuga a través de registros</td><td data-th="Control">El texto dictado nunca se escribe en los registros, ni siquiera en las compilaciones de desarrollo.</td></tr>
   </table></div></div><div data-de><h2>Bedrohungen und Kontrollen</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Bedrohung</th><th>Kontrolle</th></tr>
-    <tr><td>Exfiltration von Sprach- oder Textdaten über das Netzwerk</td><td>Keine Netzwerkfunktion in der netzwerklosen Edition; Verbindungscode gesperrt; WebView2 ohne Hintergrunddienste gestartet; Messung durch die Organisation überprüfbar.</td></tr>
-    <tr><td>Verändertes oder vertauschtes Modell</td><td>Ed25519-Signatur auf NOLVOR-Modellen; SHA-256-Prüfsumme auf öffentlichen Modellen; jede nicht übereinstimmende Datei wird abgelehnt.</td></tr>
-    <tr><td>Ersetzung einer Programmbibliothek</td><td>MSI-Installation in <code>Program Files</code>, nicht beschreibbar durch Benutzer; Prüfsummen aller bereitgestellten Dateien.</td></tr>
-    <tr><td>Text wird von einem Zwischenablage-Überwachungstool gelesen</td><td>Windows-Ausschlussmarkierungen (Verlauf, Cloud, Überwachung); nach einer Sekunde gelöscht; direkter Eingabemodus verfügbar.</td></tr>
-    <tr><td>Schreiben in das falsche Fenster</td><td>Überprüfung des Zielfensters und -feldes vor jedem Einfügen, wenn das Diktat verankert ist.</td></tr>
-    <tr><td>Abfluss über Protokolle</td><td>Diktierter Text wird niemals in Protokolle geschrieben, auch nicht in Entwicklungsversionen.</td></tr>
+    <tr><td data-th="Bedrohung">Exfiltration von Sprach- oder Textdaten über das Netzwerk</td><td data-th="Kontrolle">Keine Netzwerkfunktion in der netzwerklosen Edition; Verbindungscode gesperrt; WebView2 ohne Hintergrunddienste gestartet; Messung durch die Organisation überprüfbar.</td></tr>
+    <tr><td data-th="Bedrohung">Verändertes oder vertauschtes Modell</td><td data-th="Kontrolle">Ed25519-Signatur auf NOLVOR-Modellen; SHA-256-Prüfsumme auf öffentlichen Modellen; jede nicht übereinstimmende Datei wird abgelehnt.</td></tr>
+    <tr><td data-th="Bedrohung">Ersetzung einer Programmbibliothek</td><td data-th="Kontrolle">MSI-Installation in <code>Program Files</code>, nicht beschreibbar durch Benutzer; Prüfsummen aller bereitgestellten Dateien.</td></tr>
+    <tr><td data-th="Bedrohung">Text wird von einem Zwischenablage-Überwachungstool gelesen</td><td data-th="Kontrolle">Windows-Ausschlussmarkierungen (Verlauf, Cloud, Überwachung); nach einer Sekunde gelöscht; direkter Eingabemodus verfügbar.</td></tr>
+    <tr><td data-th="Bedrohung">Schreiben in das falsche Fenster</td><td data-th="Kontrolle">Überprüfung des Zielfensters und -feldes vor jedem Einfügen, wenn das Diktat verankert ist.</td></tr>
+    <tr><td data-th="Bedrohung">Abfluss über Protokolle</td><td data-th="Kontrolle">Diktierter Text wird niemals in Protokolle geschrieben, auch nicht in Entwicklungsversionen.</td></tr>
   </table></div></div>
 </section>
 
@@ -170,31 +170,31 @@
   <h2>Selon la forme de déploiement</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Forme</th><th>Point d’attention</th><th>Recommandation</th></tr>
-    <tr><td>MSI</td><td>Fichiers protégés en écriture dans <code>Program Files</code>.</td><td>Forme recommandée pour un parc géré.</td></tr>
-    <tr><td>Clé USB</td><td>Les fichiers du programme sont modifiables sur la clé ; une clé peut être perdue.</td><td>Les modèles restent vérifiés au chargement. Réservez cette forme aux usages hors parc géré et chiffrez la clé.</td></tr>
-    <tr><td>Web</td><td>Le code de la page est fourni par le serveur à chaque visite.</td><td>Pour un usage sensible, l’hébergement de la version web sur un serveur de l’organisation permet de maîtriser le code servi.</td></tr>
+    <tr><td data-th="Forme">MSI</td><td data-th="Point d'attention">Fichiers protégés en écriture dans <code>Program Files</code>.</td><td data-th="Recommandation">Forme recommandée pour un parc géré.</td></tr>
+    <tr><td data-th="Forme">Clé USB</td><td data-th="Point d'attention">Les fichiers du programme sont modifiables sur la clé ; une clé peut être perdue.</td><td data-th="Recommandation">Les modèles restent vérifiés au chargement. Réservez cette forme aux usages hors parc géré et chiffrez la clé.</td></tr>
+    <tr><td data-th="Forme">Web</td><td data-th="Point d'attention">Le code de la page est fourni par le serveur à chaque visite.</td><td data-th="Recommandation">Pour un usage sensible, l’hébergement de la version web sur un serveur de l’organisation permet de maîtriser le code servi.</td></tr>
   </table></div>
 </div>
 <div data-en>
   <h2>By form factor</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Form</th><th>Point of attention</th><th>Recommendation</th></tr>
-    <tr><td>MSI</td><td>Files write-protected in <code>Program Files</code>.</td><td>Recommended form for a managed fleet.</td></tr>
-    <tr><td>USB key</td><td>Program files can be modified on the key; a key can be lost.</td><td>Models are still verified at load time. Keep this form for use outside the managed fleet and encrypt the key.</td></tr>
-    <tr><td>Web</td><td>The page code is served by the server on each visit.</td><td>For sensitive use, hosting the web version on a server belonging to the organisation makes it possible to control the code served.</td></tr>
+    <tr><td data-th="Form">MSI</td><td data-th="Point of attention">Files write-protected in <code>Program Files</code>.</td><td data-th="Recommendation">Recommended form for a managed fleet.</td></tr>
+    <tr><td data-th="Form">USB key</td><td data-th="Point of attention">Program files can be modified on the key; a key can be lost.</td><td data-th="Recommendation">Models are still verified at load time. Keep this form for use outside the managed fleet and encrypt the key.</td></tr>
+    <tr><td data-th="Form">Web</td><td data-th="Point of attention">The page code is served by the server on each visit.</td><td data-th="Recommendation">For sensitive use, hosting the web version on a server belonging to the organisation makes it possible to control the code served.</td></tr>
   </table></div>
 </div><div data-es><h2>Por factor de forma</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Forma</th><th>Punto de atención</th><th>Recomendación</th></tr>
-    <tr><td>MSI</td><td>Archivos protegidos contra escritura en <code>Program Files</code>.</td><td>Forma recomendada para una flota gestionada.</td></tr>
-    <tr><td>Memoria USB</td><td>Los archivos del programa pueden modificarse en la memoria USB; una memoria USB puede perderse.</td><td>Los modelos siguen verificándose en el momento de la carga. Mantenga esta forma para su uso fuera de la flota gestionada y cifre la memoria USB.</td></tr>
-    <tr><td>Web</td><td>El código de la página se sirve por el servidor en cada visita.</td><td>Para un uso sensible, el alojamiento de la versión web en un servidor de la organización permite controlar el código servido.</td></tr>
+    <tr><td data-th="Forma">MSI</td><td data-th="Punto de atención">Archivos protegidos contra escritura en <code>Program Files</code>.</td><td data-th="Recomendación">Forma recomendada para una flota gestionada.</td></tr>
+    <tr><td data-th="Forma">Memoria USB</td><td data-th="Punto de atención">Los archivos del programa pueden modificarse en la memoria USB; una memoria USB puede perderse.</td><td data-th="Recomendación">Los modelos siguen verificándose en el momento de la carga. Mantenga esta forma para su uso fuera de la flota gestionada y cifre la memoria USB.</td></tr>
+    <tr><td data-th="Forma">Web</td><td data-th="Punto de atención">El código de la página se sirve por el servidor en cada visita.</td><td data-th="Recomendación">Para un uso sensible, el alojamiento de la versión web en un servidor de la organización permite controlar el código servido.</td></tr>
   </table></div></div><div data-de><h2>Nach Formfaktor</h2>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Form</th><th>Zu beachten</th><th>Empfehlung</th></tr>
-    <tr><td>MSI</td><td>Dateien sind schreibgeschützt in <code>Program Files</code>.</td><td>Empfohlene Form für eine verwaltete Geräteflotte.</td></tr>
-    <tr><td>USB-Stick</td><td>Programmdateien können auf dem Stick geändert werden; ein Stick kann verloren gehen.</td><td>Die Modelle werden weiterhin beim Laden überprüft. Behalten Sie diese Form für die Nutzung außerhalb der verwalteten Geräteflotte bei und verschlüsseln Sie den Stick.</td></tr>
-    <tr><td>Web</td><td>Der Seiten-Code wird vom Server bei jedem Besuch bereitgestellt.</td><td>Für sensible Einsatzzwecke ermöglicht das Hosting der Webversion auf einem Server der Organisation die Kontrolle über den ausgelieferten Code.</td></tr>
+    <tr><td data-th="Form">MSI</td><td data-th="Zu beachten">Dateien sind schreibgeschützt in <code>Program Files</code>.</td><td data-th="Empfehlung">Empfohlene Form für eine verwaltete Geräteflotte.</td></tr>
+    <tr><td data-th="Form">USB-Stick</td><td data-th="Zu beachten">Programmdateien können auf dem Stick geändert werden; ein Stick kann verloren gehen.</td><td data-th="Empfehlung">Die Modelle werden weiterhin beim Laden überprüft. Behalten Sie diese Form für die Nutzung außerhalb der verwalteten Geräteflotte bei und verschlüsseln Sie den Stick.</td></tr>
+    <tr><td data-th="Form">Web</td><td data-th="Zu beachten">Der Seiten-Code wird vom Server bei jedem Besuch bereitgestellt.</td><td data-th="Empfehlung">Für sensible Einsatzzwecke ermöglicht das Hosting der Webversion auf einem Server der Organisation die Kontrolle über den ausgelieferten Code.</td></tr>
   </table></div></div>
 </section>
 

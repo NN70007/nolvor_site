@@ -17,8 +17,8 @@
 <link rel="alternate icon" href="/favicon.ico?v=20261223" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261223">
 <link rel="stylesheet" href="/assets/nv.css?v=20261204c">
-<link rel="stylesheet" href="/bis/bis.css?v=20261225a">
-<link rel="stylesheet" href="/bis/pages.css?v=20261225a">
+<link rel="stylesheet" href="/bis/bis.css?v=20261225c">
+<link rel="stylesheet" href="/bis/pages.css?v=20261225c">
 </head>
 <body>
 <canvas id="dots" aria-hidden="true"></canvas>
@@ -43,7 +43,7 @@
 </div>
 <div class="head-visual reveal" aria-hidden="true"><svg viewBox="0 0 420 250">
 <rect x="10" y="22" width="300" height="200" rx="16" fill="rgba(55,138,221,.05)" stroke="rgba(140,192,242,.45)" stroke-dasharray="5 6"/>
-<text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-fr>POSTE DE TRAVAIL</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-en>WORKSTATION</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-es>EQUIPO</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-de>ARBEITSPLATZ</text>
+<text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-fr>Poste de travail</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-en>Workstation</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-es>Equipo</text><text x="26" y="44" font-family="Mono,monospace" font-size="9.5" letter-spacing="1.2" fill="#8CC0F2" data-de>Arbeitsplatz</text>
 <g fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.18)"><rect x="30" y="98" width="64" height="52" rx="12"/><rect x="128" y="98" width="64" height="52" rx="12"/><rect x="226" y="98" width="64" height="52" rx="12"/></g>
 <rect x="57" y="108" width="10" height="17" rx="5" fill="#F2F5F9"/><path d="M53 120a9 9 0 0 0 18 0M62 129v6" stroke="#F2F5F9" stroke-width="2" fill="none"/>
 <circle cx="160" cy="124" r="12" fill="none" stroke="#8CC0F2" stroke-width="2"/><path d="M154 124l4 4 8-8" stroke="#5CC08E" stroke-width="2.2" fill="none"/>
@@ -77,11 +77,11 @@
   <p>Une promesse de confidentialité ne vaut que si elle est inscrite dans le logiciel. Voici les cinq règles de NOLVOR et la façon dont chacune est tenue.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Principe</th><th>Comment il est tenu</th></tr>
-    <tr><td>La reconnaissance se fait sur le poste</td><td>Le modèle est un fichier installé sur l’ordinateur et exécuté par le processeur ou la carte graphique locale. Aucun service distant n’intervient dans la transformation de la voix en texte.</td></tr>
-    <tr><td>Aucune connexion dans l’édition sans réseau</td><td>Les fonctions qui pourraient se connecter (téléchargement de modèles, recherche de mises à jour, services d’IA en ligne) sont bloquées dans le code, pas seulement masquées dans l’interface. Le composant d’affichage Windows (WebView2) est lancé avec ses fonctions réseau d’arrière-plan désactivées.</td></tr>
-    <tr><td>Rien n’est conservé par défaut</td><td>L’audio est traité en mémoire. L’historique des dictées est désactivé et verrouillé dans l’édition sans réseau. Le journal technique local ne contient jamais le texte dicté : seulement des durées, le nom du modèle et le nombre de caractères.</td></tr>
-    <tr><td>Seuls des modèles vérifiés sont chargés</td><td>Chaque modèle est contrôlé avant chargement, par signature ou par empreinte. Un fichier modifié d’un seul octet est refusé.</td></tr>
-    <tr><td>Le contenu n’est pas interprété</td><td>NOLVOR écrit ce qui est dicté. Il ne résume pas, ne classe pas, ne suggère rien et ne prend aucune décision.</td></tr>
+    <tr><td data-th="Principe">La reconnaissance se fait sur le poste</td><td data-th="Comment il est tenu">Le modèle est un fichier installé sur l’ordinateur et exécuté par le processeur ou la carte graphique locale. Aucun service distant n’intervient dans la transformation de la voix en texte.</td></tr>
+    <tr><td data-th="Principe">Aucune connexion dans l’édition sans réseau</td><td data-th="Comment il est tenu">Les fonctions qui pourraient se connecter (téléchargement de modèles, recherche de mises à jour, services d’IA en ligne) sont bloquées dans le code, pas seulement masquées dans l’interface. Le composant d’affichage Windows (WebView2) est lancé avec ses fonctions réseau d’arrière-plan désactivées.</td></tr>
+    <tr><td data-th="Principe">Rien n’est conservé par défaut</td><td data-th="Comment il est tenu">L’audio est traité en mémoire. L’historique des dictées est désactivé et verrouillé dans l’édition sans réseau. Le journal technique local ne contient jamais le texte dicté : seulement des durées, le nom du modèle et le nombre de caractères.</td></tr>
+    <tr><td data-th="Principe">Seuls des modèles vérifiés sont chargés</td><td data-th="Comment il est tenu">Chaque modèle est contrôlé avant chargement, par signature ou par empreinte. Un fichier modifié d’un seul octet est refusé.</td></tr>
+    <tr><td data-th="Principe">Le contenu n’est pas interprété</td><td data-th="Comment il est tenu">NOLVOR écrit ce qui est dicté. Il ne résume pas, ne classe pas, ne suggère rien et ne prend aucune décision.</td></tr>
   </table></div>
 </div>
 <div data-en>
@@ -89,30 +89,30 @@
   <p>A privacy promise is only worth something if it is written into the software. Here are NOLVOR’s five rules and how each one is kept.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Principle</th><th>How it is enforced</th></tr>
-    <tr><td>Recognition runs on the device</td><td>The model is a file installed on the computer and run by the local processor or graphics card. No remote service takes part in turning the voice into text.</td></tr>
-    <tr><td>No connection in the offline edition</td><td>Features that could connect (model downloads, update checks, online AI services) are blocked in the code, not just hidden in the interface. The Windows display component (WebView2) is started with its background network features disabled.</td></tr>
-    <tr><td>Nothing is kept by default</td><td>Audio is processed in memory. Dictation history is disabled and locked in the offline edition. The local technical log never contains the dictated text: only durations, the model name and the character count.</td></tr>
-    <tr><td>Only verified models are loaded</td><td>Each model is checked before loading, by signature or by fingerprint. A file altered by a single byte is refused.</td></tr>
-    <tr><td>Content is not interpreted</td><td>NOLVOR writes what is dictated. It does not summarise, classify, suggest or decide anything.</td></tr>
+    <tr><td data-th="Principle">Recognition runs on the device</td><td data-th="How it is enforced">The model is a file installed on the computer and run by the local processor or graphics card. No remote service takes part in turning the voice into text.</td></tr>
+    <tr><td data-th="Principle">No connection in the offline edition</td><td data-th="How it is enforced">Features that could connect (model downloads, update checks, online AI services) are blocked in the code, not just hidden in the interface. The Windows display component (WebView2) is started with its background network features disabled.</td></tr>
+    <tr><td data-th="Principle">Nothing is kept by default</td><td data-th="How it is enforced">Audio is processed in memory. Dictation history is disabled and locked in the offline edition. The local technical log never contains the dictated text: only durations, the model name and the character count.</td></tr>
+    <tr><td data-th="Principle">Only verified models are loaded</td><td data-th="How it is enforced">Each model is checked before loading, by signature or by fingerprint. A file altered by a single byte is refused.</td></tr>
+    <tr><td data-th="Principle">Content is not interpreted</td><td data-th="How it is enforced">NOLVOR writes what is dictated. It does not summarise, classify, suggest or decide anything.</td></tr>
   </table></div>
 </div><div data-es><h2>Cinco reglas, aplicadas en el código</h2>
 <p>Una promesa de privacidad solo vale algo si está escrita en el software. Aquí están las cinco reglas de NOLVOR y cómo se mantiene cada una.</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Principio</th><th>Cómo se aplica</th></tr>
-  <tr><td>El reconocimiento se ejecuta en el equipo</td><td>El modelo es un archivo instalado en el ordenador y ejecutado por el procesador local o la tarjeta gráfica. Ningún servicio remoto participa en la conversión de la voz en texto.</td></tr>
-  <tr><td>Sin conexión en la edición sin red</td><td>Las funciones que podrían conectarse (descargas de modelos, comprobaciones de actualizaciones, servicios de IA en línea) están bloqueadas en el código, no solo ocultas en la interfaz. El componente de visualización de Windows (WebView2) se inicia con sus características de red de fondo desactivadas.</td></tr>
-  <tr><td>Nada se guarda por defecto</td><td>El audio se procesa en memoria. El historial de dictado está desactivado y bloqueado en la edición sin red. El registro técnico local nunca contiene el texto dictado: solo las duraciones, el nombre del modelo y el recuento de caracteres.</td></tr>
-  <tr><td>Solo se cargan modelos verificados</td><td>Cada modelo se comprueba antes de cargarse, por firma o por huella. Un archivo alterado por un solo byte es rechazado.</td></tr>
-  <tr><td>El contenido no se interpreta</td><td>NOLVOR escribe lo que se dicta. No resume, clasifica, sugiere ni decide nada.</td></tr>
+  <tr><td data-th="Principio">El reconocimiento se ejecuta en el equipo</td><td data-th="Cómo se aplica">El modelo es un archivo instalado en el ordenador y ejecutado por el procesador local o la tarjeta gráfica. Ningún servicio remoto participa en la conversión de la voz en texto.</td></tr>
+  <tr><td data-th="Principio">Sin conexión en la edición sin red</td><td data-th="Cómo se aplica">Las funciones que podrían conectarse (descargas de modelos, comprobaciones de actualizaciones, servicios de IA en línea) están bloqueadas en el código, no solo ocultas en la interfaz. El componente de visualización de Windows (WebView2) se inicia con sus características de red de fondo desactivadas.</td></tr>
+  <tr><td data-th="Principio">Nada se guarda por defecto</td><td data-th="Cómo se aplica">El audio se procesa en memoria. El historial de dictado está desactivado y bloqueado en la edición sin red. El registro técnico local nunca contiene el texto dictado: solo las duraciones, el nombre del modelo y el recuento de caracteres.</td></tr>
+  <tr><td data-th="Principio">Solo se cargan modelos verificados</td><td data-th="Cómo se aplica">Cada modelo se comprueba antes de cargarse, por firma o por huella. Un archivo alterado por un solo byte es rechazado.</td></tr>
+  <tr><td data-th="Principio">El contenido no se interpreta</td><td data-th="Cómo se aplica">NOLVOR escribe lo que se dicta. No resume, clasifica, sugiere ni decide nada.</td></tr>
 </table></div></div><div data-de><h2>Fünf Regeln, die im Code durchgesetzt werden</h2>
 <p>Ein Datenschutzversprechen ist nur etwas wert, wenn es in die Software geschrieben wird. Hier sind die fünf Regeln von NOLVOR und wie jede einzelne davon eingehalten wird.</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Prinzip</th><th>Wie es durchgesetzt wird</th></tr>
-  <tr><td>Die Erkennung läuft auf dem Gerät</td><td>Das Modell ist eine Datei, die auf dem Computer installiert und vom lokalen Prozessor oder der Grafikkarte ausgeführt wird. Kein Remote-Service ist an der Umwandlung der Stimme in Text beteiligt.</td></tr>
-  <tr><td>Keine Verbindung in der Offline-Edition</td><td>Funktionen, die eine Verbindung herstellen könnten (Modellherunterladungen, Update-Überprüfungen, Online-KI-Dienste), sind im Code blockiert, nicht nur in der Oberfläche versteckt. Die Windows-Anzeigekomponente (WebView2) wird mit deaktivierten Hintergrundnetzwerkfunktionen gestartet.</td></tr>
-  <tr><td>Nichts wird standardmäßig gespeichert</td><td>Audio wird im Arbeitsspeicher verarbeitet. Die Diktathistorie ist deaktiviert und gesperrt in der Offline-Edition. Das lokale technische Protokoll enthält niemals den diktierten Text: nur Dauer, den Modellnamen und die Zeichenanzahl.</td></tr>
-  <tr><td>Nur verifizierte Modelle werden geladen</td><td>Jedes Modell wird vor dem Laden überprüft, durch Signatur oder Prüfsumme. Eine durch ein einzelnes Byte veränderte Datei wird abgelehnt.</td></tr>
-  <tr><td>Inhalte werden nicht interpretiert</td><td>NOLVOR schreibt, was diktiert wird. Es fasst nicht zusammen, klassifiziert, schlägt oder entscheidet etwas.</td></tr>
+  <tr><td data-th="Prinzip">Die Erkennung läuft auf dem Gerät</td><td data-th="Wie es durchgesetzt wird">Das Modell ist eine Datei, die auf dem Computer installiert und vom lokalen Prozessor oder der Grafikkarte ausgeführt wird. Kein Remote-Service ist an der Umwandlung der Stimme in Text beteiligt.</td></tr>
+  <tr><td data-th="Prinzip">Keine Verbindung in der Offline-Edition</td><td data-th="Wie es durchgesetzt wird">Funktionen, die eine Verbindung herstellen könnten (Modellherunterladungen, Update-Überprüfungen, Online-KI-Dienste), sind im Code blockiert, nicht nur in der Oberfläche versteckt. Die Windows-Anzeigekomponente (WebView2) wird mit deaktivierten Hintergrundnetzwerkfunktionen gestartet.</td></tr>
+  <tr><td data-th="Prinzip">Nichts wird standardmäßig gespeichert</td><td data-th="Wie es durchgesetzt wird">Audio wird im Arbeitsspeicher verarbeitet. Die Diktathistorie ist deaktiviert und gesperrt in der Offline-Edition. Das lokale technische Protokoll enthält niemals den diktierten Text: nur Dauer, den Modellnamen und die Zeichenanzahl.</td></tr>
+  <tr><td data-th="Prinzip">Nur verifizierte Modelle werden geladen</td><td data-th="Wie es durchgesetzt wird">Jedes Modell wird vor dem Laden überprüft, durch Signatur oder Prüfsumme. Eine durch ein einzelnes Byte veränderte Datei wird abgelehnt.</td></tr>
+  <tr><td data-th="Prinzip">Inhalte werden nicht interpretiert</td><td data-th="Wie es durchgesetzt wird">NOLVOR schreibt, was diktiert wird. Es fasst nicht zusammen, klassifiziert, schlägt oder entscheidet etwas.</td></tr>
 </table></div></div>
 </section>
 
@@ -305,14 +305,14 @@
   <p>Partout dans le monde, les lois sur la protection des données encadrent la collecte, la conservation et surtout le transfert d’informations personnelles vers des prestataires et vers d’autres pays. Quand la voix et le texte ne quittent pas le poste, une grande partie de ces questions ne se pose plus : il n’y a ni sous-traitant à encadrer pour la reconnaissance vocale, ni transfert international à justifier.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Région</th><th>Textes principaux</th><th>Ce que le traitement local évite</th></tr>
-    <tr><td>Union européenne</td><td>RGPD ; règlement sur l’IA</td><td>Contrat de sous-traitance pour la reconnaissance vocale ; transferts hors UE</td></tr>
-    <tr><td>Royaume-Uni</td><td>UK GDPR, Data Protection Act 2018</td><td>Transferts internationaux et sous-traitance</td></tr>
-    <tr><td>Suisse</td><td>Loi fédérale sur la protection des données (révisée, en vigueur depuis 2023)</td><td>Communication de données à l’étranger</td></tr>
-    <tr><td>États-Unis</td><td>HIPAA pour la santé ; lois des États sur la vie privée</td><td>Accord de partenaire (BAA) avec un fournisseur de reconnaissance vocale</td></tr>
-    <tr><td>Canada</td><td>LPRPDE et lois provinciales</td><td>Communication à des fournisseurs et hébergement à l’étranger</td></tr>
-    <tr><td>Australie</td><td>Privacy Act 1988</td><td>Communication transfrontalière d’informations</td></tr>
-    <tr><td>Brésil</td><td>LGPD</td><td>Transferts internationaux</td></tr>
-    <tr><td>Japon, Singapour</td><td>APPI ; PDPA</td><td>Fourniture de données à des tiers et à l’étranger</td></tr>
+    <tr><td data-th="Région">Union européenne</td><td data-th="Textes principaux">RGPD ; règlement sur l’IA</td><td data-th="Ce que le traitement local évite">Contrat de sous-traitance pour la reconnaissance vocale ; transferts hors UE</td></tr>
+    <tr><td data-th="Région">Royaume-Uni</td><td data-th="Textes principaux">UK GDPR, Data Protection Act 2018</td><td data-th="Ce que le traitement local évite">Transferts internationaux et sous-traitance</td></tr>
+    <tr><td data-th="Région">Suisse</td><td data-th="Textes principaux">Loi fédérale sur la protection des données (révisée, en vigueur depuis 2023)</td><td data-th="Ce que le traitement local évite">Communication de données à l’étranger</td></tr>
+    <tr><td data-th="Région">États-Unis</td><td data-th="Textes principaux">HIPAA pour la santé ; lois des États sur la vie privée</td><td data-th="Ce que le traitement local évite">Accord de partenaire (BAA) avec un fournisseur de reconnaissance vocale</td></tr>
+    <tr><td data-th="Région">Canada</td><td data-th="Textes principaux">LPRPDE et lois provinciales</td><td data-th="Ce que le traitement local évite">Communication à des fournisseurs et hébergement à l’étranger</td></tr>
+    <tr><td data-th="Région">Australie</td><td data-th="Textes principaux">Privacy Act 1988</td><td data-th="Ce que le traitement local évite">Communication transfrontalière d’informations</td></tr>
+    <tr><td data-th="Région">Brésil</td><td data-th="Textes principaux">LGPD</td><td data-th="Ce que le traitement local évite">Transferts internationaux</td></tr>
+    <tr><td data-th="Région">Japon, Singapour</td><td data-th="Textes principaux">APPI ; PDPA</td><td data-th="Ce que le traitement local évite">Fourniture de données à des tiers et à l’étranger</td></tr>
   </table></div>
   <div class="note warn"><p><strong>Limites de cet engagement.</strong> Aucun logiciel ne rend à lui seul une organisation « conforme » : la conformité dépend de l’ensemble des traitements, des postes et des procédures de l’organisation. NOLVOR <strong>facilite</strong> la conformité en supprimant les flux vers l’extérieur. Ce tableau constitue une orientation générale, et non un avis juridique.</p></div>
   <h3>La voix est-elle une donnée biométrique ?</h3>
@@ -323,14 +323,14 @@
   <p>All over the world, data protection laws govern the collection, retention and above all the transfer of personal information to service providers and to other countries. When voice and text never leave the device, many of those questions disappear: there is no speech-recognition processor to contract with and no international transfer to justify.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Region</th><th>Main texts</th><th>What local processing avoids</th></tr>
-    <tr><td>European Union</td><td>GDPR; AI Act</td><td>Processor agreement for speech recognition; transfers outside the EU</td></tr>
-    <tr><td>United Kingdom</td><td>UK GDPR, Data Protection Act 2018</td><td>International transfers and processors</td></tr>
-    <tr><td>Switzerland</td><td>Revised Federal Act on Data Protection (in force since 2023)</td><td>Disclosure of data abroad</td></tr>
-    <tr><td>United States</td><td>HIPAA for health; state privacy laws</td><td>Business associate agreement (BAA) with a speech-recognition vendor</td></tr>
-    <tr><td>Canada</td><td>PIPEDA and provincial laws</td><td>Disclosure to vendors and hosting abroad</td></tr>
-    <tr><td>Australia</td><td>Privacy Act 1988</td><td>Cross-border disclosure of information</td></tr>
-    <tr><td>Brazil</td><td>LGPD</td><td>International transfers</td></tr>
-    <tr><td>Japan, Singapore</td><td>APPI; PDPA</td><td>Provision of data to third parties and abroad</td></tr>
+    <tr><td data-th="Region">European Union</td><td data-th="Main texts">GDPR; AI Act</td><td data-th="What local processing avoids">Processor agreement for speech recognition; transfers outside the EU</td></tr>
+    <tr><td data-th="Region">United Kingdom</td><td data-th="Main texts">UK GDPR, Data Protection Act 2018</td><td data-th="What local processing avoids">International transfers and processors</td></tr>
+    <tr><td data-th="Region">Switzerland</td><td data-th="Main texts">Revised Federal Act on Data Protection (in force since 2023)</td><td data-th="What local processing avoids">Disclosure of data abroad</td></tr>
+    <tr><td data-th="Region">United States</td><td data-th="Main texts">HIPAA for health; state privacy laws</td><td data-th="What local processing avoids">Business associate agreement (BAA) with a speech-recognition vendor</td></tr>
+    <tr><td data-th="Region">Canada</td><td data-th="Main texts">PIPEDA and provincial laws</td><td data-th="What local processing avoids">Disclosure to vendors and hosting abroad</td></tr>
+    <tr><td data-th="Region">Australia</td><td data-th="Main texts">Privacy Act 1988</td><td data-th="What local processing avoids">Cross-border disclosure of information</td></tr>
+    <tr><td data-th="Region">Brazil</td><td data-th="Main texts">LGPD</td><td data-th="What local processing avoids">International transfers</td></tr>
+    <tr><td data-th="Region">Japan, Singapore</td><td data-th="Main texts">APPI; PDPA</td><td data-th="What local processing avoids">Provision of data to third parties and abroad</td></tr>
   </table></div>
   <div class="note warn"><p><strong>Limits of this commitment.</strong> No software makes an organisation “compliant” on its own: compliance depends on the organisation’s processing operations, workstations and procedures as a whole. NOLVOR <strong>facilitates</strong> compliance by eliminating outbound flows. This table is general guidance, not legal advice.</p></div>
   <h3>Is voice biometric data?</h3>
@@ -339,14 +339,14 @@
 <p>En todo el mundo, las leyes de protección de datos regulan la recogida, retención y, sobre todo, la transferencia de información personal a proveedores de servicios y a otros países. Cuando la voz y el texto nunca salen del dispositivo, muchas de esas preguntas desaparecen: no hay un procesador de reconocimiento de voz con el que contratar ni transferencia internacional que justificar.</p>
 <div class="tbl-wrap"><table class="tbl">
   <tr><th>Región</th><th>Textos principales</th><th>Qué evita el procesamiento local</th></tr>
-  <tr><td>Unión Europea</td><td>RGPD; Ley de IA</td><td>Acuerdo de encargado de tratamiento para el reconocimiento de voz; transferencias fuera de la UE</td></tr>
-  <tr><td>Reino Unido</td><td>RGPD del Reino Unido, Ley de Protección de Datos de 2018</td><td>Transferencias internacionales y encargados de tratamiento</td></tr>
-  <tr><td>Suiza</td><td>Ley Federal Revisada de Protección de Datos (en vigor desde 2023)</td><td>Divulgación de datos en el extranjero</td></tr>
-  <tr><td>Estados Unidos</td><td>HIPAA para la salud; leyes estatales de privacidad</td><td>Acuerdo de asociado comercial (BAA) con un proveedor de reconocimiento de voz</td></tr>
-  <tr><td>Canadá</td><td>PIPEDA y leyes provinciales</td><td>Divulgación a proveedores y alojamiento en el extranjero</td></tr>
-  <tr><td>Australia</td><td>Ley de Privacidad de 1988</td><td>Divulgación transfronteriza de información</td></tr>
-  <tr><td>Brasil</td><td>LGPD</td><td>Transferencias internacionales</td></tr>
-  <tr><td>Japón, Singapur</td><td>APPI; PDPA</td><td>Provisión de datos a terceros y en el extranjero</td></tr>
+  <tr><td data-th="Región">Unión Europea</td><td data-th="Textos principales">RGPD; Ley de IA</td><td data-th="Qué evita el procesamiento local">Acuerdo de encargado de tratamiento para el reconocimiento de voz; transferencias fuera de la UE</td></tr>
+  <tr><td data-th="Región">Reino Unido</td><td data-th="Textos principales">RGPD del Reino Unido, Ley de Protección de Datos de 2018</td><td data-th="Qué evita el procesamiento local">Transferencias internacionales y encargados de tratamiento</td></tr>
+  <tr><td data-th="Región">Suiza</td><td data-th="Textos principales">Ley Federal Revisada de Protección de Datos (en vigor desde 2023)</td><td data-th="Qué evita el procesamiento local">Divulgación de datos en el extranjero</td></tr>
+  <tr><td data-th="Región">Estados Unidos</td><td data-th="Textos principales">HIPAA para la salud; leyes estatales de privacidad</td><td data-th="Qué evita el procesamiento local">Acuerdo de asociado comercial (BAA) con un proveedor de reconocimiento de voz</td></tr>
+  <tr><td data-th="Región">Canadá</td><td data-th="Textos principales">PIPEDA y leyes provinciales</td><td data-th="Qué evita el procesamiento local">Divulgación a proveedores y alojamiento en el extranjero</td></tr>
+  <tr><td data-th="Región">Australia</td><td data-th="Textos principales">Ley de Privacidad de 1988</td><td data-th="Qué evita el procesamiento local">Divulgación transfronteriza de información</td></tr>
+  <tr><td data-th="Región">Brasil</td><td data-th="Textos principales">LGPD</td><td data-th="Qué evita el procesamiento local">Transferencias internacionales</td></tr>
+  <tr><td data-th="Región">Japón, Singapur</td><td data-th="Textos principales">APPI; PDPA</td><td data-th="Qué evita el procesamiento local">Provisión de datos a terceros y en el extranjero</td></tr>
 </table></div>
 <div class="note warn"><p><strong>Límites de este compromiso.</strong> Ningún software hace por sí solo «conforme» a una organización: la conformidad depende del conjunto de los tratamientos, los puestos y los procedimientos de la organización. NOLVOR <strong>facilita</strong> la conformidad al suprimir los flujos hacia el exterior. Esta tabla constituye una orientación general, y no un dictamen jurídico.</p></div>
 <h3>¿Son los datos de voz biométricos?</h3>
@@ -354,14 +354,14 @@
   <p>Auf der ganzen Welt regeln Datenschutzgesetze die Erhebung, Speicherung und vor allem die Übermittlung personenbezogener Daten an Dienstleister und in andere Länder. Wenn Sprache und Text das Gerät nie verlassen, fallen viele dieser Fragen weg: Es gibt keinen Vertrag mit einem Auftragsverarbeiter für die Spracherkennung und keine internationale Übermittlung, die gerechtfertigt werden muss.</p>
   <div class="tbl-wrap"><table class="tbl">
     <tr><th>Region</th><th>Haupttexte</th><th>Was lokale Verarbeitung vermeidet</th></tr>
-    <tr><td>Europäische Union</td><td>DSGVO; KI-Gesetz</td><td>Auftragsverarbeitungsvertrag für Spracherkennung; Übermittlungen außerhalb der EU</td></tr>
-    <tr><td>Vereinigtes Königreich</td><td>UK-DSGVO, Data Protection Act 2018</td><td>Internationale Übermittlungen und Auftragsverarbeiter</td></tr>
-    <tr><td>Schweiz</td><td>Revidiertes Bundesgesetz über den Datenschutz (seit 2023 in Kraft)</td><td>Offenlegung von Daten im Ausland</td></tr>
-    <tr><td>Vereinigte Staaten</td><td>HIPAA für Gesundheitsdaten; Datenschutzgesetze der Bundesstaaten</td><td>Business-Associate-Agreement (BAA) mit einem Spracherkennungsanbieter</td></tr>
-    <tr><td>Kanada</td><td>PIPEDA und Gesetze der Provinzen</td><td>Offenlegung gegenüber Anbietern und Hosting im Ausland</td></tr>
-    <tr><td>Australien</td><td>Privacy Act 1988</td><td>Grenzüberschreitende Offenlegung von Informationen</td></tr>
-    <tr><td>Brasilien</td><td>LGPD</td><td>Internationale Übermittlungen</td></tr>
-    <tr><td>Japan, Singapur</td><td>APPI; PDPA</td><td>Bereitstellung von Daten an Dritte und im Ausland</td></tr>
+    <tr><td data-th="Region">Europäische Union</td><td data-th="Haupttexte">DSGVO; KI-Gesetz</td><td data-th="Was lokale Verarbeitung vermeidet">Auftragsverarbeitungsvertrag für Spracherkennung; Übermittlungen außerhalb der EU</td></tr>
+    <tr><td data-th="Region">Vereinigtes Königreich</td><td data-th="Haupttexte">UK-DSGVO, Data Protection Act 2018</td><td data-th="Was lokale Verarbeitung vermeidet">Internationale Übermittlungen und Auftragsverarbeiter</td></tr>
+    <tr><td data-th="Region">Schweiz</td><td data-th="Haupttexte">Revidiertes Bundesgesetz über den Datenschutz (seit 2023 in Kraft)</td><td data-th="Was lokale Verarbeitung vermeidet">Offenlegung von Daten im Ausland</td></tr>
+    <tr><td data-th="Region">Vereinigte Staaten</td><td data-th="Haupttexte">HIPAA für Gesundheitsdaten; Datenschutzgesetze der Bundesstaaten</td><td data-th="Was lokale Verarbeitung vermeidet">Business-Associate-Agreement (BAA) mit einem Spracherkennungsanbieter</td></tr>
+    <tr><td data-th="Region">Kanada</td><td data-th="Haupttexte">PIPEDA und Gesetze der Provinzen</td><td data-th="Was lokale Verarbeitung vermeidet">Offenlegung gegenüber Anbietern und Hosting im Ausland</td></tr>
+    <tr><td data-th="Region">Australien</td><td data-th="Haupttexte">Privacy Act 1988</td><td data-th="Was lokale Verarbeitung vermeidet">Grenzüberschreitende Offenlegung von Informationen</td></tr>
+    <tr><td data-th="Region">Brasilien</td><td data-th="Haupttexte">LGPD</td><td data-th="Was lokale Verarbeitung vermeidet">Internationale Übermittlungen</td></tr>
+    <tr><td data-th="Region">Japan, Singapur</td><td data-th="Haupttexte">APPI; PDPA</td><td data-th="Was lokale Verarbeitung vermeidet">Bereitstellung von Daten an Dritte und im Ausland</td></tr>
   </table></div>
   <div class="note warn"><p><strong>Grenzen dieser Zusage.</strong> Keine Software macht eine Organisation für sich allein „konform“: Die Konformität hängt von der Gesamtheit der Verarbeitungen, Arbeitsplätze und Verfahren der Organisation ab. NOLVOR <strong>erleichtert</strong> die Konformität, indem es Datenflüsse nach außen beseitigt. Diese Tabelle ist eine allgemeine Orientierung und keine Rechtsberatung.</p></div>
   <h3>Ist die Stimme ein biometrisches Datum?</h3>
